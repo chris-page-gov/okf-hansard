@@ -2,6 +2,12 @@
 
 A visitor should be able to give their own AI one collection address and ask a question. For this test an answer succeeds when the chat opens evidence from that collection, identifies the correct speaker, accurately describes their words and prints the exact Hansard turn URL. A request reaching the host, a correct answer from memory and a link to the debate each answer a different diagnostic question.
 
+## Match-centred Synergy lookup
+
+The first receipts below preserve the original one-of-two result on the pinned Pages release. The revised phone card and its structured match list now draw excerpts from the words around a match in the complete captured speech. The collection advertises both resources under `voice_evidence.synergy-dwp`. Each captured result carries its match basis and official URL. A literal-name match can refer to a different subject. Apply the date interval and inspect the passage before identifying the programme. In the 2–27 November capture the structured list contains 11 distinct turns. Filtering it to 23–25 November returned the two audited turns with exact anchors on the staged release.
+
+For the first assisted or collection-first handset attempt, use a fresh coded Sites URL and keep the answer key private. Score the first answer for both distinct turns, each speaker’s own point, both exact anchors and the pages actually retrieved. Compare the ordinary Pages collection under the same conditions. The earlier trials retain their original scores.
+
 ## Which route to use today
 
 | What the reader starts with | Route to try | Evidence from 28 November 2026 |
@@ -35,7 +41,7 @@ Use the selected bundle’s declared version, profile and snapshot. Discover the
 
 For a general OKF 0.3 reader, start with the advertised Markdown index. For a dated Hansard speech, the producer’s context projection is the shorter route measured here. Preserve the official link, the difference between a complete speech and an excerpt, and the provenance of any asserted relationship. A Markdown link or speaking order alone supplies no authority for an “answers” claim. The installed guarded reader, version 1.0.0, checked three files in the local core projection. It reported zero errors and one warning about the licence page lacking concept frontmatter. That result covers its bounded core check. The HTTP tests separately verify pinned context data and the selected speaker turns. No linked code was executed. [Hansard reader instructions](../skills/read-okf-plus/SKILL.md) · [Voice retrieval contract](../profile/voice-retrieval.json)
 
-**Candidate to test next.** For people asking a topic question from the collection address, compare the short card with a small, host-relative list of all matching turns for the period, each pointing to an excerpt centred on the actual match. The latter must include wording beyond the opening 900 characters and keep the exact official URL with the speaker. Use the two source-audited Synergy turns as the minimum acceptance case. This is a proposed producer change. Measure it with the same question, snapshot and budgets before changing the public demonstration.
+**Design tested against the original release.** For people asking a topic question from the collection address, compare the short card with a small, host-relative list of all matching turns for the period, each pointing to an excerpt centred on the actual match. The latter must include wording beyond the opening 900 characters and keep the exact official URL with the speaker. Use the two source-audited Synergy turns as the minimum acceptance case. The revised producer implements this design. Repeat the same question with fresh clients and retain the earlier receipts as the baseline.
 
 ## Run the tests in this order
 

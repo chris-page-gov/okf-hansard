@@ -236,6 +236,8 @@ def publish(site, checkout, through, assets, expected_release=None, expected_ide
     checks = ["checksums.json", *REQUIRED_NOVEMBER_ASSETS, f"history/days/{through}.json"]
     if EVIDENCE in assets:
         checks.append(EVIDENCE)
+    if "synergy-matches.json" in assets:
+        checks.extend(("synergy-matches.json", "match-excerpts.js"))
     checks = list(dict.fromkeys(checks))
     absent = [name for name in checks if name != "checksums.json" and name not in assets]
     if absent:

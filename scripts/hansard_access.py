@@ -45,7 +45,7 @@ def graph_view(route):
     return EXPLORER + "?" + query + "#" + quote(focus, safe="/")
 
 
-def mention_postings(site, key, metadata, *, captured_only=False):
+def mention_postings(site, key, metadata, *, captured_only=False, include_literal=True, snapshot=None):
     recent = read(site / "history" / (key + ".json"))
     rows = [(row, "captured" if len(row) == 7 else "historical search") for row in recent
             if not captured_only or len(row) == 7]
@@ -61,7 +61,17 @@ def mention_postings(site, key, metadata, *, captured_only=False):
         by_url.setdefault(official(url), {"date": day, "house": house, "hansard": url,
                                          "speaker": speaker, "layer": layer,
                                          **({"id": row[6]} if len(row) == 7 else {})})
-    return tuple(by_url.values())
+    if include_literal and key == "synergy-dwp" and (site / "synergy-matches.json").is_file():
+        matches = read(site / "synergy-matches.json")
+        if matches["concept"] != key or (snapshot and matches["snapshot"] != snapshot):
+            raise ValueError("The match excerpts belong to a different concept or snapshot.")
+        for match in matches["matches"]:
+            url = official(match["hansard"])
+            row = by_url.setdefault(url, {k: match[k] for k in ("date", "house", "hansard", "speaker", "id")})
+            if row.get("id") != match["id"]:
+                raise ValueError("The match excerpt and source link identify different contributions.")
+            row.update(layer="captured", basis=match["basis"], excerpts=match["excerpts"])
+    return tuple(sorted(by_url.values(), key=lambda r: r["date"], reverse=True))
 
 
 class Access:
@@ -130,7 +140,8 @@ class Access:
     def postings(self, key, *, captured_only=False):
         if not ENTITY.fullmatch(key) or key not in self.history["entities"]:
             raise ValueError("Choose a concept ID returned by concept search.")
-        return mention_postings(self.site, key, self.history["entities"][key], captured_only=captured_only)
+        return mention_postings(self.site, key, self.history["entities"][key], captured_only=captured_only,
+                                snapshot=self.snapshot)
 
     def mentions(self, key, start=None, through=None, house=None, limit=20, offset=0, snapshot=None):
         if snapshot is not None and snapshot != self.snapshot:
@@ -149,7 +160,8 @@ class Access:
                 "total": len(entries), "count_unit": "distinct Hansard source links",
                 "historical_checks_complete": selected.get("complete"),
                 "coverage": {"from": start if start != "0001-01-01" else None, "through": through, "house": house},
-                "method": "Retained literal alias matches in available capture and archive layers",
+                "method": ("Captured matches include the stated basis and source excerpts. Earlier matches use configured aliases."
+                           if any("basis" in row for row in page) else "Retained literal alias matches in available capture and archive layers"),
                 "timeline": NOVEMBER + "history.html?" + urlencode(query), "items": page,
                 **({"graph": graph_view(anchor["id"])} if anchor else {}),
                 "next_offset": offset + len(page) if offset + len(page) < len(entries) else None}

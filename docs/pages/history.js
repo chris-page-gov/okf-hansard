@@ -96,6 +96,12 @@ async function selectDay(wantedAnchor, wantedEntity) {
   const records = index.focused_views
     ? await read(`history/days/${encodeURIComponent(day)}.json`)
     : Object.fromEntries(Object.entries(index.contributions).filter(([, row]) => row.date === day));
+  if (index.month_entity_shards && wantedEntity === 'synergy-dwp' && wantedAnchor && records[wantedAnchor]) {
+    const {synergyExcerpts} = await import('./match-excerpts.js');
+    const {matches} = await synergyExcerpts();
+    if (matches.some((m) => m.id === wantedAnchor) && !records[wantedAnchor].entities.includes(wantedEntity))
+      records[wantedAnchor].entities.push(wantedEntity);
+  }
   if (id !== dayRequestId) return false;
   dayRecords = records;
   options("anchor", [["", "All contributions that day"], ...Object.entries(records).map(([key, row]) =>
@@ -113,10 +119,11 @@ function showPage() {
     ? `Showing ${list.format(offset + 1)} to ${list.format(end)} of ${list.format(filtered.length)} matches`
     : $("entity").value ? "No matches in this selection." : "Choose an entity to show its contributions.";
   $("links").start = offset + 1;
-  $("links").replaceChildren(...filtered.slice(offset, end).map(([day, house, url, attribution, , , route]) => {
+  $("links").replaceChildren(...filtered.slice(offset, end).map(([day, house, url, attribution, , , route, basis]) => {
     const item = document.createElement("li");
     const label = [localeDate.format(new Date(day)), house, attribution].filter(Boolean).join(" · ");
     item.append(link(url, label));
+    if (basis === "literal name") item.append(" · Literal name match");
     if (route) item.append(" · ", graphLink(route), " · ", timelineLink(day, route));
     return item;
   }));
@@ -156,6 +163,14 @@ async function selectEntity() {
       period !== "month" && row.archive_count ? read(`history/${encodeURIComponent(key)}.archive.json.gz`, true) : [],
       period !== "month" && row.older_count ? read(`history/${encodeURIComponent(key)}.older.json.gz`, true) : [],
     ]) : [[], [], []];
+    if (index.month_entity_shards && key === 'synergy-dwp') {
+      const {synergyExcerpts, posting} = await import('./match-excerpts.js');
+      const {matches} = await synergyExcerpts();
+      const seen = new Set(recent.map((r) => r[2]));
+      for (const match of matches) {
+        if (!seen.has(match.hansard)) recent.push([...posting(match), match.basis]);
+      }
+    }
     if (id !== requestId) return;
     const day = $("day").value;
     rows = [...recent, ...archive, ...older].filter(([date, , , , section, order, route]) => {

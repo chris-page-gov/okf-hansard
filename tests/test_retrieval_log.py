@@ -36,6 +36,13 @@ class RetrievalLogTests(unittest.TestCase):
         self.assertEqual("day_list", answer["events"][0]["stage"])
         self.assertEqual(TIME, answer["events"][0]["time"])
 
+    def test_coded_collection_and_its_two_topic_resources_are_separate(self):
+        targets = [f"/trial-{TRIAL}.json", f"/okf-hansard/november/trial-{TRIAL}.txt",
+                   f"/okf-hansard/november/matches/trial-{TRIAL}.json"]
+        receipt = module["correlate"]([("GET", p, 200, TIME) for p in targets], TRIAL)
+        self.assertEqual([row["stage"] for row in receipt["events"]],
+                         ["collection", "topic_evidence", "match_excerpts"])
+
     def test_uuid_whole_token_path_and_query(self):
         exact = f"/trial-{TRIAL}.html?seen=1"
         self.assertTrue(module["has_trial"](exact, TRIAL))

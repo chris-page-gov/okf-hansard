@@ -58,6 +58,12 @@ def has_trial(value, trial):
 
 def stage_for(path):
     route = urlsplit(path).path.lower()
+    if re.fullmatch(r"/trial-[^/]+\.json", route):
+        return "collection"
+    if re.search(r"/november/trial-[^/]+\.txt$", route):
+        return "topic_evidence"
+    if re.search(r"/november/matches/trial-[^/]+\.json$", route):
+        return "match_excerpts"
     if re.search(r"/context/[^/]+\.json$", route):
         return "context_index"
     if re.search(r"/context/\d{4}-\d{2}-\d{2}/(?:index|trial-[^/]+)\.html$", route):
