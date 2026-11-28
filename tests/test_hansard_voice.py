@@ -10,9 +10,10 @@ from unittest.mock import patch
 from capture import dump, sha
 from check_voice_clients import assess
 from evidence_index import REPOSITORY_INDEX
-from hansard_access import Access, BUNDLE_ID
+from hansard_access import Access, BUNDLE_ID, mention_postings
 from mcp_server import rpc
 from voice_pages import publish_voice, refresh_finder
+from voice_evidence import literal_candidates
 
 
 class VoiceTests(unittest.TestCase):
@@ -106,9 +107,19 @@ class VoiceTests(unittest.TestCase):
         dump(self.release / "receipt.json", {"manifest_sha256": sha(manifest.read_bytes())})
         url = self.hansard + "2026-11-24/#contribution-1"
         passage = {"text": "The Synergy programme was discussed.", "url": url,
-                   "section": "Debate", "part": "section", "order": 1}
+                   "section": "Debate", "part": "section", "order": 1, "day": "2026-11-24",
+                   "house": "Commons", "attributed_to": "Member", "external_id": "fixture",
+                   "value_sha256": "fixture-hash"}
+        wood_url = self.hansard + "2026-11-24/#contribution-wood"
+        wood_text = "Opening remarks. " + "ordinary words " * 85 + "The Synergy programme needs scrutiny."
+        wood = {**passage, "text": wood_text, "url": wood_url, "order": 2,
+                "attributed_to": "Mike Wood", "external_id": "wood", "value_sha256": "wood-hash"}
+        false_positive = {**passage, "text": "There are synergies between the proposals.",
+                          "url": self.hansard + "2026-11-24/#contribution-false", "order": 3,
+                          "external_id": "false", "value_sha256": "false-hash"}
         with patch("voice_evidence.read_sittings", return_value=(
-                {"section": {"title": "Pensions"}}, {"route": passage}, {}, {})):
+                {"section": {"title": "Pensions"}},
+                {"route": passage, "wood-route": wood, "false-route": false_positive}, {}, {})):
             publish_voice(self.site, self.release, capture)
         bundle = json.loads((self.site / "hansard.json").read_bytes())["bundles"][0]
         evidence = bundle["voice_evidence"]["synergy-dwp"]
@@ -117,14 +128,46 @@ class VoiceTests(unittest.TestCase):
         self.assertEqual(evidence["snapshot"], bundle["snapshot"])
         self.assertIn("synergy-evidence.txt?snapshot=" + bundle["snapshot"], evidence["url"])
         text = raw.decode()
-        self.assertIn("1 captured contributions and 1 historical alias matches", text)
+        self.assertIn("2 distinct captured turns plus 1 historical alias matches", text)
         self.assertIn(passage["text"], text)
         self.assertIn(url, text)
+        self.assertIn("Each captured turn appears once.", text)
+        matches = json.loads((self.site / "synergy-matches.json").read_bytes())
+        self.assertEqual(len(matches["matches"]), 2)
+        self.assertEqual(matches["matches"][0]["source_value_sha256"], "fixture-hash")
+        self.assertEqual(matches["matches"][1]["speaker"], "Mike Wood")
+        self.assertEqual(matches["matches"][1]["basis"], "literal name")
+        self.assertTrue(all("Synergy" in quote for quote in matches["matches"][1]["excerpts"]))
+        self.assertGreater(wood_text.index("Synergy"), 900)
+        self.assertNotIn("false", [row["id"] for row in matches["matches"]])
+        lookup = mention_postings(self.site, "synergy-dwp", {"archive_count": 0}, snapshot=bundle["snapshot"])
+        captured_lookup = [row for row in lookup if row["layer"] == "captured"]
+        self.assertEqual(len(captured_lookup), 2)
+        self.assertIn(wood_url, {row["hansard"] for row in captured_lookup})
         self.assertIn('data-copy="synergy-evidence"', (self.site / "ask.html").read_text())
         html = (self.site / "ask.html").read_bytes()
         refresh_finder(self.site)
         self.assertEqual((self.site / "ask.html").read_bytes(), html)
         self.assertEqual((self.site / "synergy-evidence.txt").read_bytes(), raw)
+
+    def test_synergy_literal_candidates_are_whole_word_case_insensitive_and_deduplicated(self):
+        rows = {
+            "late": {"day": "2026-11-24", "house": "Commons", "order": 2,
+                     "text": "Opening. " + "filler words " * 70 + "SYNERGY then Synergy.",
+                     "part": "p", "url": self.hansard + "2026-11-24/#contribution-late"},
+            "false": {"day": "2026-11-24", "house": "Commons", "order": 1,
+                      "text": "Synergystic work and synergies related forms.", "part": "p",
+                      "url": self.hansard + "2026-11-24/#contribution-false"},
+            "outside": {"day": "2026-11-26", "house": "Commons", "order": 3,
+                        "text": "Synergy", "part": "p", "url": self.hansard + "2026-11-26/#contribution-outside"},
+        }
+        matches = literal_candidates({}, rows, "2026-11-23", "2026-11-25")
+        self.assertEqual([row["route"] for row in matches], ["late"])
+        self.assertEqual(matches[0]["occurrences"], 2)
+        self.assertEqual(len(matches[0]["excerpts"]), 1)
+        for excerpt in matches[0]["excerpts"]:
+            self.assertIn("SYNERGY" if "SYNERGY" in excerpt else "Synergy", excerpt)
+            self.assertLessEqual(len(excerpt.strip("… ")), 620)
 
 
 class AnswerReceiptTests(unittest.TestCase):

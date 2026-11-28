@@ -10,7 +10,7 @@ Explore what the UK Parliament said, follow related material over time and bring
 | Ask questions on your phone | [Run the full voice demonstration](docs/mobile-demonstration.md) · [Open the finder](https://chris-page-gov.github.io/okf-hansard/november/ask.html) |
 | Learn Hansard and OKF 0.3 | [Beginner’s guide to Parliament, the data and how to read it](docs/learn-hansard-okf.md) |
 | Inspect the full collection | [Coverage, sittings and timeline](https://chris-page-gov.github.io/okf-hansard/november/) · [Full graph descriptor](https://chris-page-gov.github.io/okf-hansard/november/graph/okf-explorer.json) |
-| Connect an AI client | [Read OKF+ skill](skills/read-okf-plus/SKILL.md) · [Retrieval contract](profile/voice-retrieval.json) · [Repeatable client tests](docs/voice-acceptance.md) |
+| Connect an AI client | [Read OKF+ skill](skills/read-okf-plus/SKILL.md) · [Retrieval contract](profile/voice-retrieval.json) · [Repeatable client tests](docs/voice-acceptance.md) · [Phone retrieval results and diagnostics](evaluation/portable-retrieval-trials.md) |
 | Maintain or reuse the project | [Architecture, algorithms, vocabulary and zero-token publishing](docs/maintainer-guide.md) · [Discovery and specifications](docs/okf-discovery.md) |
 | Explore how the project works | [Optional contributor tour](https://chris-page-gov.github.io/okf-hansard/contributor-tour.html) · [Software and data licences](NOTICE.md) |
 

@@ -10,7 +10,7 @@ from evidence_index import REPOSITORY_INDEX
 from hansard_access import BUNDLE_ID, HOME, NOVEMBER, read, snapshot_id
 from mcp_skills import CONTRACT, NAME as SKILL_NAME, SKILL, stage_skill
 from okf_core import CORE_SPEC, CORE_VERSION
-from voice_evidence import CONCEPT, EVIDENCE, human_date as day, write_evidence
+from voice_evidence import CONCEPT, CONCEPT_MATCHES, EVIDENCE, human_date as day, write_evidence
 
 
 PAGE = Path(__file__).resolve().parents[1] / "docs/pages/ask.js"
@@ -72,8 +72,9 @@ def publish_voice(site, release, capture=None):
     if capture is not None and CONCEPT in history["entities"]:
         write_evidence(site, release, capture, coverage, history, snapshot)
         entry = reference(EVIDENCE)
-        url = entry["url"] + "?" + urlencode({"snapshot": snapshot})
-        evidence[CONCEPT] = {**entry, "url": url, "format": "text/plain", "snapshot": snapshot}
+        url = entry["url"] + "?" + urlencode({"snapshot": snapshot, "sha256": entry["sha256"]})
+        evidence[CONCEPT] = {**entry, "url": url, "format": "text/plain", "snapshot": snapshot,
+                             "match_excerpts": reference(CONCEPT_MATCHES)}
 
     dump(site / "hansard.json", {
         "schema": "okf-public-access-directory.v1", "title": "Hansard", "locale": "en-GB",
@@ -110,12 +111,14 @@ def publish_voice(site, release, capture=None):
         }],
     })
     dump(site / "concepts.json", {"snapshot": snapshot, "concepts": {
-        key: {**record, "aliases": profile.get(key, {}).get("aliases", [])}
+        key: {**record, "aliases": profile.get(key, {}).get("aliases", []),
+              **({"match_excerpts": CONCEPT_MATCHES} if key in evidence else {})}
         for key, record in history["entities"].items()
     }})
     publish_retrieval(site)
     write_finder(site, scope, evidence)
     shutil.copyfile(PAGE, site / "ask.js")
+    shutil.copyfile(PAGE.with_name("match-excerpts.js"), site / "match-excerpts.js")
 
 
 def refresh_finder(site):

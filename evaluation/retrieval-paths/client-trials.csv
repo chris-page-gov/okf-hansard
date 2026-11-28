@@ -1,0 +1,1 @@
+trial_uuid,started_utc,snapshot,host,client_version,model,mode,condition,assistance,request_budget,byte_budget,last_resource,error,origin_observation,external_fallback,discovery,retrieval,speaker,interpretation,exact_citation,appropriate_abstention,first_answer_reference,elapsed_seconds,observed_bytes,end_to_end

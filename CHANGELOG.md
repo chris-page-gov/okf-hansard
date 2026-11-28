@@ -1,5 +1,11 @@
 # Changelog
 
+## 28 November 2026 · Match-centred Synergy lookup and phone retrieval diagnostics
+
+- In the phone card, finder and local connector, return the speaker, a match-centred excerpt and the official contribution link. Search the full captured speeches and label literal-only candidates separately from configured historical aliases.
+
+- Compare five routes to six pinned Hansard records on GitHub Pages and ChatGPT Sites. Add anonymous request correlation, matched static HTML and JSON controls and a source audit for the three-day Synergy question. [Results and replay](evaluation/portable-retrieval-trials.md)
+
 ## 28 November 2026 · Contributions in context
 
 - Print the full official URL beside each turn so phone assistants can copy the citation. Mark records with a section-level source explicitly.

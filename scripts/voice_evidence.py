@@ -12,15 +12,10 @@ from model import read_sittings
 
 
 EVIDENCE = "synergy-evidence.txt"
+CONCEPT_MATCHES = "synergy-matches.json"
 CONCEPT = "synergy-dwp"
 CONTEXT = Path(__file__).resolve().parents[1] / "docs/pages/synergy-context.txt"
 LICENCE = "https://www.parliament.uk/site-information/copyright/open-parliament-licence/"
-EXCERPT_STARTS = {
-    "1c38a799-dcb2-4c84-b75b-f4cc17102aaf": ("Synergy is a programme",),
-    "e6dd9520-0578-40fb-bf50-bb08418b8e15": ("I have five specific requests",),
-    "315a45fd-8d44-4dc1-a49e-ad7d7e53859b": ("Preparation for the Synergy transition", "The current SSCL contracts"),
-    "c5d39272-f04c-4c72-b5aa-e873b1d845d8": ("I urge",),
-}
 
 
 def human_date(value):
@@ -28,20 +23,47 @@ def human_date(value):
     return f"{parsed.day} {parsed:%B %Y}"
 
 
-def quote_passage(record):
-    text = " ".join(record["text"].split())
-    if len(text) <= 900:
-        return [text]
-    centres = EXCERPT_STARTS.get(record["external_id"].lower(), ("Synergy",))
-    excerpts = []
-    for centre in centres:
-        match = re.search(re.escape(centre), text, re.IGNORECASE)
-        start = match.start() if match else max(0, text.lower().find("synergy") - 75)
-        stop = min(start + 620, len(text))
-        if stop < len(text):
-            stop = text.rfind(" ", start, stop)
-        excerpts.append(("… " if start else "") + text[start:stop] + (" …" if stop < len(text) else ""))
-    return excerpts
+def match_windows(text, phrases, limit=620):
+    """Return a count and up to two distinct bounded, word-aligned match windows."""
+    text = " ".join(text.split())
+    hits = []
+    for phrase in phrases:
+        pattern = re.compile(r"(?<!\w)" + re.escape(phrase) + r"(?!\w)", re.IGNORECASE)
+        hits.extend((match.start(), match.end()) for match in pattern.finditer(text))
+    hits = sorted(set(hits))
+    windows = []
+    for start_hit, end_hit in hits:
+        left = max(0, start_hit - limit // 2)
+        right = min(len(text), left + limit)
+        if left:
+            boundary = text.find(" ", left, start_hit)
+            left = boundary + 1 if boundary >= 0 else start_hit
+        if right < len(text):
+            boundary = text.rfind(" ", end_hit, right)
+            right = boundary if boundary >= end_hit else end_hit
+        excerpt = ("… " if left else "") + text[left:right] + (" …" if right < len(text) else "")
+        if not any(lo <= start_hit and end_hit <= hi for lo, hi, _ in windows):
+            windows.append((left, right, excerpt))
+    if len(windows) > 2:
+        windows = [windows[0], windows[-1]]
+    return len(hits), [row[2] for row in windows]
+
+
+def literal_candidates(parts, records, start, through, term="Synergy", limit=620):
+    """Return turns containing the literal whole word, independent of the alias profile."""
+    pattern = re.compile(r"(?<!\w)" + re.escape(term) + r"(?!\w)", re.IGNORECASE)
+    candidates = []
+    for route, record in records.items():
+        if not start <= record["day"] <= through:
+            continue
+        text = " ".join(record["text"].split())
+        matches = list(pattern.finditer(text))
+        if not matches:
+            continue
+        count, excerpts = match_windows(text, [term], limit)
+        candidates.append({"route": route, "record": record, "excerpts": excerpts,
+                           "occurrences": count})
+    return sorted(candidates, key=lambda row: (row["record"]["day"], row["record"].get("order", 0)))
 
 
 def coverage_details(coverage, history, days):
@@ -79,19 +101,56 @@ def write_evidence(site, release, capture, coverage, history, snapshot):
     manifest = (capture / "manifest.json").read_bytes()
     if sha(manifest) != read(release / "receipt.json")["manifest_sha256"]:
         raise ValueError("The worked evidence requires the verified sitting capture.")
-    postings = mention_postings(site, CONCEPT, history["entities"][CONCEPT])
+    postings = mention_postings(site, CONCEPT, history["entities"][CONCEPT],
+                                include_literal=False, snapshot=snapshot)
     captured = [row for row in postings if row["layer"] == "captured"]
     previous = [row for row in postings if row["layer"] != "captured"]
     days = history["days"]
-    parts, records, _, _ = read_sittings(capture, json.loads(manifest),
-                                         min(row["date"] for row in captured), max(row["date"] for row in captured))
+    parts, records, _, _ = read_sittings(capture, json.loads(manifest), min(days), max(days))
+    capture_range = (min(days), max(days))
+    literal = literal_candidates(parts, records, *capture_range)
+    profile = read(release / "analysis-profile.json")["entities"][CONCEPT]
+    aliases = [history["entities"][CONCEPT].get("label", "Synergy"), *profile.get("aliases", [])]
+    match_rows = {}
+    for source in captured:
+        record = records.get(source["id"])
+        if record is None:
+            raise ValueError("A configured Synergy posting has no captured source passage.")
+        if record["url"] != source["hansard"]:
+            raise ValueError("A configured Synergy posting's source link differs from its captured passage.")
+        alias_count, alias_excerpts = match_windows(record["text"], aliases)
+        match_rows[source["id"]] = {
+            "id": source["id"], "date": source["date"], "house": record["house"],
+            "speaker": record.get("attributed_to") or source.get("speaker"),
+            "hansard": source["hansard"], "section": record["part"], "order": record["order"],
+            "excerpts": alias_excerpts or match_windows(record["text"], ["Synergy"])[1],
+            "basis": "configured alias",
+            "occurrences": alias_count, "source_value_sha256": record["value_sha256"],
+        }
+    for candidate in literal:
+        route, record = candidate["route"], candidate["record"]
+        if route in match_rows:
+            continue
+        match_rows[route] = {
+            "id": route, "date": record["day"], "house": record["house"],
+            "speaker": record.get("attributed_to"), "hansard": record["url"],
+            "section": record["part"], "order": record["order"],
+            "excerpts": candidate["excerpts"], "basis": "literal name",
+            "occurrences": candidate["occurrences"],
+            "source_value_sha256": record["value_sha256"],
+        }
+    matches = sorted(match_rows.values(), key=lambda row: (row["date"], row["order"]))
+    (site / CONCEPT_MATCHES).write_text(json.dumps(
+        {"schema": "hansard-concept-matches.v1", "snapshot": snapshot, "concept": CONCEPT,
+         "literal_search": {"term": "Synergy", "case_sensitive": False,
+                            "whole_word": True, "from": capture_range[0], "through": capture_range[1]},
+         "matches": matches}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     timeline = NOVEMBER + "history.html?" + urlencode({"entity": CONCEPT})
     sections = [
         "Synergy programme in Hansard",
         f"Snapshot {snapshot}",
         f"Latest sitting {days[-1]}",
-        f"{len(postings)} distinct retained Hansard links. {len(captured)} captured contributions and "
-        f"{len(previous)} historical alias matches.",
+        f"{len(matches)} distinct captured turns plus {len(previous)} historical alias matches.",
         "",
         *coverage_details(coverage, history, days),
         "",
@@ -99,14 +158,17 @@ def write_evidence(site, release, capture, coverage, history, snapshot):
         "",
         "Captured contributions and Hansard excerpts",
     ]
-    for source in sorted(captured, key=lambda row: (row["date"], records[row["id"]]["order"])):
-        record = records[source["id"]]
-        if record["url"] != source["hansard"]:
+    sections.extend(("", "Each captured turn appears once.",
+                     f"Supplementary literal candidates use a whole-word, case-insensitive search for “Synergy” across captured turn text from {human_date(capture_range[0])} to {human_date(capture_range[1])} inclusive. Literal-only results do not establish that the passage concerns the DWP programme. This route supplements and does not change the configured historical name and alias matching profile."))
+    for item in matches:
+        record = records[item["id"]]
+        if record["url"] != item["hansard"]:
             raise ValueError("A worked example's source link differs from the captured passage.")
-        venue = "Commons, Westminster Hall" if record["section"] == "WestHall" else source["house"]
-        sections.extend(("", f"{human_date(source['date'])} · {venue} · {source['speaker']}",
-                         parts[record["part"]]["title"], source["hansard"],
-                         *(f"“{excerpt}”" for excerpt in quote_passage(record))))
+        venue = "Commons, Westminster Hall" if record["section"] == "WestHall" else item["house"]
+        sections.extend(("", f"{human_date(item['date'])} · {venue} · {item['speaker'] or 'Speaker unlabelled'}",
+                         parts[record["part"]]["title"], item["hansard"],
+                         f"Match basis · {item['basis']}. Occurrences · {item['occurrences']}.",
+                         *(f"“{excerpt}”" for excerpt in item["excerpts"])))
     sections.extend(("", "Earlier alias matches",
                      "These links are candidates identified by the historical matcher.",
                      f"The main local archive supplies {sum(row['layer'] == 'archive' for row in previous)}. "

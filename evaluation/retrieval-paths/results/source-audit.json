@@ -1,0 +1,46 @@
+{
+  "schema": "hansard-retrieval-source-audit.v1",
+  "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+  "bundle_id": "urn:okf:hansard",
+  "verified_cases": [
+    "rural-roads",
+    "synergy-insourcing",
+    "carbon-price",
+    "language-test",
+    "section-only",
+    "appeal-rights"
+  ],
+  "literal": "Synergy",
+  "interval": [
+    "2026-11-23",
+    "2026-11-25"
+  ],
+  "source_turns_by_day": {
+    "2026-11-23": 1300,
+    "2026-11-24": 1991,
+    "2026-11-25": 1351
+  },
+  "excerpt_characters": 900,
+  "literal_matches": [
+    {
+      "date": "2026-11-24",
+      "speaker": "Mike Wood (Kingswinford and South Staffordshire) (Con)",
+      "route_id": "contribution/commons-2026-11-24-debate-b1c4dfb6-f4e7-4972-95cb-e93c63e2ed4b-47e6826f-148d-4031-babc-75d26703871e.md",
+      "url": "https://hansard.parliament.uk/Commons/2026-11-24/debates/B1C4DFB6-F4E7-4972-95CB-E93C63E2ED4B/CivilServicePensionScheme#contribution-47E6826F-148D-4031-BABC-75D26703871E",
+      "first_match_offset": 1047,
+      "within_phone_excerpt": false,
+      "source_value_sha256": "808276afa400b7599a56f8cff13f7f7f55f2e585b852deafc95fe5f2b234f411",
+      "source_api": "https://hansard-api.parliament.uk/debates/debate/409f5193-5eb3-4916-b9da-67bd30b20b3c.json"
+    },
+    {
+      "date": "2026-11-24",
+      "speaker": "Andy McDonald (Middlesbrough and Thornaby East) (Lab)",
+      "route_id": "contribution/commons-2026-11-24-debate-b1c4dfb6-f4e7-4972-95cb-e93c63e2ed4b-c5d39272-f04c-4c72-b5aa-e873b1d845d8.md",
+      "url": "https://hansard.parliament.uk/Commons/2026-11-24/debates/B1C4DFB6-F4E7-4972-95CB-E93C63E2ED4B/CivilServicePensionScheme#contribution-C5D39272-F04C-4C72-B5AA-E873B1D845D8",
+      "first_match_offset": 225,
+      "within_phone_excerpt": true,
+      "source_value_sha256": "f2d18f4608eaaf3df059af157ff44eada952e862e8419e4ea9a5010b3dbf6a02",
+      "source_api": "https://hansard-api.parliament.uk/debates/debate/409f5193-5eb3-4916-b9da-67bd30b20b3c.json"
+    }
+  ]
+}

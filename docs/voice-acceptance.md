@@ -1,5 +1,7 @@
 # Use and test Hansard with your AI
 
+Compare starting links and trace missing requests with the [phone retrieval tests, results and operator guide](../evaluation/portable-retrieval-trials.md).
+
 ## Start on a phone
 
 Use the [full mobile demonstration](mobile-demonstration.md) to test setup, the spoken shortcut, a fresh captured question and the graph or timeline.

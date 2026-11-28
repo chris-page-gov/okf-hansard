@@ -1,0 +1,39 @@
+{
+  "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+  "concept": "synergy-dwp",
+  "interval": [
+    "2026-11-23",
+    "2026-11-25"
+  ],
+  "hops": [
+    {
+      "stage": "collection",
+      "url": "https://chris-page-gov.github.io/okf-hansard/november/hansard.json",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 6168,
+      "sha256": "5cf760f79eb16dd26c05e3a12ffdc08a9ecf69bde3a2bb97c23f853597257ef4",
+      "elapsed_ms": 61
+    },
+    {
+      "stage": "voice evidence",
+      "url": "https://chris-page-gov.github.io/okf-hansard/november/synergy-evidence.txt",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/plain",
+      "bytes": 12559,
+      "sha256": "2a121f49811976debbe9f69e30e3f55bf9faf52614f0adf87f9153adee55bbca",
+      "elapsed_ms": 52
+    }
+  ],
+  "expected": 2,
+  "found": [
+    "https://hansard.parliament.uk/Commons/2026-11-24/debates/B1C4DFB6-F4E7-4972-95CB-E93C63E2ED4B/CivilServicePensionScheme#contribution-C5D39272-F04C-4C72-B5AA-E873B1D845D8"
+  ],
+  "missing": [
+    "https://hansard.parliament.uk/Commons/2026-11-24/debates/B1C4DFB6-F4E7-4972-95CB-E93C63E2ED4B/CivilServicePensionScheme#contribution-47E6826F-148D-4031-BABC-75D26703871E"
+  ],
+  "other_in_range": [],
+  "all_literal_mentions_linked": false
+}
