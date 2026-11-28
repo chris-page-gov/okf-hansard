@@ -1,0 +1,40 @@
+{
+  "test": "25 November static controls on a local server under /nested/pub/",
+  "sections": 55,
+  "turns": 1351,
+  "source_day_sha256": "458a01268f16fa201db351cd1d4b961ad620a8df8cbc5673425f123413fc18b9",
+  "results": [
+    {
+      "variant": "html_absolute",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 9699,
+      "all_sections_equal": true,
+      "debate_followed": true
+    },
+    {
+      "variant": "html_relative",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 7994,
+      "all_sections_equal": true,
+      "debate_followed": true
+    },
+    {
+      "variant": "json_absolute",
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 12725,
+      "all_sections_equal": true,
+      "debate_followed": true
+    },
+    {
+      "variant": "json_relative",
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 11020,
+      "all_sections_equal": true,
+      "debate_followed": true
+    }
+  ]
+}

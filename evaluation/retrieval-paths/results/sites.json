@@ -1,0 +1,1771 @@
+{
+  "schema": "hansard-retrieval-probe.v1",
+  "client": "Hansard-OKF-Retrieval-Probe/1.0",
+  "budget": {
+    "requests_per_trial": 15,
+    "bytes_per_trial": 524288
+  },
+  "cases_sha256": "08ec6c7ee98939a0cda00677c84e41adc341a8a7e7f80733d310b2039a710be2",
+  "results": [
+    {
+      "trial": "44acbea6-e575-40ce-a1ac-020f6d91769c",
+      "case": "rural-roads",
+      "entry": "collection",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:30.940680+00:00",
+      "hops": [
+        {
+          "stage": "collection",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/collection.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 6476,
+          "sha256": "b0766c44abbfadd83aef256a23f31145a38f1f34b0b284e4d421f89a8df6e3c4",
+          "elapsed_ms": 317
+        },
+        {
+          "stage": "context",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/index.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 3309,
+          "sha256": "67ff9fbbf8c2223acc34abd424e93ef6f53d56d5d00007ae73fe4eafdb32a465",
+          "elapsed_ms": 215
+        },
+        {
+          "stage": "day",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 8249,
+          "sha256": "97619f9321af77ec5c2a235ab572c53ee607d8148cc859021422e5bc5b8ddc85",
+          "elapsed_ms": 174
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/cee553cedd63371c693b-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 15747,
+          "sha256": "7cc38af5c9bd89a0752f5740647e855a46648203d2e733a333026be12a1288a4",
+          "elapsed_ms": 176
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/cee553cedd63371c693b-1.html#turn-2",
+        "heading": "Turn 2 · Jim Shannon (Strangford) (DUP)",
+        "excerpt_sha256": "cc56ea7d4358743613fa8c7937c6d6e381f7da589dafdb4e24f950ffcab59039",
+        "route_id": "contribution/commons-2026-11-25-westhall-848aa805-bb39-4ccf-812c-db2373b0b219-b9120a09-23ea-480b-8470-5bf5816f8811.md",
+        "source_value_sha256": "cc56ea7d4358743613fa8c7937c6d6e381f7da589dafdb4e24f950ffcab59039",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-25/debates/848AA805-BB39-4CCF-812C-DB2373B0B219/DriverlessRoadVehiclesRegulation#contribution-B9120A09-23EA-480B-8470-5BF5816F8811",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 33781
+    },
+    {
+      "trial": "4a7d9f80-f633-490f-ab7c-4be994c47ebd",
+      "case": "rural-roads",
+      "entry": "interval",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:31.839598+00:00",
+      "hops": [
+        {
+          "stage": "collection",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/collection.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 6476,
+          "sha256": "b0766c44abbfadd83aef256a23f31145a38f1f34b0b284e4d421f89a8df6e3c4",
+          "elapsed_ms": 199
+        },
+        {
+          "stage": "range",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/ranges/2026-11-23/2026-11-25.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 630,
+          "sha256": "b3253dae5f487118c5790c6d36f2293b2341c7d7fc04461bc719b5419a50ae55",
+          "elapsed_ms": 144
+        },
+        {
+          "stage": "day",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 8249,
+          "sha256": "4af7be2c7c48506b28ab6ae8bd95e80f2862bf11a5cedbb55a63413c62d2ef5d",
+          "elapsed_ms": 183
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/cee553cedd63371c693b-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 15747,
+          "sha256": "c1732c1c2004c420dbca73bf0e6e00cd2781ebe3a5fb8175f4efc7c09eed7955",
+          "elapsed_ms": 155
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/cee553cedd63371c693b-1.html#turn-2",
+        "heading": "Turn 2 · Jim Shannon (Strangford) (DUP)",
+        "excerpt_sha256": "cc56ea7d4358743613fa8c7937c6d6e381f7da589dafdb4e24f950ffcab59039",
+        "route_id": "contribution/commons-2026-11-25-westhall-848aa805-bb39-4ccf-812c-db2373b0b219-b9120a09-23ea-480b-8470-5bf5816f8811.md",
+        "source_value_sha256": "cc56ea7d4358743613fa8c7937c6d6e381f7da589dafdb4e24f950ffcab59039",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-25/debates/848AA805-BB39-4CCF-812C-DB2373B0B219/DriverlessRoadVehiclesRegulation#contribution-B9120A09-23EA-480B-8470-5BF5816F8811",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 31102
+    },
+    {
+      "trial": "b4ce228b-b00f-4d55-9292-b8821652e19b",
+      "case": "rural-roads",
+      "entry": "context",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:32.545845+00:00",
+      "hops": [
+        {
+          "stage": "context",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/index.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 3309,
+          "sha256": "67ff9fbbf8c2223acc34abd424e93ef6f53d56d5d00007ae73fe4eafdb32a465",
+          "elapsed_ms": 233
+        },
+        {
+          "stage": "day",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 8249,
+          "sha256": "06cb2a1c5e98ed3003bedce2c0085ae93d6c68550a88279efa6ddff801a7f38b",
+          "elapsed_ms": 162
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/cee553cedd63371c693b-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 15747,
+          "sha256": "65e7704e9aeca7441f03a24b469e37a1bfff12a5ffdd70e3dbda24b3ea805428",
+          "elapsed_ms": 223
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/cee553cedd63371c693b-1.html#turn-2",
+        "heading": "Turn 2 · Jim Shannon (Strangford) (DUP)",
+        "excerpt_sha256": "cc56ea7d4358743613fa8c7937c6d6e381f7da589dafdb4e24f950ffcab59039",
+        "route_id": "contribution/commons-2026-11-25-westhall-848aa805-bb39-4ccf-812c-db2373b0b219-b9120a09-23ea-480b-8470-5bf5816f8811.md",
+        "source_value_sha256": "cc56ea7d4358743613fa8c7937c6d6e381f7da589dafdb4e24f950ffcab59039",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-25/debates/848AA805-BB39-4CCF-812C-DB2373B0B219/DriverlessRoadVehiclesRegulation#contribution-B9120A09-23EA-480B-8470-5BF5816F8811",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 27305
+    },
+    {
+      "trial": "766322ac-32b3-47f4-b5f3-421140837031",
+      "case": "rural-roads",
+      "entry": "day",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:33.189111+00:00",
+      "hops": [
+        {
+          "stage": "day",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 8249,
+          "sha256": "b10453edeb0204e49d12caec38f6ae0902b111f61b31dce6e8221c3e41256cc2",
+          "elapsed_ms": 161
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/cee553cedd63371c693b-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 15747,
+          "sha256": "259fe76fa7789149a323bc358698f1982ba194d4c24ffd938114bdad6fe56929",
+          "elapsed_ms": 221
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/cee553cedd63371c693b-1.html#turn-2",
+        "heading": "Turn 2 · Jim Shannon (Strangford) (DUP)",
+        "excerpt_sha256": "cc56ea7d4358743613fa8c7937c6d6e381f7da589dafdb4e24f950ffcab59039",
+        "route_id": "contribution/commons-2026-11-25-westhall-848aa805-bb39-4ccf-812c-db2373b0b219-b9120a09-23ea-480b-8470-5bf5816f8811.md",
+        "source_value_sha256": "cc56ea7d4358743613fa8c7937c6d6e381f7da589dafdb4e24f950ffcab59039",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-25/debates/848AA805-BB39-4CCF-812C-DB2373B0B219/DriverlessRoadVehiclesRegulation#contribution-B9120A09-23EA-480B-8470-5BF5816F8811",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 23996
+    },
+    {
+      "trial": "9de8e448-f4df-4014-9ce9-9356a1a81225",
+      "case": "rural-roads",
+      "entry": "turn",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:33.593846+00:00",
+      "hops": [
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/cee553cedd63371c693b-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 15747,
+          "sha256": "2cca165ec1c99a5e7867c1d44081cdf3f3c4304e3411b4c8e53fc07e5dd342cd",
+          "elapsed_ms": 232
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/cee553cedd63371c693b-1.html#turn-2",
+        "heading": "Turn 2 · Jim Shannon (Strangford) (DUP)",
+        "excerpt_sha256": "cc56ea7d4358743613fa8c7937c6d6e381f7da589dafdb4e24f950ffcab59039",
+        "route_id": "contribution/commons-2026-11-25-westhall-848aa805-bb39-4ccf-812c-db2373b0b219-b9120a09-23ea-480b-8470-5bf5816f8811.md",
+        "source_value_sha256": "cc56ea7d4358743613fa8c7937c6d6e381f7da589dafdb4e24f950ffcab59039",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-25/debates/848AA805-BB39-4CCF-812C-DB2373B0B219/DriverlessRoadVehiclesRegulation#contribution-B9120A09-23EA-480B-8470-5BF5816F8811",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 15747
+    },
+    {
+      "trial": "9e64683f-2b2d-48f9-9cbf-c2831b8da8a6",
+      "case": "synergy-insourcing",
+      "entry": "collection",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:33.847202+00:00",
+      "hops": [
+        {
+          "stage": "collection",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/collection.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 6476,
+          "sha256": "b0766c44abbfadd83aef256a23f31145a38f1f34b0b284e4d421f89a8df6e3c4",
+          "elapsed_ms": 247
+        },
+        {
+          "stage": "context",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/index.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 3309,
+          "sha256": "67ff9fbbf8c2223acc34abd424e93ef6f53d56d5d00007ae73fe4eafdb32a465",
+          "elapsed_ms": 147
+        },
+        {
+          "stage": "day",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 7611,
+          "sha256": "ad5f93880416f2467ec2b34ad18d1e4f210e9cdf4bba4b94ee80c30666fb70c5",
+          "elapsed_ms": 199
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 15137,
+          "sha256": "ffb64da2a395590ccd1cd8c78a66fb50dc3f037dcdc2509f204d251a3f0999f7",
+          "elapsed_ms": 184
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-2.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 15018,
+          "sha256": "7a35a72a299e84258e4b81ef8c1478cf2287258ddc757d1345a40b2cf8ccdc7f",
+          "elapsed_ms": 235
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-3.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 14588,
+          "sha256": "bdbf0a2fd343f043d3362d4d4de163b01b1543bf19b2774e67d385235f0c7197",
+          "elapsed_ms": 137
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-4.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 14960,
+          "sha256": "5d2e2990d820609da464af2033a87262319af65654bcfd702db8b015242e35a7",
+          "elapsed_ms": 239
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-5.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 14979,
+          "sha256": "c379c89f2f31eeeadc39d2be84603b2f0efc562ba58bb9e35e970160973f50ab",
+          "elapsed_ms": 155
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-6.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13060,
+          "sha256": "05e5449baa03a14b108934f8e388f78b166049465ba198aa31c2c426bd4079b9",
+          "elapsed_ms": 134
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-7.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 14877,
+          "sha256": "8b49377501fd1ad9a12114b1c13af5057a870972bed826bc45a4fec684c6d9f2",
+          "elapsed_ms": 239
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-7.html#turn-49",
+        "heading": "Turn 49 · Andy McDonald (Middlesbrough and Thornaby East) (Lab)",
+        "excerpt_sha256": "f2d18f4608eaaf3df059af157ff44eada952e862e8419e4ea9a5010b3dbf6a02",
+        "route_id": "contribution/commons-2026-11-24-debate-b1c4dfb6-f4e7-4972-95cb-e93c63e2ed4b-c5d39272-f04c-4c72-b5aa-e873b1d845d8.md",
+        "source_value_sha256": "f2d18f4608eaaf3df059af157ff44eada952e862e8419e4ea9a5010b3dbf6a02",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-24/debates/B1C4DFB6-F4E7-4972-95CB-E93C63E2ED4B/CivilServicePensionScheme#contribution-C5D39272-F04C-4C72-B5AA-E873B1D845D8",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 120015
+    },
+    {
+      "trial": "060fe2e9-cd22-4ac4-8053-31d3987b287f",
+      "case": "synergy-insourcing",
+      "entry": "interval",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:35.792019+00:00",
+      "hops": [
+        {
+          "stage": "collection",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/collection.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 6476,
+          "sha256": "b0766c44abbfadd83aef256a23f31145a38f1f34b0b284e4d421f89a8df6e3c4",
+          "elapsed_ms": 177
+        },
+        {
+          "stage": "range",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/ranges/2026-11-23/2026-11-25.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 630,
+          "sha256": "b3253dae5f487118c5790c6d36f2293b2341c7d7fc04461bc719b5419a50ae55",
+          "elapsed_ms": 225
+        },
+        {
+          "stage": "day",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 7611,
+          "sha256": "9a8f93e102e36745f12a3108a88f5cefacd646aaa3074cdad3624ad4af06dd49",
+          "elapsed_ms": 165
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 15137,
+          "sha256": "7122e172fac3eb23fcd62cbba1e00b4ecfd304fbe07a6efc7561ed71d6bacdba",
+          "elapsed_ms": 173
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-2.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 15018,
+          "sha256": "731898dbef6f3847b906e1063edde933efa60d28d1bcd162090551b079a3613b",
+          "elapsed_ms": 182
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-3.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 14588,
+          "sha256": "bff57d256a17d3542eaf1004dfb7a137dc1d68195cddf3344257b02c2cd2341e",
+          "elapsed_ms": 164
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-4.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 14960,
+          "sha256": "e7c6a40893803a8f0d0e2e978c5cc2027e77cb0370ead9f640f9de2beb064ddb",
+          "elapsed_ms": 179
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-5.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 14979,
+          "sha256": "3b18026a4d6e7179f78f7c1ec57e5b3174036b1b7db6858ed70b3c436963a313",
+          "elapsed_ms": 177
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-6.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13060,
+          "sha256": "80208b405610ae2da6238461031a47df5a4fff247658d64e18c321d942122e40",
+          "elapsed_ms": 226
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-7.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 14877,
+          "sha256": "3be2af4302767ddcbf91a569ffe400a12d30b61b2ac2d73e012cfe1da312349e",
+          "elapsed_ms": 184
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-7.html#turn-49",
+        "heading": "Turn 49 · Andy McDonald (Middlesbrough and Thornaby East) (Lab)",
+        "excerpt_sha256": "f2d18f4608eaaf3df059af157ff44eada952e862e8419e4ea9a5010b3dbf6a02",
+        "route_id": "contribution/commons-2026-11-24-debate-b1c4dfb6-f4e7-4972-95cb-e93c63e2ed4b-c5d39272-f04c-4c72-b5aa-e873b1d845d8.md",
+        "source_value_sha256": "f2d18f4608eaaf3df059af157ff44eada952e862e8419e4ea9a5010b3dbf6a02",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-24/debates/B1C4DFB6-F4E7-4972-95CB-E93C63E2ED4B/CivilServicePensionScheme#contribution-C5D39272-F04C-4C72-B5AA-E873B1D845D8",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 117336
+    },
+    {
+      "trial": "68c2a2f7-866d-4b46-bea3-d96e6e4402c2",
+      "case": "synergy-insourcing",
+      "entry": "context",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:37.671994+00:00",
+      "hops": [
+        {
+          "stage": "context",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/index.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 3309,
+          "sha256": "67ff9fbbf8c2223acc34abd424e93ef6f53d56d5d00007ae73fe4eafdb32a465",
+          "elapsed_ms": 234
+        },
+        {
+          "stage": "day",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 7611,
+          "sha256": "ed3c02a50b269f7a22379230e1524f49c6eec3959c248b5217db0bd842f08690",
+          "elapsed_ms": 154
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 15137,
+          "sha256": "d45bdd3a5f7e6025678e81e4cc0aaca7603a2db0cd43856e0f182e53f31fd198",
+          "elapsed_ms": 230
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-2.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 15018,
+          "sha256": "dd23dc84c33e7d6793fa3923ebb9c1aa01ceabbf90f752d7e42531d2cdd762da",
+          "elapsed_ms": 178
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-3.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 14588,
+          "sha256": "7b46b367ab36e1fb3576f3b66ab6d0146f0ab57c0342d08cf69a4de49ad865aa",
+          "elapsed_ms": 159
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-4.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 14960,
+          "sha256": "64cd6ec78e4f2a14e4df02e3c3a950a602ba9277f20ca629bd7c276c43defa7d",
+          "elapsed_ms": 183
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-5.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 14979,
+          "sha256": "637063e6fdf5636c4d64cefb284fb01edf3bda118a801d43156fea70e8313c86",
+          "elapsed_ms": 139
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-6.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13060,
+          "sha256": "7a424700550ea1a138f46b3ed28a819137e2ab54449a8154193f7a92bbe620d5",
+          "elapsed_ms": 127
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-7.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 14877,
+          "sha256": "5acab797f0b22ffc8330a9bbdd685b5e82867dca767703dce15ba46b62c19c12",
+          "elapsed_ms": 125
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-7.html#turn-49",
+        "heading": "Turn 49 · Andy McDonald (Middlesbrough and Thornaby East) (Lab)",
+        "excerpt_sha256": "f2d18f4608eaaf3df059af157ff44eada952e862e8419e4ea9a5010b3dbf6a02",
+        "route_id": "contribution/commons-2026-11-24-debate-b1c4dfb6-f4e7-4972-95cb-e93c63e2ed4b-c5d39272-f04c-4c72-b5aa-e873b1d845d8.md",
+        "source_value_sha256": "f2d18f4608eaaf3df059af157ff44eada952e862e8419e4ea9a5010b3dbf6a02",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-24/debates/B1C4DFB6-F4E7-4972-95CB-E93C63E2ED4B/CivilServicePensionScheme#contribution-C5D39272-F04C-4C72-B5AA-E873B1D845D8",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 113539
+    },
+    {
+      "trial": "58bca0ae-d628-4d6d-9a58-9bef8c6dfc60",
+      "case": "synergy-insourcing",
+      "entry": "day",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:39.228833+00:00",
+      "hops": [
+        {
+          "stage": "day",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 7611,
+          "sha256": "8f1e7e4555da9ad816019b6a43cab915b5b7dba571ca508513e08d2faa71d5d5",
+          "elapsed_ms": 257
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 15137,
+          "sha256": "be271d19692f1fb193a97b19d4462315906c8262c5ca9761a9610da348403474",
+          "elapsed_ms": 203
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-2.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 15018,
+          "sha256": "2301cae43a22d57cb0a669c9f03c060ab394e68510d0d52d2a8d61048a2e57aa",
+          "elapsed_ms": 174
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-3.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 14588,
+          "sha256": "294b91cd3bd35d81b13673d4101bac7e561421f31a60c43ee36677e92ca65969",
+          "elapsed_ms": 171
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-4.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 14960,
+          "sha256": "481d9712f32a0fd42b8d6f465e59a3f4752ec2e1dbbb78d865d67d1ab22760f0",
+          "elapsed_ms": 159
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-5.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 14979,
+          "sha256": "e3f55f09598d2e220a63808d79127ac824ec5b5b8b645f05d3e2c859733603c9",
+          "elapsed_ms": 208
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-6.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13060,
+          "sha256": "c9eb07f92b797a1daf5ffc25609f147d8118aca0de7a97ea8025800dcf19ec2d",
+          "elapsed_ms": 170
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-7.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 14877,
+          "sha256": "c8b193929c6c5637b603399b43574cf5fdcfa8c66a83cd33babf9c3f787fc7a8",
+          "elapsed_ms": 191
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-7.html#turn-49",
+        "heading": "Turn 49 · Andy McDonald (Middlesbrough and Thornaby East) (Lab)",
+        "excerpt_sha256": "f2d18f4608eaaf3df059af157ff44eada952e862e8419e4ea9a5010b3dbf6a02",
+        "route_id": "contribution/commons-2026-11-24-debate-b1c4dfb6-f4e7-4972-95cb-e93c63e2ed4b-c5d39272-f04c-4c72-b5aa-e873b1d845d8.md",
+        "source_value_sha256": "f2d18f4608eaaf3df059af157ff44eada952e862e8419e4ea9a5010b3dbf6a02",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-24/debates/B1C4DFB6-F4E7-4972-95CB-E93C63E2ED4B/CivilServicePensionScheme#contribution-C5D39272-F04C-4C72-B5AA-E873B1D845D8",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 110230
+    },
+    {
+      "trial": "c46e80ed-024c-4c65-9ac7-1e8cfa038353",
+      "case": "synergy-insourcing",
+      "entry": "turn",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:40.789668+00:00",
+      "hops": [
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-7.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 14877,
+          "sha256": "346c2cbac309f10768f83992940aff50bc6070ba12767fe13e2d937ebc54a7eb",
+          "elapsed_ms": 249
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-7.html#turn-49",
+        "heading": "Turn 49 · Andy McDonald (Middlesbrough and Thornaby East) (Lab)",
+        "excerpt_sha256": "f2d18f4608eaaf3df059af157ff44eada952e862e8419e4ea9a5010b3dbf6a02",
+        "route_id": "contribution/commons-2026-11-24-debate-b1c4dfb6-f4e7-4972-95cb-e93c63e2ed4b-c5d39272-f04c-4c72-b5aa-e873b1d845d8.md",
+        "source_value_sha256": "f2d18f4608eaaf3df059af157ff44eada952e862e8419e4ea9a5010b3dbf6a02",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-24/debates/B1C4DFB6-F4E7-4972-95CB-E93C63E2ED4B/CivilServicePensionScheme#contribution-C5D39272-F04C-4C72-B5AA-E873B1D845D8",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 14877
+    },
+    {
+      "trial": "f6dbb7a5-8e2d-4866-8790-02ebc418e5ec",
+      "case": "carbon-price",
+      "entry": "collection",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:41.060127+00:00",
+      "hops": [
+        {
+          "stage": "collection",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/collection.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 6476,
+          "sha256": "b0766c44abbfadd83aef256a23f31145a38f1f34b0b284e4d421f89a8df6e3c4",
+          "elapsed_ms": 169
+        },
+        {
+          "stage": "context",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/index.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 3309,
+          "sha256": "67ff9fbbf8c2223acc34abd424e93ef6f53d56d5d00007ae73fe4eafdb32a465",
+          "elapsed_ms": 208
+        },
+        {
+          "stage": "day",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-23/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 6588,
+          "sha256": "aa60b24c56008eac12c6fc99855fdb9f2ff06ebe88d449adb2fe65ac143e4a42",
+          "elapsed_ms": 179
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-23/82670338a31be8a65aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 4282,
+          "sha256": "f879aa6dd76251db4305ba3bd09906735db2794e09abba7469fd5167e26f9787",
+          "elapsed_ms": 131
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-23/82670338a31be8a65aac-1.html#turn-1",
+        "heading": "Turn 1 · The Financial Secretary to the Treasury and Paymaster General (James Murray)",
+        "excerpt_sha256": "0d90890025b1b70a019b4decc111477164f07acb6ba58eb37ba1b7fbc4c901a2",
+        "route_id": "contribution/commons-2026-11-23-wms-2611237000006-da169c8b-7cb9-4241-93fa-5ca2ead17931.md",
+        "source_value_sha256": "f44e174e39b954e3ef5b66cae67c13f34d3668932ff88eeed46fb0b8694e2112",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-23/debates/2611237000006/UK-EUEmissionTradingSystemsLinkingAgreement#contribution-DA169C8B-7CB9-4241-93FA-5CA2EAD17931",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 20655
+    },
+    {
+      "trial": "645fd143-c898-4a53-9ccd-780a2e1daa3e",
+      "case": "carbon-price",
+      "entry": "interval",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:41.770813+00:00",
+      "hops": [
+        {
+          "stage": "collection",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/collection.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 6476,
+          "sha256": "b0766c44abbfadd83aef256a23f31145a38f1f34b0b284e4d421f89a8df6e3c4",
+          "elapsed_ms": 191
+        },
+        {
+          "stage": "range",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/ranges/2026-11-23/2026-11-25.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 630,
+          "sha256": "b3253dae5f487118c5790c6d36f2293b2341c7d7fc04461bc719b5419a50ae55",
+          "elapsed_ms": 128
+        },
+        {
+          "stage": "day",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-23/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 6588,
+          "sha256": "28a97bc0f5f9df487df3bb1b14567da2e03bf2794c748b28e579dc9367c223ae",
+          "elapsed_ms": 159
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-23/82670338a31be8a65aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 4282,
+          "sha256": "95fa54eaf853eb56d3f435858d0d33fc97ce0fdc88e260138b2e111a8f09584f",
+          "elapsed_ms": 236
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-23/82670338a31be8a65aac-1.html#turn-1",
+        "heading": "Turn 1 · The Financial Secretary to the Treasury and Paymaster General (James Murray)",
+        "excerpt_sha256": "0d90890025b1b70a019b4decc111477164f07acb6ba58eb37ba1b7fbc4c901a2",
+        "route_id": "contribution/commons-2026-11-23-wms-2611237000006-da169c8b-7cb9-4241-93fa-5ca2ead17931.md",
+        "source_value_sha256": "f44e174e39b954e3ef5b66cae67c13f34d3668932ff88eeed46fb0b8694e2112",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-23/debates/2611237000006/UK-EUEmissionTradingSystemsLinkingAgreement#contribution-DA169C8B-7CB9-4241-93FA-5CA2EAD17931",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 17976
+    },
+    {
+      "trial": "a2779265-5e94-405a-a253-f233d3adafa0",
+      "case": "carbon-price",
+      "entry": "context",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:42.509473+00:00",
+      "hops": [
+        {
+          "stage": "context",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/index.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 3309,
+          "sha256": "67ff9fbbf8c2223acc34abd424e93ef6f53d56d5d00007ae73fe4eafdb32a465",
+          "elapsed_ms": 160
+        },
+        {
+          "stage": "day",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-23/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 6588,
+          "sha256": "a852256a08d7be1deedf2504d23f974c5800b56deeba4d221d5060d6f98a0cf1",
+          "elapsed_ms": 189
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-23/82670338a31be8a65aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 4282,
+          "sha256": "3d967b2ae804f83054e98e0fbb4aed3af6420c626bb5a44d35cc975b890aec23",
+          "elapsed_ms": 148
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-23/82670338a31be8a65aac-1.html#turn-1",
+        "heading": "Turn 1 · The Financial Secretary to the Treasury and Paymaster General (James Murray)",
+        "excerpt_sha256": "0d90890025b1b70a019b4decc111477164f07acb6ba58eb37ba1b7fbc4c901a2",
+        "route_id": "contribution/commons-2026-11-23-wms-2611237000006-da169c8b-7cb9-4241-93fa-5ca2ead17931.md",
+        "source_value_sha256": "f44e174e39b954e3ef5b66cae67c13f34d3668932ff88eeed46fb0b8694e2112",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-23/debates/2611237000006/UK-EUEmissionTradingSystemsLinkingAgreement#contribution-DA169C8B-7CB9-4241-93FA-5CA2EAD17931",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 14179
+    },
+    {
+      "trial": "0baaadc6-5042-4261-a5ab-45bda5359d24",
+      "case": "carbon-price",
+      "entry": "day",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:43.029848+00:00",
+      "hops": [
+        {
+          "stage": "day",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-23/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 6588,
+          "sha256": "794401696da2ff439a052d20690d52c9ad58c776b567a8b8225995dbefa2f6a5",
+          "elapsed_ms": 132
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-23/82670338a31be8a65aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 4282,
+          "sha256": "6766b3fd162a82a682f1081a62125c570a1d215b08b299a8c2368d894e64fb45",
+          "elapsed_ms": 147
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-23/82670338a31be8a65aac-1.html#turn-1",
+        "heading": "Turn 1 · The Financial Secretary to the Treasury and Paymaster General (James Murray)",
+        "excerpt_sha256": "0d90890025b1b70a019b4decc111477164f07acb6ba58eb37ba1b7fbc4c901a2",
+        "route_id": "contribution/commons-2026-11-23-wms-2611237000006-da169c8b-7cb9-4241-93fa-5ca2ead17931.md",
+        "source_value_sha256": "f44e174e39b954e3ef5b66cae67c13f34d3668932ff88eeed46fb0b8694e2112",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-23/debates/2611237000006/UK-EUEmissionTradingSystemsLinkingAgreement#contribution-DA169C8B-7CB9-4241-93FA-5CA2EAD17931",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 10870
+    },
+    {
+      "trial": "29c9a056-c251-4762-99a4-7069072b4f5d",
+      "case": "carbon-price",
+      "entry": "turn",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:43.329573+00:00",
+      "hops": [
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-23/82670338a31be8a65aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 4282,
+          "sha256": "c5629f36f410c13ab42a38965289edc23ecba2157ea420636bed3f2509f12b64",
+          "elapsed_ms": 204
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-23/82670338a31be8a65aac-1.html#turn-1",
+        "heading": "Turn 1 · The Financial Secretary to the Treasury and Paymaster General (James Murray)",
+        "excerpt_sha256": "0d90890025b1b70a019b4decc111477164f07acb6ba58eb37ba1b7fbc4c901a2",
+        "route_id": "contribution/commons-2026-11-23-wms-2611237000006-da169c8b-7cb9-4241-93fa-5ca2ead17931.md",
+        "source_value_sha256": "f44e174e39b954e3ef5b66cae67c13f34d3668932ff88eeed46fb0b8694e2112",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-23/debates/2611237000006/UK-EUEmissionTradingSystemsLinkingAgreement#contribution-DA169C8B-7CB9-4241-93FA-5CA2EAD17931",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 4282
+    },
+    {
+      "trial": "4d074e00-47a6-425e-a3cd-072b5661cf57",
+      "case": "language-test",
+      "entry": "collection",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:43.547006+00:00",
+      "hops": [
+        {
+          "stage": "collection",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/collection.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 6476,
+          "sha256": "b0766c44abbfadd83aef256a23f31145a38f1f34b0b284e4d421f89a8df6e3c4",
+          "elapsed_ms": 139
+        },
+        {
+          "stage": "context",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/index.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 3309,
+          "sha256": "67ff9fbbf8c2223acc34abd424e93ef6f53d56d5d00007ae73fe4eafdb32a465",
+          "elapsed_ms": 157
+        },
+        {
+          "stage": "day",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 8249,
+          "sha256": "5d95a973b026bbd396497e2f2164858591e20dcd14fe3b7aebb8916db99fc9b5",
+          "elapsed_ms": 216
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 12231,
+          "sha256": "24ea1e2a48fe4392d0cd46d92c682afaa5fced33c11d04cf17c4c065375f9bfc",
+          "elapsed_ms": 169
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html#turn-3",
+        "heading": "Turn 3 · Lord Davies of Gower",
+        "excerpt_sha256": "228e185d366240f712f782753e0796d0f035d2e2d57b6f072716c5cb90e0f769",
+        "route_id": "contribution/lords-2026-11-25-debate-dd6ff376-c072-42bd-b7cd-fa1f0a1c983b-804df063-2030-4a09-a493-ee322812d969.md",
+        "source_value_sha256": "228e185d366240f712f782753e0796d0f035d2e2d57b6f072716c5cb90e0f769",
+        "official_url": "https://hansard.parliament.uk/Lords/2026-11-25/debates/DD6FF376-C072-42BD-B7CD-FA1F0A1C983B/HomeOfficeEnglishLanguageTest#contribution-804DF063-2030-4A09-A493-EE322812D969",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 30265
+    },
+    {
+      "trial": "16c6fda6-ce86-425d-b93a-56602a62b7e8",
+      "case": "language-test",
+      "entry": "interval",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:44.260401+00:00",
+      "hops": [
+        {
+          "stage": "collection",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/collection.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 6476,
+          "sha256": "b0766c44abbfadd83aef256a23f31145a38f1f34b0b284e4d421f89a8df6e3c4",
+          "elapsed_ms": 139
+        },
+        {
+          "stage": "range",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/ranges/2026-11-23/2026-11-25.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 630,
+          "sha256": "b3253dae5f487118c5790c6d36f2293b2341c7d7fc04461bc719b5419a50ae55",
+          "elapsed_ms": 182
+        },
+        {
+          "stage": "day",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 8249,
+          "sha256": "17e3e5cc690ae3ef7f7f6150e46a8fe39104fd8c9e6fa21ed01c8d556081f71d",
+          "elapsed_ms": 160
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 12231,
+          "sha256": "e1312b8ed96261a214599abf640858ab798185039a4bef49bc6cd0468a644b1d",
+          "elapsed_ms": 200
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html#turn-3",
+        "heading": "Turn 3 · Lord Davies of Gower",
+        "excerpt_sha256": "228e185d366240f712f782753e0796d0f035d2e2d57b6f072716c5cb90e0f769",
+        "route_id": "contribution/lords-2026-11-25-debate-dd6ff376-c072-42bd-b7cd-fa1f0a1c983b-804df063-2030-4a09-a493-ee322812d969.md",
+        "source_value_sha256": "228e185d366240f712f782753e0796d0f035d2e2d57b6f072716c5cb90e0f769",
+        "official_url": "https://hansard.parliament.uk/Lords/2026-11-25/debates/DD6FF376-C072-42BD-B7CD-FA1F0A1C983B/HomeOfficeEnglishLanguageTest#contribution-804DF063-2030-4A09-A493-EE322812D969",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 27586
+    },
+    {
+      "trial": "d2b63ad0-3667-46ee-9e31-f04264ec9e90",
+      "case": "language-test",
+      "entry": "context",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:44.966383+00:00",
+      "hops": [
+        {
+          "stage": "context",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/index.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 3309,
+          "sha256": "67ff9fbbf8c2223acc34abd424e93ef6f53d56d5d00007ae73fe4eafdb32a465",
+          "elapsed_ms": 229
+        },
+        {
+          "stage": "day",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 8249,
+          "sha256": "806da03fb79ee93db6da94eb304ab75dee7a723d1e00e789d0ed33475a464931",
+          "elapsed_ms": 167
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 12231,
+          "sha256": "11658e24618568097f1e4608c5dce3c9fdbbb7f4e28cdf02146147d74b919b77",
+          "elapsed_ms": 162
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html#turn-3",
+        "heading": "Turn 3 · Lord Davies of Gower",
+        "excerpt_sha256": "228e185d366240f712f782753e0796d0f035d2e2d57b6f072716c5cb90e0f769",
+        "route_id": "contribution/lords-2026-11-25-debate-dd6ff376-c072-42bd-b7cd-fa1f0a1c983b-804df063-2030-4a09-a493-ee322812d969.md",
+        "source_value_sha256": "228e185d366240f712f782753e0796d0f035d2e2d57b6f072716c5cb90e0f769",
+        "official_url": "https://hansard.parliament.uk/Lords/2026-11-25/debates/DD6FF376-C072-42BD-B7CD-FA1F0A1C983B/HomeOfficeEnglishLanguageTest#contribution-804DF063-2030-4A09-A493-EE322812D969",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 23789
+    },
+    {
+      "trial": "b40880a8-0ea3-4565-a477-c78262d8b0a6",
+      "case": "language-test",
+      "entry": "day",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:45.549925+00:00",
+      "hops": [
+        {
+          "stage": "day",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 8249,
+          "sha256": "535273028f86c0070d02a675aa371317004bef487853859941a3c8f9c76f1dfa",
+          "elapsed_ms": 198
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 12231,
+          "sha256": "9ab2fd3430e989b78ac060f9c00f59aaa170630421c79421063014db7ea90678",
+          "elapsed_ms": 154
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html#turn-3",
+        "heading": "Turn 3 · Lord Davies of Gower",
+        "excerpt_sha256": "228e185d366240f712f782753e0796d0f035d2e2d57b6f072716c5cb90e0f769",
+        "route_id": "contribution/lords-2026-11-25-debate-dd6ff376-c072-42bd-b7cd-fa1f0a1c983b-804df063-2030-4a09-a493-ee322812d969.md",
+        "source_value_sha256": "228e185d366240f712f782753e0796d0f035d2e2d57b6f072716c5cb90e0f769",
+        "official_url": "https://hansard.parliament.uk/Lords/2026-11-25/debates/DD6FF376-C072-42BD-B7CD-FA1F0A1C983B/HomeOfficeEnglishLanguageTest#contribution-804DF063-2030-4A09-A493-EE322812D969",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 20480
+    },
+    {
+      "trial": "e9a46b1e-3d70-45d8-8d8d-ce39098e2277",
+      "case": "language-test",
+      "entry": "turn",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:45.926372+00:00",
+      "hops": [
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 12231,
+          "sha256": "673bdd4de40a366febe9e3f50237e57cec75b65e3f670fdd8f6edb5f8b2a7c01",
+          "elapsed_ms": 129
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html#turn-3",
+        "heading": "Turn 3 · Lord Davies of Gower",
+        "excerpt_sha256": "228e185d366240f712f782753e0796d0f035d2e2d57b6f072716c5cb90e0f769",
+        "route_id": "contribution/lords-2026-11-25-debate-dd6ff376-c072-42bd-b7cd-fa1f0a1c983b-804df063-2030-4a09-a493-ee322812d969.md",
+        "source_value_sha256": "228e185d366240f712f782753e0796d0f035d2e2d57b6f072716c5cb90e0f769",
+        "official_url": "https://hansard.parliament.uk/Lords/2026-11-25/debates/DD6FF376-C072-42BD-B7CD-FA1F0A1C983B/HomeOfficeEnglishLanguageTest#contribution-804DF063-2030-4A09-A493-EE322812D969",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 12231
+    },
+    {
+      "trial": "7c19f8b3-2ad9-4bea-b257-efdf07af7922",
+      "case": "section-only",
+      "entry": "collection",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:46.077870+00:00",
+      "hops": [
+        {
+          "stage": "collection",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/collection.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 6476,
+          "sha256": "b0766c44abbfadd83aef256a23f31145a38f1f34b0b284e4d421f89a8df6e3c4",
+          "elapsed_ms": 222
+        },
+        {
+          "stage": "context",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/index.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 3309,
+          "sha256": "67ff9fbbf8c2223acc34abd424e93ef6f53d56d5d00007ae73fe4eafdb32a465",
+          "elapsed_ms": 162
+        },
+        {
+          "stage": "day",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 8249,
+          "sha256": "202ba3d8c8e86a1f4d99ab1283c031ce634592a59b6ea0e636f7d35aa7ed5f8a",
+          "elapsed_ms": 215
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 12231,
+          "sha256": "ea4f2d65746754a9d52cc7ebf2472f1c549d9f3da4af3874c204ee64e3b90eef",
+          "elapsed_ms": 142
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html#turn-2",
+        "heading": "Turn 2 · Speaker unlabelled",
+        "excerpt_sha256": "2931d4b0626e3e495d9423d3e55afd8b763827cf4b75ec457eb5df0f86db5bd9",
+        "route_id": "contribution/lords-2026-11-25-debate-dd6ff376-c072-42bd-b7cd-fa1f0a1c983b-51161978.md",
+        "source_value_sha256": "2931d4b0626e3e495d9423d3e55afd8b763827cf4b75ec457eb5df0f86db5bd9",
+        "official_url": "https://hansard.parliament.uk/Lords/2026-11-25/debates/DD6FF376-C072-42BD-B7CD-FA1F0A1C983B/HomeOfficeEnglishLanguageTest",
+        "citation_level": "section",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 30265
+    },
+    {
+      "trial": "b71dfd07-ee27-459e-9bb4-4216847d0d0c",
+      "case": "section-only",
+      "entry": "interval",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:46.844479+00:00",
+      "hops": [
+        {
+          "stage": "collection",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/collection.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 6476,
+          "sha256": "b0766c44abbfadd83aef256a23f31145a38f1f34b0b284e4d421f89a8df6e3c4",
+          "elapsed_ms": 165
+        },
+        {
+          "stage": "range",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/ranges/2026-11-23/2026-11-25.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 630,
+          "sha256": "b3253dae5f487118c5790c6d36f2293b2341c7d7fc04461bc719b5419a50ae55",
+          "elapsed_ms": 195
+        },
+        {
+          "stage": "day",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 8249,
+          "sha256": "95415899586a9a353037548b509b29c998bfdbda55adfe2a3b17223cc507d9cc",
+          "elapsed_ms": 155
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 12231,
+          "sha256": "a16b96abea745b8ecc45cfd5094cc73d996e4cbb54bd134afce520d7ad56a2b3",
+          "elapsed_ms": 163
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html#turn-2",
+        "heading": "Turn 2 · Speaker unlabelled",
+        "excerpt_sha256": "2931d4b0626e3e495d9423d3e55afd8b763827cf4b75ec457eb5df0f86db5bd9",
+        "route_id": "contribution/lords-2026-11-25-debate-dd6ff376-c072-42bd-b7cd-fa1f0a1c983b-51161978.md",
+        "source_value_sha256": "2931d4b0626e3e495d9423d3e55afd8b763827cf4b75ec457eb5df0f86db5bd9",
+        "official_url": "https://hansard.parliament.uk/Lords/2026-11-25/debates/DD6FF376-C072-42BD-B7CD-FA1F0A1C983B/HomeOfficeEnglishLanguageTest",
+        "citation_level": "section",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 27586
+    },
+    {
+      "trial": "79dff0f7-ac07-45f9-9e34-eff7ab3e911e",
+      "case": "section-only",
+      "entry": "context",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:47.533259+00:00",
+      "hops": [
+        {
+          "stage": "context",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/index.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 3309,
+          "sha256": "67ff9fbbf8c2223acc34abd424e93ef6f53d56d5d00007ae73fe4eafdb32a465",
+          "elapsed_ms": 195
+        },
+        {
+          "stage": "day",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 8249,
+          "sha256": "92da7b7a6e64646bb17bc2092db5c50de0abe28af8467527332e0b3147f9817f",
+          "elapsed_ms": 132
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 12231,
+          "sha256": "33ec3e070fd7f915f82de7de76e51b99eb4b38201f788ba0658abaed19b61eea",
+          "elapsed_ms": 390
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html#turn-2",
+        "heading": "Turn 2 · Speaker unlabelled",
+        "excerpt_sha256": "2931d4b0626e3e495d9423d3e55afd8b763827cf4b75ec457eb5df0f86db5bd9",
+        "route_id": "contribution/lords-2026-11-25-debate-dd6ff376-c072-42bd-b7cd-fa1f0a1c983b-51161978.md",
+        "source_value_sha256": "2931d4b0626e3e495d9423d3e55afd8b763827cf4b75ec457eb5df0f86db5bd9",
+        "official_url": "https://hansard.parliament.uk/Lords/2026-11-25/debates/DD6FF376-C072-42BD-B7CD-FA1F0A1C983B/HomeOfficeEnglishLanguageTest",
+        "citation_level": "section",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 23789
+    },
+    {
+      "trial": "4955653a-d388-46fd-abe8-bc919ef89918",
+      "case": "section-only",
+      "entry": "day",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:48.273128+00:00",
+      "hops": [
+        {
+          "stage": "day",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 8249,
+          "sha256": "5d3fa83e6c5589df43c79d482124a40544d5e2148879b287927a162a6479960f",
+          "elapsed_ms": 187
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 12231,
+          "sha256": "c2feddd47453c091e3aa7b3f27ee2a3e6b4bd87f039a21a0e15a3a5814b9b750",
+          "elapsed_ms": 170
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html#turn-2",
+        "heading": "Turn 2 · Speaker unlabelled",
+        "excerpt_sha256": "2931d4b0626e3e495d9423d3e55afd8b763827cf4b75ec457eb5df0f86db5bd9",
+        "route_id": "contribution/lords-2026-11-25-debate-dd6ff376-c072-42bd-b7cd-fa1f0a1c983b-51161978.md",
+        "source_value_sha256": "2931d4b0626e3e495d9423d3e55afd8b763827cf4b75ec457eb5df0f86db5bd9",
+        "official_url": "https://hansard.parliament.uk/Lords/2026-11-25/debates/DD6FF376-C072-42BD-B7CD-FA1F0A1C983B/HomeOfficeEnglishLanguageTest",
+        "citation_level": "section",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 20480
+    },
+    {
+      "trial": "0d9ae35a-4208-4b46-97ae-da04a1ad5808",
+      "case": "section-only",
+      "entry": "turn",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:48.653296+00:00",
+      "hops": [
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 12231,
+          "sha256": "d2669f8aca6308cdb8dbf010a2e2221a933164676442a135f9fbf90ef686b96f",
+          "elapsed_ms": 246
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html#turn-2",
+        "heading": "Turn 2 · Speaker unlabelled",
+        "excerpt_sha256": "2931d4b0626e3e495d9423d3e55afd8b763827cf4b75ec457eb5df0f86db5bd9",
+        "route_id": "contribution/lords-2026-11-25-debate-dd6ff376-c072-42bd-b7cd-fa1f0a1c983b-51161978.md",
+        "source_value_sha256": "2931d4b0626e3e495d9423d3e55afd8b763827cf4b75ec457eb5df0f86db5bd9",
+        "official_url": "https://hansard.parliament.uk/Lords/2026-11-25/debates/DD6FF376-C072-42BD-B7CD-FA1F0A1C983B/HomeOfficeEnglishLanguageTest",
+        "citation_level": "section",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 12231
+    },
+    {
+      "trial": "db773bf6-9e60-426f-96f1-ea8962de2275",
+      "case": "appeal-rights",
+      "entry": "collection",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:48.923065+00:00",
+      "hops": [
+        {
+          "stage": "collection",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/collection.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 6476,
+          "sha256": "b0766c44abbfadd83aef256a23f31145a38f1f34b0b284e4d421f89a8df6e3c4",
+          "elapsed_ms": 167
+        },
+        {
+          "stage": "context",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/index.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 3309,
+          "sha256": "67ff9fbbf8c2223acc34abd424e93ef6f53d56d5d00007ae73fe4eafdb32a465",
+          "elapsed_ms": 212
+        },
+        {
+          "stage": "day",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-16/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 6749,
+          "sha256": "5e2373519eb00879f82b3577a84192bb0f91a6d78c59282ec8e7ee7a0296a28e",
+          "elapsed_ms": 210
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-16/f30c3a3b0f9fc1a75e7e-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13338,
+          "sha256": "a7b74d0d74dfc079e05ac4e461e02ad1e56217f76d97ad5b77354e1f9917b871",
+          "elapsed_ms": 192
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-16/f30c3a3b0f9fc1a75e7e-1.html#turn-3",
+        "heading": "Turn 3 · Nadia Whittome",
+        "excerpt_sha256": "144dea631d85c39d293e68bf0364ef2522fbfd0fb3b2f2536af6b82991705c15",
+        "route_id": "contribution/commons-2026-11-16-debate-13f7917b-36d3-4198-8908-7185e77de84a-5ffdc8e3-7d76-4083-988b-955cec19a2e9.md",
+        "source_value_sha256": "144dea631d85c39d293e68bf0364ef2522fbfd0fb3b2f2536af6b82991705c15",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-16/debates/13F7917B-36D3-4198-8908-7185E77DE84A/SENDSystemReform#contribution-5FFDC8E3-7D76-4083-988B-955CEC19A2E9",
+        "citation_level": "turn",
+        "reviewed_links": [
+          {
+            "assertion": "urn:okf:hansard:assertion:bdde2501a78b670ff5e4f65e178176cccbeb",
+            "target": "f30c3a3b0f9fc1a75e7e-1.html#turn-4",
+            "label": "Reviewed reply · turn 4",
+            "route_id": "contribution/commons-2026-11-16-debate-13f7917b-36d3-4198-8908-7185e77de84a-26f9fc36-cc1f-4442-b478-a22cb0e95ca4.md",
+            "heading": "Turn 4 · Georgia Gould",
+            "official_url": "https://hansard.parliament.uk/Commons/2026-11-16/debates/13F7917B-36D3-4198-8908-7185E77DE84A/SENDSystemReform#contribution-26F9FC36-CC1F-4442-B478-A22CB0E95CA4",
+            "source_value_sha256": "0b11a48311f0e6bbde54d4b763762a6a14c95c6e9b32d07c9c3cc188a7fea778"
+          }
+        ]
+      },
+      "status": "pass",
+      "bytes_read": 29872
+    },
+    {
+      "trial": "9dd8c4dc-31ac-4e4f-b884-d23d2909dc8b",
+      "case": "appeal-rights",
+      "entry": "interval",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:49.725420+00:00",
+      "hops": [
+        {
+          "stage": "collection",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/collection.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 6476,
+          "sha256": "b0766c44abbfadd83aef256a23f31145a38f1f34b0b284e4d421f89a8df6e3c4",
+          "elapsed_ms": 214
+        },
+        {
+          "stage": "range",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/ranges/2026-11-16/2026-11-16.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 338,
+          "sha256": "3e712173d4db6f80f978764922464ff6439f8b56aaadd81385adc308638d84c2",
+          "elapsed_ms": 171
+        },
+        {
+          "stage": "day",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-16/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 6749,
+          "sha256": "6b3fe3fa62f70a1bda1c6b0e8b625e8c2f807b98a73c287a14b12497a5f98d91",
+          "elapsed_ms": 238
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-16/f30c3a3b0f9fc1a75e7e-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13338,
+          "sha256": "b9ec84acc8b00cf6878df23e8472a3df0c09a04e39799ac025bced68edc8e7d0",
+          "elapsed_ms": 145
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-16/f30c3a3b0f9fc1a75e7e-1.html#turn-3",
+        "heading": "Turn 3 · Nadia Whittome",
+        "excerpt_sha256": "144dea631d85c39d293e68bf0364ef2522fbfd0fb3b2f2536af6b82991705c15",
+        "route_id": "contribution/commons-2026-11-16-debate-13f7917b-36d3-4198-8908-7185e77de84a-5ffdc8e3-7d76-4083-988b-955cec19a2e9.md",
+        "source_value_sha256": "144dea631d85c39d293e68bf0364ef2522fbfd0fb3b2f2536af6b82991705c15",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-16/debates/13F7917B-36D3-4198-8908-7185E77DE84A/SENDSystemReform#contribution-5FFDC8E3-7D76-4083-988B-955CEC19A2E9",
+        "citation_level": "turn",
+        "reviewed_links": [
+          {
+            "assertion": "urn:okf:hansard:assertion:bdde2501a78b670ff5e4f65e178176cccbeb",
+            "target": "f30c3a3b0f9fc1a75e7e-1.html#turn-4",
+            "label": "Reviewed reply · turn 4",
+            "route_id": "contribution/commons-2026-11-16-debate-13f7917b-36d3-4198-8908-7185e77de84a-26f9fc36-cc1f-4442-b478-a22cb0e95ca4.md",
+            "heading": "Turn 4 · Georgia Gould",
+            "official_url": "https://hansard.parliament.uk/Commons/2026-11-16/debates/13F7917B-36D3-4198-8908-7185E77DE84A/SENDSystemReform#contribution-26F9FC36-CC1F-4442-B478-A22CB0E95CA4",
+            "source_value_sha256": "0b11a48311f0e6bbde54d4b763762a6a14c95c6e9b32d07c9c3cc188a7fea778"
+          }
+        ]
+      },
+      "status": "pass",
+      "bytes_read": 26901
+    },
+    {
+      "trial": "31d48092-316e-45f7-82f5-6d452c448a64",
+      "case": "appeal-rights",
+      "entry": "context",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:50.503327+00:00",
+      "hops": [
+        {
+          "stage": "context",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/index.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 3309,
+          "sha256": "67ff9fbbf8c2223acc34abd424e93ef6f53d56d5d00007ae73fe4eafdb32a465",
+          "elapsed_ms": 153
+        },
+        {
+          "stage": "day",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-16/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 6749,
+          "sha256": "9f65e04f38cc53cd0b6c9ee40e58ecbceef866cf14173a6fe7c2aa231c4bc28b",
+          "elapsed_ms": 217
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-16/f30c3a3b0f9fc1a75e7e-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13338,
+          "sha256": "12f54d2c9f2beb889188d8205b7daa0c09145b9a60b4d6e4f0df79d016c0f53f",
+          "elapsed_ms": 202
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-16/f30c3a3b0f9fc1a75e7e-1.html#turn-3",
+        "heading": "Turn 3 · Nadia Whittome",
+        "excerpt_sha256": "144dea631d85c39d293e68bf0364ef2522fbfd0fb3b2f2536af6b82991705c15",
+        "route_id": "contribution/commons-2026-11-16-debate-13f7917b-36d3-4198-8908-7185e77de84a-5ffdc8e3-7d76-4083-988b-955cec19a2e9.md",
+        "source_value_sha256": "144dea631d85c39d293e68bf0364ef2522fbfd0fb3b2f2536af6b82991705c15",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-16/debates/13F7917B-36D3-4198-8908-7185E77DE84A/SENDSystemReform#contribution-5FFDC8E3-7D76-4083-988B-955CEC19A2E9",
+        "citation_level": "turn",
+        "reviewed_links": [
+          {
+            "assertion": "urn:okf:hansard:assertion:bdde2501a78b670ff5e4f65e178176cccbeb",
+            "target": "f30c3a3b0f9fc1a75e7e-1.html#turn-4",
+            "label": "Reviewed reply · turn 4",
+            "route_id": "contribution/commons-2026-11-16-debate-13f7917b-36d3-4198-8908-7185e77de84a-26f9fc36-cc1f-4442-b478-a22cb0e95ca4.md",
+            "heading": "Turn 4 · Georgia Gould",
+            "official_url": "https://hansard.parliament.uk/Commons/2026-11-16/debates/13F7917B-36D3-4198-8908-7185E77DE84A/SENDSystemReform#contribution-26F9FC36-CC1F-4442-B478-A22CB0E95CA4",
+            "source_value_sha256": "0b11a48311f0e6bbde54d4b763762a6a14c95c6e9b32d07c9c3cc188a7fea778"
+          }
+        ]
+      },
+      "status": "pass",
+      "bytes_read": 23396
+    },
+    {
+      "trial": "ec3b0a48-544c-48ae-9904-edb09e39b980",
+      "case": "appeal-rights",
+      "entry": "day",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:51.098533+00:00",
+      "hops": [
+        {
+          "stage": "day",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-16/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 6749,
+          "sha256": "7df996da7c057680756b8b6bffd75619f70cf65cba5ee61f68f63fe91d600de8",
+          "elapsed_ms": 132
+        },
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-16/f30c3a3b0f9fc1a75e7e-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13338,
+          "sha256": "0669046eeba225cab3ac175faff839a4cc2cd23ac57cd57ab1725dc8a3b43e6f",
+          "elapsed_ms": 169
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-16/f30c3a3b0f9fc1a75e7e-1.html#turn-3",
+        "heading": "Turn 3 · Nadia Whittome",
+        "excerpt_sha256": "144dea631d85c39d293e68bf0364ef2522fbfd0fb3b2f2536af6b82991705c15",
+        "route_id": "contribution/commons-2026-11-16-debate-13f7917b-36d3-4198-8908-7185e77de84a-5ffdc8e3-7d76-4083-988b-955cec19a2e9.md",
+        "source_value_sha256": "144dea631d85c39d293e68bf0364ef2522fbfd0fb3b2f2536af6b82991705c15",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-16/debates/13F7917B-36D3-4198-8908-7185E77DE84A/SENDSystemReform#contribution-5FFDC8E3-7D76-4083-988B-955CEC19A2E9",
+        "citation_level": "turn",
+        "reviewed_links": [
+          {
+            "assertion": "urn:okf:hansard:assertion:bdde2501a78b670ff5e4f65e178176cccbeb",
+            "target": "f30c3a3b0f9fc1a75e7e-1.html#turn-4",
+            "label": "Reviewed reply · turn 4",
+            "route_id": "contribution/commons-2026-11-16-debate-13f7917b-36d3-4198-8908-7185e77de84a-26f9fc36-cc1f-4442-b478-a22cb0e95ca4.md",
+            "heading": "Turn 4 · Georgia Gould",
+            "official_url": "https://hansard.parliament.uk/Commons/2026-11-16/debates/13F7917B-36D3-4198-8908-7185E77DE84A/SENDSystemReform#contribution-26F9FC36-CC1F-4442-B478-A22CB0E95CA4",
+            "source_value_sha256": "0b11a48311f0e6bbde54d4b763762a6a14c95c6e9b32d07c9c3cc188a7fea778"
+          }
+        ]
+      },
+      "status": "pass",
+      "bytes_read": 20087
+    },
+    {
+      "trial": "09dfac81-a633-47fa-a5cc-7d7aaffcf708",
+      "case": "appeal-rights",
+      "entry": "turn",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:51.419860+00:00",
+      "hops": [
+        {
+          "stage": "turn",
+          "url": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-16/f30c3a3b0f9fc1a75e7e-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13338,
+          "sha256": "cb2767f04538e2fffee44aace519d1bc4647448c209bd4d3730ffab614952a5a",
+          "elapsed_ms": 160
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://okf-hansard-mirror.crpage.chatgpt.site/okf-hansard/november/context/2026-11-16/f30c3a3b0f9fc1a75e7e-1.html#turn-3",
+        "heading": "Turn 3 · Nadia Whittome",
+        "excerpt_sha256": "144dea631d85c39d293e68bf0364ef2522fbfd0fb3b2f2536af6b82991705c15",
+        "route_id": "contribution/commons-2026-11-16-debate-13f7917b-36d3-4198-8908-7185e77de84a-5ffdc8e3-7d76-4083-988b-955cec19a2e9.md",
+        "source_value_sha256": "144dea631d85c39d293e68bf0364ef2522fbfd0fb3b2f2536af6b82991705c15",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-16/debates/13F7917B-36D3-4198-8908-7185E77DE84A/SENDSystemReform#contribution-5FFDC8E3-7D76-4083-988B-955CEC19A2E9",
+        "citation_level": "turn",
+        "reviewed_links": [
+          {
+            "assertion": "urn:okf:hansard:assertion:bdde2501a78b670ff5e4f65e178176cccbeb",
+            "target": "f30c3a3b0f9fc1a75e7e-1.html#turn-4",
+            "label": "Reviewed reply · turn 4",
+            "route_id": "contribution/commons-2026-11-16-debate-13f7917b-36d3-4198-8908-7185e77de84a-26f9fc36-cc1f-4442-b478-a22cb0e95ca4.md",
+            "heading": "Turn 4 · Georgia Gould",
+            "official_url": "https://hansard.parliament.uk/Commons/2026-11-16/debates/13F7917B-36D3-4198-8908-7185E77DE84A/SENDSystemReform#contribution-26F9FC36-CC1F-4442-B478-A22CB0E95CA4",
+            "source_value_sha256": "0b11a48311f0e6bbde54d4b763762a6a14c95c6e9b32d07c9c3cc188a7fea778"
+          }
+        ]
+      },
+      "status": "pass",
+      "bytes_read": 13338
+    }
+  ]
+}

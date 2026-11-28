@@ -1,0 +1,212 @@
+{
+  "schema": "hansard-retrieval-cases.v1",
+  "pages_commit": "549970008f43438a9060bbae7dd1999485a0ad32",
+  "bundle_id": "urn:okf:hansard",
+  "okf_version": "0.3",
+  "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+  "context_sha256": "67ff9fbbf8c2223acc34abd424e93ef6f53d56d5d00007ae73fe4eafdb32a465",
+  "cases": [
+    {
+      "id": "rural-roads",
+      "query": {
+        "date": "2026-11-25",
+        "debate": "Driverless Road Vehicles: Regulation",
+        "speaker": "Jim Shannon",
+        "cue": "legal liability"
+      },
+      "given_day": "2026-11-25/index.html",
+      "given_page": "2026-11-25/cee553cedd63371c693b-1.html",
+      "expected": {
+        "heading": "Turn 2 · Jim Shannon (Strangford) (DUP)",
+        "excerpt_sha256": "cc56ea7d4358743613fa8c7937c6d6e381f7da589dafdb4e24f950ffcab59039",
+        "route_id": "contribution/commons-2026-11-25-westhall-848aa805-bb39-4ccf-812c-db2373b0b219-b9120a09-23ea-480b-8470-5bf5816f8811.md",
+        "source_value_sha256": "cc56ea7d4358743613fa8c7937c6d6e381f7da589dafdb4e24f950ffcab59039",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-25/debates/848AA805-BB39-4CCF-812C-DB2373B0B219/DriverlessRoadVehiclesRegulation#contribution-B9120A09-23EA-480B-8470-5BF5816F8811",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "primary": {
+        "api": "https://hansard-api.parliament.uk/debates/debate/63f47f52-a826-4ec7-8a21-f0b09ea5d7aa.json",
+        "capture_sha256": "541914c29c1f4f18b1bc5f22782126a3bb94595608f0f841958176c845f6356a",
+        "field": "/ChildDebates/4/Items/3/Value",
+        "member_id": 4131,
+        "source_item_id": 51160359
+      },
+      "interval": {
+        "start": "2026-11-23",
+        "end": "2026-11-25",
+        "sha256": "b3253dae5f487118c5790c6d36f2293b2341c7d7fc04461bc719b5419a50ae55"
+      }
+    },
+    {
+      "id": "synergy-insourcing",
+      "query": {
+        "date": "2026-11-24",
+        "debate": "Civil Service Pension Scheme",
+        "speaker": "Andy McDonald",
+        "cue": "examining both the civil service pension scheme"
+      },
+      "given_day": "2026-11-24/index.html",
+      "given_page": "2026-11-24/613c0fb171bf10454953-7.html",
+      "expected": {
+        "heading": "Turn 49 · Andy McDonald (Middlesbrough and Thornaby East) (Lab)",
+        "excerpt_sha256": "f2d18f4608eaaf3df059af157ff44eada952e862e8419e4ea9a5010b3dbf6a02",
+        "route_id": "contribution/commons-2026-11-24-debate-b1c4dfb6-f4e7-4972-95cb-e93c63e2ed4b-c5d39272-f04c-4c72-b5aa-e873b1d845d8.md",
+        "source_value_sha256": "f2d18f4608eaaf3df059af157ff44eada952e862e8419e4ea9a5010b3dbf6a02",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-24/debates/B1C4DFB6-F4E7-4972-95CB-E93C63E2ED4B/CivilServicePensionScheme#contribution-C5D39272-F04C-4C72-B5AA-E873B1D845D8",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "primary": {
+        "api": "https://hansard-api.parliament.uk/debates/debate/409f5193-5eb3-4916-b9da-67bd30b20b3c.json",
+        "capture_sha256": "d06850f3a1925143cabf30825f3e5ab113f398b67d6922a4c2c057caeac0229f",
+        "field": "/ChildDebates/2/Items/54/Value",
+        "member_id": 4269,
+        "source_item_id": 51131991
+      },
+      "interval": {
+        "start": "2026-11-23",
+        "end": "2026-11-25",
+        "sha256": "b3253dae5f487118c5790c6d36f2293b2341c7d7fc04461bc719b5419a50ae55"
+      }
+    },
+    {
+      "id": "carbon-price",
+      "query": {
+        "date": "2026-11-23",
+        "debate": "UK-EU Emission Trading Systems Linking Agreement",
+        "speaker": "James Murray",
+        "cue": "carbon border adjustment mechanism"
+      },
+      "given_day": "2026-11-23/index.html",
+      "given_page": "2026-11-23/82670338a31be8a65aac-1.html",
+      "expected": {
+        "heading": "Turn 1 · The Financial Secretary to the Treasury and Paymaster General (James Murray)",
+        "excerpt_sha256": "0d90890025b1b70a019b4decc111477164f07acb6ba58eb37ba1b7fbc4c901a2",
+        "route_id": "contribution/commons-2026-11-23-wms-2611237000006-da169c8b-7cb9-4241-93fa-5ca2ead17931.md",
+        "source_value_sha256": "f44e174e39b954e3ef5b66cae67c13f34d3668932ff88eeed46fb0b8694e2112",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-23/debates/2611237000006/UK-EUEmissionTradingSystemsLinkingAgreement#contribution-DA169C8B-7CB9-4241-93FA-5CA2EAD17931",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "primary": {
+        "api": "https://hansard-api.parliament.uk/debates/debate/33f47a7e-f344-4f67-bf5e-a5951c75b65b.json",
+        "capture_sha256": "e6b2dc0551ed14e10ffee936ef21c16374142497e07049f4b8715cbd6617a3a2",
+        "field": "/ChildDebates/1/ChildDebates/1/Items/0/Value",
+        "member_id": 4797,
+        "source_item_id": 51105964
+      },
+      "interval": {
+        "start": "2026-11-23",
+        "end": "2026-11-25",
+        "sha256": "b3253dae5f487118c5790c6d36f2293b2341c7d7fc04461bc719b5419a50ae55"
+      }
+    },
+    {
+      "id": "language-test",
+      "query": {
+        "date": "2026-11-25",
+        "debate": "Home Office English Language Test",
+        "speaker": "Lord Davies of Gower",
+        "cue": "cheating and impersonation"
+      },
+      "given_day": "2026-11-25/index.html",
+      "given_page": "2026-11-25/a1695000790d210b5aac-1.html",
+      "expected": {
+        "heading": "Turn 3 · Lord Davies of Gower",
+        "excerpt_sha256": "228e185d366240f712f782753e0796d0f035d2e2d57b6f072716c5cb90e0f769",
+        "route_id": "contribution/lords-2026-11-25-debate-dd6ff376-c072-42bd-b7cd-fa1f0a1c983b-804df063-2030-4a09-a493-ee322812d969.md",
+        "source_value_sha256": "228e185d366240f712f782753e0796d0f035d2e2d57b6f072716c5cb90e0f769",
+        "official_url": "https://hansard.parliament.uk/Lords/2026-11-25/debates/DD6FF376-C072-42BD-B7CD-FA1F0A1C983B/HomeOfficeEnglishLanguageTest#contribution-804DF063-2030-4A09-A493-EE322812D969",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "primary": {
+        "api": "https://hansard-api.parliament.uk/debates/debate/4e43315c-101f-4ae8-8892-3282a668a74e.json",
+        "capture_sha256": "b6765e00b5d978655a9a1409b52c665fa5e9215d2c006c8ee6ad3f0809df124c",
+        "field": "/ChildDebates/2/Items/3/Value",
+        "member_id": 4499,
+        "source_item_id": 51161979
+      },
+      "interval": {
+        "start": "2026-11-23",
+        "end": "2026-11-25",
+        "sha256": "b3253dae5f487118c5790c6d36f2293b2341c7d7fc04461bc719b5419a50ae55"
+      }
+    },
+    {
+      "id": "section-only",
+      "query": {
+        "date": "2026-11-25",
+        "debate": "Home Office English Language Test",
+        "speaker": "Speaker unlabelled",
+        "cue": "Asked by"
+      },
+      "given_day": "2026-11-25/index.html",
+      "given_page": "2026-11-25/a1695000790d210b5aac-1.html",
+      "expected": {
+        "heading": "Turn 2 · Speaker unlabelled",
+        "excerpt_sha256": "2931d4b0626e3e495d9423d3e55afd8b763827cf4b75ec457eb5df0f86db5bd9",
+        "route_id": "contribution/lords-2026-11-25-debate-dd6ff376-c072-42bd-b7cd-fa1f0a1c983b-51161978.md",
+        "source_value_sha256": "2931d4b0626e3e495d9423d3e55afd8b763827cf4b75ec457eb5df0f86db5bd9",
+        "official_url": "https://hansard.parliament.uk/Lords/2026-11-25/debates/DD6FF376-C072-42BD-B7CD-FA1F0A1C983B/HomeOfficeEnglishLanguageTest",
+        "citation_level": "section",
+        "reviewed_links": []
+      },
+      "primary": {
+        "api": "https://hansard-api.parliament.uk/debates/debate/4e43315c-101f-4ae8-8892-3282a668a74e.json",
+        "capture_sha256": "b6765e00b5d978655a9a1409b52c665fa5e9215d2c006c8ee6ad3f0809df124c",
+        "field": "/ChildDebates/2/Items/2/Value",
+        "member_id": null,
+        "source_item_id": 51161978
+      },
+      "interval": {
+        "start": "2026-11-23",
+        "end": "2026-11-25",
+        "sha256": "b3253dae5f487118c5790c6d36f2293b2341c7d7fc04461bc719b5419a50ae55"
+      }
+    },
+    {
+      "id": "appeal-rights",
+      "query": {
+        "date": "2026-11-16",
+        "debate": "SEND System: Reform",
+        "speaker": "Nadia Whittome",
+        "cue": "independent legal appeal"
+      },
+      "given_day": "2026-11-16/index.html",
+      "given_page": "2026-11-16/f30c3a3b0f9fc1a75e7e-1.html",
+      "expected": {
+        "heading": "Turn 3 · Nadia Whittome",
+        "excerpt_sha256": "144dea631d85c39d293e68bf0364ef2522fbfd0fb3b2f2536af6b82991705c15",
+        "route_id": "contribution/commons-2026-11-16-debate-13f7917b-36d3-4198-8908-7185e77de84a-5ffdc8e3-7d76-4083-988b-955cec19a2e9.md",
+        "source_value_sha256": "144dea631d85c39d293e68bf0364ef2522fbfd0fb3b2f2536af6b82991705c15",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-16/debates/13F7917B-36D3-4198-8908-7185E77DE84A/SENDSystemReform#contribution-5FFDC8E3-7D76-4083-988B-955CEC19A2E9",
+        "citation_level": "turn",
+        "reviewed_links": [
+          {
+            "assertion": "urn:okf:hansard:assertion:bdde2501a78b670ff5e4f65e178176cccbeb",
+            "target": "f30c3a3b0f9fc1a75e7e-1.html#turn-4",
+            "label": "Reviewed reply · turn 4",
+            "route_id": "contribution/commons-2026-11-16-debate-13f7917b-36d3-4198-8908-7185e77de84a-26f9fc36-cc1f-4442-b478-a22cb0e95ca4.md",
+            "heading": "Turn 4 · Georgia Gould",
+            "official_url": "https://hansard.parliament.uk/Commons/2026-11-16/debates/13F7917B-36D3-4198-8908-7185E77DE84A/SENDSystemReform#contribution-26F9FC36-CC1F-4442-B478-A22CB0E95CA4",
+            "source_value_sha256": "0b11a48311f0e6bbde54d4b763762a6a14c95c6e9b32d07c9c3cc188a7fea778"
+          }
+        ]
+      },
+      "primary": {
+        "api": "https://hansard-api.parliament.uk/debates/debate/65582f53-2b5c-4607-8cd5-7821f6fdc289.json",
+        "capture_sha256": "6147a5c0c08adb6ed4c0cc1c72b2cb23a22de5908b6117cc0d55c0aee337fee9",
+        "field": "/ChildDebates/1/ChildDebates/0/ChildDebates/2/Items/2/Value",
+        "member_id": 4869,
+        "source_item_id": 51044946
+      },
+      "interval": {
+        "start": "2026-11-16",
+        "end": "2026-11-16",
+        "sha256": "3e712173d4db6f80f978764922464ff6439f8b56aaadd81385adc308638d84c2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "scope": "Route observations from two separately coded Pixel Voice trials on ChatGPT Sites. Times are UTC. Requests may include intermediary fetches.",
+  "results": [
+    {
+      "entry": "index-to-day",
+      "matched_requests": 2,
+      "observation": "observed",
+      "events": [
+        {
+          "stage": "context_index",
+          "method": "GET",
+          "status": 200,
+          "time": "2026-11-28T15:35:00.265Z"
+        },
+        {
+          "stage": "context_index",
+          "method": "GET",
+          "status": 200,
+          "time": "2026-11-28T15:35:57.161Z"
+        }
+      ]
+    },
+    {
+      "entry": "direct-day",
+      "matched_requests": 4,
+      "observation": "observed",
+      "events": [
+        {
+          "stage": "day_list",
+          "method": "GET",
+          "status": 200,
+          "time": "2026-11-28T15:41:45.138Z"
+        },
+        {
+          "stage": "day_list",
+          "method": "GET",
+          "status": 200,
+          "time": "2026-11-28T15:43:47.765Z"
+        },
+        {
+          "stage": "day_list",
+          "method": "GET",
+          "status": 200,
+          "time": "2026-11-28T15:44:15.038Z"
+        },
+        {
+          "stage": "day_list",
+          "method": "GET",
+          "status": 200,
+          "time": "2026-11-28T15:45:41.548Z"
+        }
+      ]
+    }
+  ]
+}

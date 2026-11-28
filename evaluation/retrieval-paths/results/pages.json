@@ -1,0 +1,1771 @@
+{
+  "schema": "hansard-retrieval-probe.v1",
+  "client": "Hansard-OKF-Retrieval-Probe/1.0",
+  "budget": {
+    "requests_per_trial": 15,
+    "bytes_per_trial": 524288
+  },
+  "cases_sha256": "08ec6c7ee98939a0cda00677c84e41adc341a8a7e7f80733d310b2039a710be2",
+  "results": [
+    {
+      "trial": "dd5d92aa-9d2c-4417-9e40-b18c1b7c21b8",
+      "case": "rural-roads",
+      "entry": "collection",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:30.940201+00:00",
+      "hops": [
+        {
+          "stage": "collection",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/hansard.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 6168,
+          "sha256": "5cf760f79eb16dd26c05e3a12ffdc08a9ecf69bde3a2bb97c23f853597257ef4",
+          "elapsed_ms": 61
+        },
+        {
+          "stage": "context",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/index.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 3309,
+          "sha256": "67ff9fbbf8c2223acc34abd424e93ef6f53d56d5d00007ae73fe4eafdb32a465",
+          "elapsed_ms": 56
+        },
+        {
+          "stage": "day",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 7135,
+          "sha256": "458a01268f16fa201db351cd1d4b961ad620a8df8cbc5673425f123413fc18b9",
+          "elapsed_ms": 59
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/cee553cedd63371c693b-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 14633,
+          "sha256": "c0d976d754f59b610bcf9d4258d17310e3abed939aa5cd64f83ef86b75f473fb",
+          "elapsed_ms": 67
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/cee553cedd63371c693b-1.html#turn-2",
+        "heading": "Turn 2 · Jim Shannon (Strangford) (DUP)",
+        "excerpt_sha256": "cc56ea7d4358743613fa8c7937c6d6e381f7da589dafdb4e24f950ffcab59039",
+        "route_id": "contribution/commons-2026-11-25-westhall-848aa805-bb39-4ccf-812c-db2373b0b219-b9120a09-23ea-480b-8470-5bf5816f8811.md",
+        "source_value_sha256": "cc56ea7d4358743613fa8c7937c6d6e381f7da589dafdb4e24f950ffcab59039",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-25/debates/848AA805-BB39-4CCF-812C-DB2373B0B219/DriverlessRoadVehiclesRegulation#contribution-B9120A09-23EA-480B-8470-5BF5816F8811",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 31245
+    },
+    {
+      "trial": "242fa324-c323-4f88-9895-75ce4845dd6c",
+      "case": "rural-roads",
+      "entry": "interval",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:31.192677+00:00",
+      "hops": [
+        {
+          "stage": "collection",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/hansard.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 6168,
+          "sha256": "5cf760f79eb16dd26c05e3a12ffdc08a9ecf69bde3a2bb97c23f853597257ef4",
+          "elapsed_ms": 60
+        },
+        {
+          "stage": "range",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/ranges/2026-11-23/2026-11-25.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 630,
+          "sha256": "b3253dae5f487118c5790c6d36f2293b2341c7d7fc04461bc719b5419a50ae55",
+          "elapsed_ms": 51
+        },
+        {
+          "stage": "day",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 7135,
+          "sha256": "458a01268f16fa201db351cd1d4b961ad620a8df8cbc5673425f123413fc18b9",
+          "elapsed_ms": 55
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/cee553cedd63371c693b-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 14633,
+          "sha256": "c0d976d754f59b610bcf9d4258d17310e3abed939aa5cd64f83ef86b75f473fb",
+          "elapsed_ms": 134
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/cee553cedd63371c693b-1.html#turn-2",
+        "heading": "Turn 2 · Jim Shannon (Strangford) (DUP)",
+        "excerpt_sha256": "cc56ea7d4358743613fa8c7937c6d6e381f7da589dafdb4e24f950ffcab59039",
+        "route_id": "contribution/commons-2026-11-25-westhall-848aa805-bb39-4ccf-812c-db2373b0b219-b9120a09-23ea-480b-8470-5bf5816f8811.md",
+        "source_value_sha256": "cc56ea7d4358743613fa8c7937c6d6e381f7da589dafdb4e24f950ffcab59039",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-25/debates/848AA805-BB39-4CCF-812C-DB2373B0B219/DriverlessRoadVehiclesRegulation#contribution-B9120A09-23EA-480B-8470-5BF5816F8811",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 28566
+    },
+    {
+      "trial": "2a4be0fc-88dc-4a7c-8cb0-7c7ee1319121",
+      "case": "rural-roads",
+      "entry": "context",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:31.501563+00:00",
+      "hops": [
+        {
+          "stage": "context",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/index.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 3309,
+          "sha256": "67ff9fbbf8c2223acc34abd424e93ef6f53d56d5d00007ae73fe4eafdb32a465",
+          "elapsed_ms": 58
+        },
+        {
+          "stage": "day",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 7135,
+          "sha256": "458a01268f16fa201db351cd1d4b961ad620a8df8cbc5673425f123413fc18b9",
+          "elapsed_ms": 60
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/cee553cedd63371c693b-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 14633,
+          "sha256": "c0d976d754f59b610bcf9d4258d17310e3abed939aa5cd64f83ef86b75f473fb",
+          "elapsed_ms": 58
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/cee553cedd63371c693b-1.html#turn-2",
+        "heading": "Turn 2 · Jim Shannon (Strangford) (DUP)",
+        "excerpt_sha256": "cc56ea7d4358743613fa8c7937c6d6e381f7da589dafdb4e24f950ffcab59039",
+        "route_id": "contribution/commons-2026-11-25-westhall-848aa805-bb39-4ccf-812c-db2373b0b219-b9120a09-23ea-480b-8470-5bf5816f8811.md",
+        "source_value_sha256": "cc56ea7d4358743613fa8c7937c6d6e381f7da589dafdb4e24f950ffcab59039",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-25/debates/848AA805-BB39-4CCF-812C-DB2373B0B219/DriverlessRoadVehiclesRegulation#contribution-B9120A09-23EA-480B-8470-5BF5816F8811",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 25077
+    },
+    {
+      "trial": "8fa7572e-aef6-4c05-b9ec-6a75580730ff",
+      "case": "rural-roads",
+      "entry": "day",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:31.697572+00:00",
+      "hops": [
+        {
+          "stage": "day",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 7135,
+          "sha256": "458a01268f16fa201db351cd1d4b961ad620a8df8cbc5673425f123413fc18b9",
+          "elapsed_ms": 60
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/cee553cedd63371c693b-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 14633,
+          "sha256": "c0d976d754f59b610bcf9d4258d17310e3abed939aa5cd64f83ef86b75f473fb",
+          "elapsed_ms": 59
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/cee553cedd63371c693b-1.html#turn-2",
+        "heading": "Turn 2 · Jim Shannon (Strangford) (DUP)",
+        "excerpt_sha256": "cc56ea7d4358743613fa8c7937c6d6e381f7da589dafdb4e24f950ffcab59039",
+        "route_id": "contribution/commons-2026-11-25-westhall-848aa805-bb39-4ccf-812c-db2373b0b219-b9120a09-23ea-480b-8470-5bf5816f8811.md",
+        "source_value_sha256": "cc56ea7d4358743613fa8c7937c6d6e381f7da589dafdb4e24f950ffcab59039",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-25/debates/848AA805-BB39-4CCF-812C-DB2373B0B219/DriverlessRoadVehiclesRegulation#contribution-B9120A09-23EA-480B-8470-5BF5816F8811",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 21768
+    },
+    {
+      "trial": "69594b89-74bc-4f4b-8459-51977c5a1aef",
+      "case": "rural-roads",
+      "entry": "turn",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:31.835222+00:00",
+      "hops": [
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/cee553cedd63371c693b-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 14633,
+          "sha256": "c0d976d754f59b610bcf9d4258d17310e3abed939aa5cd64f83ef86b75f473fb",
+          "elapsed_ms": 56
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/cee553cedd63371c693b-1.html#turn-2",
+        "heading": "Turn 2 · Jim Shannon (Strangford) (DUP)",
+        "excerpt_sha256": "cc56ea7d4358743613fa8c7937c6d6e381f7da589dafdb4e24f950ffcab59039",
+        "route_id": "contribution/commons-2026-11-25-westhall-848aa805-bb39-4ccf-812c-db2373b0b219-b9120a09-23ea-480b-8470-5bf5816f8811.md",
+        "source_value_sha256": "cc56ea7d4358743613fa8c7937c6d6e381f7da589dafdb4e24f950ffcab59039",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-25/debates/848AA805-BB39-4CCF-812C-DB2373B0B219/DriverlessRoadVehiclesRegulation#contribution-B9120A09-23EA-480B-8470-5BF5816F8811",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 14633
+    },
+    {
+      "trial": "9fe2589a-594e-413e-b143-73bc24c8ea73",
+      "case": "synergy-insourcing",
+      "entry": "collection",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:31.907862+00:00",
+      "hops": [
+        {
+          "stage": "collection",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/hansard.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 6168,
+          "sha256": "5cf760f79eb16dd26c05e3a12ffdc08a9ecf69bde3a2bb97c23f853597257ef4",
+          "elapsed_ms": 142
+        },
+        {
+          "stage": "context",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/index.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 3309,
+          "sha256": "67ff9fbbf8c2223acc34abd424e93ef6f53d56d5d00007ae73fe4eafdb32a465",
+          "elapsed_ms": 63
+        },
+        {
+          "stage": "day",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 6497,
+          "sha256": "26e6ceb30e96f0c249592ae6a232bee76680b2d87fbdd2c8f4d21cff38239b87",
+          "elapsed_ms": 62
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 14023,
+          "sha256": "9bfdbc1a5ccdd083dd4d066b50e891ade4130f8805c7e4e804e4dbdd34d26bad",
+          "elapsed_ms": 64
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-2.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13904,
+          "sha256": "aa11465eb84d79f31ada926cee73eb78326718da27cdaf715156633d5fbfc930",
+          "elapsed_ms": 68
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-3.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13474,
+          "sha256": "d912a8f824420f4de609a7e596484b8b9d6cc24a956021b0332007bdb6efcb79",
+          "elapsed_ms": 62
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-4.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13846,
+          "sha256": "43c5c346b330ad3973892671b21650c2ff58f461abf62d028a40f58cbca6134b",
+          "elapsed_ms": 144
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-5.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13865,
+          "sha256": "0dac54f1e1242382e590e3c4c503983e6f5f4596650deab117eeba712aab07b2",
+          "elapsed_ms": 61
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-6.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 11946,
+          "sha256": "c076eae4349f5f9e38b0a3d8cde5fca2fd1efef5a7f13aa360fe1c9c21b64df2",
+          "elapsed_ms": 62
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-7.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13763,
+          "sha256": "afe6e86a21db34751a7db20465115113753f3d9c9a246639a65605821e7274e6",
+          "elapsed_ms": 63
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-7.html#turn-49",
+        "heading": "Turn 49 · Andy McDonald (Middlesbrough and Thornaby East) (Lab)",
+        "excerpt_sha256": "f2d18f4608eaaf3df059af157ff44eada952e862e8419e4ea9a5010b3dbf6a02",
+        "route_id": "contribution/commons-2026-11-24-debate-b1c4dfb6-f4e7-4972-95cb-e93c63e2ed4b-c5d39272-f04c-4c72-b5aa-e873b1d845d8.md",
+        "source_value_sha256": "f2d18f4608eaaf3df059af157ff44eada952e862e8419e4ea9a5010b3dbf6a02",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-24/debates/B1C4DFB6-F4E7-4972-95CB-E93C63E2ED4B/CivilServicePensionScheme#contribution-C5D39272-F04C-4C72-B5AA-E873B1D845D8",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 110795
+    },
+    {
+      "trial": "d5f1dc18-b441-4d90-8566-f7ed73422cd6",
+      "case": "synergy-insourcing",
+      "entry": "interval",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:32.736874+00:00",
+      "hops": [
+        {
+          "stage": "collection",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/hansard.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 6168,
+          "sha256": "5cf760f79eb16dd26c05e3a12ffdc08a9ecf69bde3a2bb97c23f853597257ef4",
+          "elapsed_ms": 62
+        },
+        {
+          "stage": "range",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/ranges/2026-11-23/2026-11-25.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 630,
+          "sha256": "b3253dae5f487118c5790c6d36f2293b2341c7d7fc04461bc719b5419a50ae55",
+          "elapsed_ms": 56
+        },
+        {
+          "stage": "day",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 6497,
+          "sha256": "26e6ceb30e96f0c249592ae6a232bee76680b2d87fbdd2c8f4d21cff38239b87",
+          "elapsed_ms": 62
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 14023,
+          "sha256": "9bfdbc1a5ccdd083dd4d066b50e891ade4130f8805c7e4e804e4dbdd34d26bad",
+          "elapsed_ms": 152
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-2.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13904,
+          "sha256": "aa11465eb84d79f31ada926cee73eb78326718da27cdaf715156633d5fbfc930",
+          "elapsed_ms": 65
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-3.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13474,
+          "sha256": "d912a8f824420f4de609a7e596484b8b9d6cc24a956021b0332007bdb6efcb79",
+          "elapsed_ms": 67
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-4.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13846,
+          "sha256": "43c5c346b330ad3973892671b21650c2ff58f461abf62d028a40f58cbca6134b",
+          "elapsed_ms": 58
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-5.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13865,
+          "sha256": "0dac54f1e1242382e590e3c4c503983e6f5f4596650deab117eeba712aab07b2",
+          "elapsed_ms": 64
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-6.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 11946,
+          "sha256": "c076eae4349f5f9e38b0a3d8cde5fca2fd1efef5a7f13aa360fe1c9c21b64df2",
+          "elapsed_ms": 60
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-7.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13763,
+          "sha256": "afe6e86a21db34751a7db20465115113753f3d9c9a246639a65605821e7274e6",
+          "elapsed_ms": 59
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-7.html#turn-49",
+        "heading": "Turn 49 · Andy McDonald (Middlesbrough and Thornaby East) (Lab)",
+        "excerpt_sha256": "f2d18f4608eaaf3df059af157ff44eada952e862e8419e4ea9a5010b3dbf6a02",
+        "route_id": "contribution/commons-2026-11-24-debate-b1c4dfb6-f4e7-4972-95cb-e93c63e2ed4b-c5d39272-f04c-4c72-b5aa-e873b1d845d8.md",
+        "source_value_sha256": "f2d18f4608eaaf3df059af157ff44eada952e862e8419e4ea9a5010b3dbf6a02",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-24/debates/B1C4DFB6-F4E7-4972-95CB-E93C63E2ED4B/CivilServicePensionScheme#contribution-C5D39272-F04C-4C72-B5AA-E873B1D845D8",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 108116
+    },
+    {
+      "trial": "3a97bdd4-5ee1-48fc-8225-00cb6ac9b4f9",
+      "case": "synergy-insourcing",
+      "entry": "context",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:33.477280+00:00",
+      "hops": [
+        {
+          "stage": "context",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/index.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 3309,
+          "sha256": "67ff9fbbf8c2223acc34abd424e93ef6f53d56d5d00007ae73fe4eafdb32a465",
+          "elapsed_ms": 139
+        },
+        {
+          "stage": "day",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 6497,
+          "sha256": "26e6ceb30e96f0c249592ae6a232bee76680b2d87fbdd2c8f4d21cff38239b87",
+          "elapsed_ms": 60
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 14023,
+          "sha256": "9bfdbc1a5ccdd083dd4d066b50e891ade4130f8805c7e4e804e4dbdd34d26bad",
+          "elapsed_ms": 65
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-2.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13904,
+          "sha256": "aa11465eb84d79f31ada926cee73eb78326718da27cdaf715156633d5fbfc930",
+          "elapsed_ms": 65
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-3.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13474,
+          "sha256": "d912a8f824420f4de609a7e596484b8b9d6cc24a956021b0332007bdb6efcb79",
+          "elapsed_ms": 60
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-4.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13846,
+          "sha256": "43c5c346b330ad3973892671b21650c2ff58f461abf62d028a40f58cbca6134b",
+          "elapsed_ms": 65
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-5.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13865,
+          "sha256": "0dac54f1e1242382e590e3c4c503983e6f5f4596650deab117eeba712aab07b2",
+          "elapsed_ms": 154
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-6.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 11946,
+          "sha256": "c076eae4349f5f9e38b0a3d8cde5fca2fd1efef5a7f13aa360fe1c9c21b64df2",
+          "elapsed_ms": 64
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-7.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13763,
+          "sha256": "afe6e86a21db34751a7db20465115113753f3d9c9a246639a65605821e7274e6",
+          "elapsed_ms": 62
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-7.html#turn-49",
+        "heading": "Turn 49 · Andy McDonald (Middlesbrough and Thornaby East) (Lab)",
+        "excerpt_sha256": "f2d18f4608eaaf3df059af157ff44eada952e862e8419e4ea9a5010b3dbf6a02",
+        "route_id": "contribution/commons-2026-11-24-debate-b1c4dfb6-f4e7-4972-95cb-e93c63e2ed4b-c5d39272-f04c-4c72-b5aa-e873b1d845d8.md",
+        "source_value_sha256": "f2d18f4608eaaf3df059af157ff44eada952e862e8419e4ea9a5010b3dbf6a02",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-24/debates/B1C4DFB6-F4E7-4972-95CB-E93C63E2ED4B/CivilServicePensionScheme#contribution-C5D39272-F04C-4C72-B5AA-E873B1D845D8",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 104627
+    },
+    {
+      "trial": "a05a0649-719d-48c5-80ab-dbb7cb67b2cb",
+      "case": "synergy-insourcing",
+      "entry": "day",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:34.238559+00:00",
+      "hops": [
+        {
+          "stage": "day",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 6497,
+          "sha256": "26e6ceb30e96f0c249592ae6a232bee76680b2d87fbdd2c8f4d21cff38239b87",
+          "elapsed_ms": 57
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 14023,
+          "sha256": "9bfdbc1a5ccdd083dd4d066b50e891ade4130f8805c7e4e804e4dbdd34d26bad",
+          "elapsed_ms": 67
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-2.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13904,
+          "sha256": "aa11465eb84d79f31ada926cee73eb78326718da27cdaf715156633d5fbfc930",
+          "elapsed_ms": 61
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-3.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13474,
+          "sha256": "d912a8f824420f4de609a7e596484b8b9d6cc24a956021b0332007bdb6efcb79",
+          "elapsed_ms": 65
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-4.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13846,
+          "sha256": "43c5c346b330ad3973892671b21650c2ff58f461abf62d028a40f58cbca6134b",
+          "elapsed_ms": 154
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-5.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13865,
+          "sha256": "0dac54f1e1242382e590e3c4c503983e6f5f4596650deab117eeba712aab07b2",
+          "elapsed_ms": 63
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-6.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 11946,
+          "sha256": "c076eae4349f5f9e38b0a3d8cde5fca2fd1efef5a7f13aa360fe1c9c21b64df2",
+          "elapsed_ms": 67
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-7.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13763,
+          "sha256": "afe6e86a21db34751a7db20465115113753f3d9c9a246639a65605821e7274e6",
+          "elapsed_ms": 66
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-7.html#turn-49",
+        "heading": "Turn 49 · Andy McDonald (Middlesbrough and Thornaby East) (Lab)",
+        "excerpt_sha256": "f2d18f4608eaaf3df059af157ff44eada952e862e8419e4ea9a5010b3dbf6a02",
+        "route_id": "contribution/commons-2026-11-24-debate-b1c4dfb6-f4e7-4972-95cb-e93c63e2ed4b-c5d39272-f04c-4c72-b5aa-e873b1d845d8.md",
+        "source_value_sha256": "f2d18f4608eaaf3df059af157ff44eada952e862e8419e4ea9a5010b3dbf6a02",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-24/debates/B1C4DFB6-F4E7-4972-95CB-E93C63E2ED4B/CivilServicePensionScheme#contribution-C5D39272-F04C-4C72-B5AA-E873B1D845D8",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 101318
+    },
+    {
+      "trial": "8f448843-d450-41e8-8993-93897c5bb399",
+      "case": "synergy-insourcing",
+      "entry": "turn",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:34.875110+00:00",
+      "hops": [
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-7.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 13763,
+          "sha256": "afe6e86a21db34751a7db20465115113753f3d9c9a246639a65605821e7274e6",
+          "elapsed_ms": 64
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-24/613c0fb171bf10454953-7.html#turn-49",
+        "heading": "Turn 49 · Andy McDonald (Middlesbrough and Thornaby East) (Lab)",
+        "excerpt_sha256": "f2d18f4608eaaf3df059af157ff44eada952e862e8419e4ea9a5010b3dbf6a02",
+        "route_id": "contribution/commons-2026-11-24-debate-b1c4dfb6-f4e7-4972-95cb-e93c63e2ed4b-c5d39272-f04c-4c72-b5aa-e873b1d845d8.md",
+        "source_value_sha256": "f2d18f4608eaaf3df059af157ff44eada952e862e8419e4ea9a5010b3dbf6a02",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-24/debates/B1C4DFB6-F4E7-4972-95CB-E93C63E2ED4B/CivilServicePensionScheme#contribution-C5D39272-F04C-4C72-B5AA-E873B1D845D8",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 13763
+    },
+    {
+      "trial": "91ec61a1-ba24-4f4e-8ecf-f3541ea0fd30",
+      "case": "carbon-price",
+      "entry": "collection",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:34.960122+00:00",
+      "hops": [
+        {
+          "stage": "collection",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/hansard.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 6168,
+          "sha256": "5cf760f79eb16dd26c05e3a12ffdc08a9ecf69bde3a2bb97c23f853597257ef4",
+          "elapsed_ms": 58
+        },
+        {
+          "stage": "context",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/index.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 3309,
+          "sha256": "67ff9fbbf8c2223acc34abd424e93ef6f53d56d5d00007ae73fe4eafdb32a465",
+          "elapsed_ms": 149
+        },
+        {
+          "stage": "day",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-23/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 5474,
+          "sha256": "159e06173683cb2bfb0befa6b9d474b24c1982af0ef345f8ece82ef4e7e7957c",
+          "elapsed_ms": 66
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-23/82670338a31be8a65aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 3168,
+          "sha256": "e645d974542864afc7073aa89bd06f85bd530070affe8a6291def2eee45520cc",
+          "elapsed_ms": 61
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-23/82670338a31be8a65aac-1.html#turn-1",
+        "heading": "Turn 1 · The Financial Secretary to the Treasury and Paymaster General (James Murray)",
+        "excerpt_sha256": "0d90890025b1b70a019b4decc111477164f07acb6ba58eb37ba1b7fbc4c901a2",
+        "route_id": "contribution/commons-2026-11-23-wms-2611237000006-da169c8b-7cb9-4241-93fa-5ca2ead17931.md",
+        "source_value_sha256": "f44e174e39b954e3ef5b66cae67c13f34d3668932ff88eeed46fb0b8694e2112",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-23/debates/2611237000006/UK-EUEmissionTradingSystemsLinkingAgreement#contribution-DA169C8B-7CB9-4241-93FA-5CA2EAD17931",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 18119
+    },
+    {
+      "trial": "aa70ab6a-5a1e-4b54-8e2f-14ab16d71cf5",
+      "case": "carbon-price",
+      "entry": "interval",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:35.317458+00:00",
+      "hops": [
+        {
+          "stage": "collection",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/hansard.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 6168,
+          "sha256": "5cf760f79eb16dd26c05e3a12ffdc08a9ecf69bde3a2bb97c23f853597257ef4",
+          "elapsed_ms": 60
+        },
+        {
+          "stage": "range",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/ranges/2026-11-23/2026-11-25.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 630,
+          "sha256": "b3253dae5f487118c5790c6d36f2293b2341c7d7fc04461bc719b5419a50ae55",
+          "elapsed_ms": 60
+        },
+        {
+          "stage": "day",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-23/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 5474,
+          "sha256": "159e06173683cb2bfb0befa6b9d474b24c1982af0ef345f8ece82ef4e7e7957c",
+          "elapsed_ms": 61
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-23/82670338a31be8a65aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 3168,
+          "sha256": "e645d974542864afc7073aa89bd06f85bd530070affe8a6291def2eee45520cc",
+          "elapsed_ms": 60
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-23/82670338a31be8a65aac-1.html#turn-1",
+        "heading": "Turn 1 · The Financial Secretary to the Treasury and Paymaster General (James Murray)",
+        "excerpt_sha256": "0d90890025b1b70a019b4decc111477164f07acb6ba58eb37ba1b7fbc4c901a2",
+        "route_id": "contribution/commons-2026-11-23-wms-2611237000006-da169c8b-7cb9-4241-93fa-5ca2ead17931.md",
+        "source_value_sha256": "f44e174e39b954e3ef5b66cae67c13f34d3668932ff88eeed46fb0b8694e2112",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-23/debates/2611237000006/UK-EUEmissionTradingSystemsLinkingAgreement#contribution-DA169C8B-7CB9-4241-93FA-5CA2EAD17931",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 15440
+    },
+    {
+      "trial": "1bf07460-8f61-4ef0-ac37-f7c2a096ec16",
+      "case": "carbon-price",
+      "entry": "context",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:35.582391+00:00",
+      "hops": [
+        {
+          "stage": "context",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/index.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 3309,
+          "sha256": "67ff9fbbf8c2223acc34abd424e93ef6f53d56d5d00007ae73fe4eafdb32a465",
+          "elapsed_ms": 137
+        },
+        {
+          "stage": "day",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-23/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 5474,
+          "sha256": "159e06173683cb2bfb0befa6b9d474b24c1982af0ef345f8ece82ef4e7e7957c",
+          "elapsed_ms": 70
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-23/82670338a31be8a65aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 3168,
+          "sha256": "e645d974542864afc7073aa89bd06f85bd530070affe8a6291def2eee45520cc",
+          "elapsed_ms": 62
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-23/82670338a31be8a65aac-1.html#turn-1",
+        "heading": "Turn 1 · The Financial Secretary to the Treasury and Paymaster General (James Murray)",
+        "excerpt_sha256": "0d90890025b1b70a019b4decc111477164f07acb6ba58eb37ba1b7fbc4c901a2",
+        "route_id": "contribution/commons-2026-11-23-wms-2611237000006-da169c8b-7cb9-4241-93fa-5ca2ead17931.md",
+        "source_value_sha256": "f44e174e39b954e3ef5b66cae67c13f34d3668932ff88eeed46fb0b8694e2112",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-23/debates/2611237000006/UK-EUEmissionTradingSystemsLinkingAgreement#contribution-DA169C8B-7CB9-4241-93FA-5CA2EAD17931",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 11951
+    },
+    {
+      "trial": "7117b7c4-d98d-4218-bbe3-b4377916596d",
+      "case": "carbon-price",
+      "entry": "day",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:35.872066+00:00",
+      "hops": [
+        {
+          "stage": "day",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-23/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 5474,
+          "sha256": "159e06173683cb2bfb0befa6b9d474b24c1982af0ef345f8ece82ef4e7e7957c",
+          "elapsed_ms": 64
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-23/82670338a31be8a65aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 3168,
+          "sha256": "e645d974542864afc7073aa89bd06f85bd530070affe8a6291def2eee45520cc",
+          "elapsed_ms": 67
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-23/82670338a31be8a65aac-1.html#turn-1",
+        "heading": "Turn 1 · The Financial Secretary to the Treasury and Paymaster General (James Murray)",
+        "excerpt_sha256": "0d90890025b1b70a019b4decc111477164f07acb6ba58eb37ba1b7fbc4c901a2",
+        "route_id": "contribution/commons-2026-11-23-wms-2611237000006-da169c8b-7cb9-4241-93fa-5ca2ead17931.md",
+        "source_value_sha256": "f44e174e39b954e3ef5b66cae67c13f34d3668932ff88eeed46fb0b8694e2112",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-23/debates/2611237000006/UK-EUEmissionTradingSystemsLinkingAgreement#contribution-DA169C8B-7CB9-4241-93FA-5CA2EAD17931",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 8642
+    },
+    {
+      "trial": "d860cafd-d5b3-460d-8913-3e7d2b487f03",
+      "case": "carbon-price",
+      "entry": "turn",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:36.024921+00:00",
+      "hops": [
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-23/82670338a31be8a65aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 3168,
+          "sha256": "e645d974542864afc7073aa89bd06f85bd530070affe8a6291def2eee45520cc",
+          "elapsed_ms": 60
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-23/82670338a31be8a65aac-1.html#turn-1",
+        "heading": "Turn 1 · The Financial Secretary to the Treasury and Paymaster General (James Murray)",
+        "excerpt_sha256": "0d90890025b1b70a019b4decc111477164f07acb6ba58eb37ba1b7fbc4c901a2",
+        "route_id": "contribution/commons-2026-11-23-wms-2611237000006-da169c8b-7cb9-4241-93fa-5ca2ead17931.md",
+        "source_value_sha256": "f44e174e39b954e3ef5b66cae67c13f34d3668932ff88eeed46fb0b8694e2112",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-23/debates/2611237000006/UK-EUEmissionTradingSystemsLinkingAgreement#contribution-DA169C8B-7CB9-4241-93FA-5CA2EAD17931",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 3168
+    },
+    {
+      "trial": "81942951-f470-4347-a374-219cd70fb25e",
+      "case": "language-test",
+      "entry": "collection",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:36.104736+00:00",
+      "hops": [
+        {
+          "stage": "collection",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/hansard.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 6168,
+          "sha256": "5cf760f79eb16dd26c05e3a12ffdc08a9ecf69bde3a2bb97c23f853597257ef4",
+          "elapsed_ms": 143
+        },
+        {
+          "stage": "context",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/index.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 3309,
+          "sha256": "67ff9fbbf8c2223acc34abd424e93ef6f53d56d5d00007ae73fe4eafdb32a465",
+          "elapsed_ms": 66
+        },
+        {
+          "stage": "day",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 7135,
+          "sha256": "458a01268f16fa201db351cd1d4b961ad620a8df8cbc5673425f123413fc18b9",
+          "elapsed_ms": 61
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 11117,
+          "sha256": "3017c3e9ec3aaf4a1bd4d14be9f9f3626c9f96a619b9b56db9aa5b934583615d",
+          "elapsed_ms": 63
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html#turn-3",
+        "heading": "Turn 3 · Lord Davies of Gower",
+        "excerpt_sha256": "228e185d366240f712f782753e0796d0f035d2e2d57b6f072716c5cb90e0f769",
+        "route_id": "contribution/lords-2026-11-25-debate-dd6ff376-c072-42bd-b7cd-fa1f0a1c983b-804df063-2030-4a09-a493-ee322812d969.md",
+        "source_value_sha256": "228e185d366240f712f782753e0796d0f035d2e2d57b6f072716c5cb90e0f769",
+        "official_url": "https://hansard.parliament.uk/Lords/2026-11-25/debates/DD6FF376-C072-42BD-B7CD-FA1F0A1C983B/HomeOfficeEnglishLanguageTest#contribution-804DF063-2030-4A09-A493-EE322812D969",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 27729
+    },
+    {
+      "trial": "db71f374-4de6-484f-bafc-a12ceb847207",
+      "case": "language-test",
+      "entry": "interval",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:36.469029+00:00",
+      "hops": [
+        {
+          "stage": "collection",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/hansard.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 6168,
+          "sha256": "5cf760f79eb16dd26c05e3a12ffdc08a9ecf69bde3a2bb97c23f853597257ef4",
+          "elapsed_ms": 59
+        },
+        {
+          "stage": "range",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/ranges/2026-11-23/2026-11-25.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 630,
+          "sha256": "b3253dae5f487118c5790c6d36f2293b2341c7d7fc04461bc719b5419a50ae55",
+          "elapsed_ms": 60
+        },
+        {
+          "stage": "day",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 7135,
+          "sha256": "458a01268f16fa201db351cd1d4b961ad620a8df8cbc5673425f123413fc18b9",
+          "elapsed_ms": 152
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 11117,
+          "sha256": "3017c3e9ec3aaf4a1bd4d14be9f9f3626c9f96a619b9b56db9aa5b934583615d",
+          "elapsed_ms": 63
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html#turn-3",
+        "heading": "Turn 3 · Lord Davies of Gower",
+        "excerpt_sha256": "228e185d366240f712f782753e0796d0f035d2e2d57b6f072716c5cb90e0f769",
+        "route_id": "contribution/lords-2026-11-25-debate-dd6ff376-c072-42bd-b7cd-fa1f0a1c983b-804df063-2030-4a09-a493-ee322812d969.md",
+        "source_value_sha256": "228e185d366240f712f782753e0796d0f035d2e2d57b6f072716c5cb90e0f769",
+        "official_url": "https://hansard.parliament.uk/Lords/2026-11-25/debates/DD6FF376-C072-42BD-B7CD-FA1F0A1C983B/HomeOfficeEnglishLanguageTest#contribution-804DF063-2030-4A09-A493-EE322812D969",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 25050
+    },
+    {
+      "trial": "9ca9e828-0ecb-4b26-8dfd-bd33ff7dedca",
+      "case": "language-test",
+      "entry": "context",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:36.828619+00:00",
+      "hops": [
+        {
+          "stage": "context",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/index.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 3309,
+          "sha256": "67ff9fbbf8c2223acc34abd424e93ef6f53d56d5d00007ae73fe4eafdb32a465",
+          "elapsed_ms": 58
+        },
+        {
+          "stage": "day",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 7135,
+          "sha256": "458a01268f16fa201db351cd1d4b961ad620a8df8cbc5673425f123413fc18b9",
+          "elapsed_ms": 66
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 11117,
+          "sha256": "3017c3e9ec3aaf4a1bd4d14be9f9f3626c9f96a619b9b56db9aa5b934583615d",
+          "elapsed_ms": 62
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html#turn-3",
+        "heading": "Turn 3 · Lord Davies of Gower",
+        "excerpt_sha256": "228e185d366240f712f782753e0796d0f035d2e2d57b6f072716c5cb90e0f769",
+        "route_id": "contribution/lords-2026-11-25-debate-dd6ff376-c072-42bd-b7cd-fa1f0a1c983b-804df063-2030-4a09-a493-ee322812d969.md",
+        "source_value_sha256": "228e185d366240f712f782753e0796d0f035d2e2d57b6f072716c5cb90e0f769",
+        "official_url": "https://hansard.parliament.uk/Lords/2026-11-25/debates/DD6FF376-C072-42BD-B7CD-FA1F0A1C983B/HomeOfficeEnglishLanguageTest#contribution-804DF063-2030-4A09-A493-EE322812D969",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 21561
+    },
+    {
+      "trial": "0da4088f-7575-4373-b814-4f5c4cf291a9",
+      "case": "language-test",
+      "entry": "day",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:37.040392+00:00",
+      "hops": [
+        {
+          "stage": "day",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 7135,
+          "sha256": "458a01268f16fa201db351cd1d4b961ad620a8df8cbc5673425f123413fc18b9",
+          "elapsed_ms": 61
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 11117,
+          "sha256": "3017c3e9ec3aaf4a1bd4d14be9f9f3626c9f96a619b9b56db9aa5b934583615d",
+          "elapsed_ms": 157
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html#turn-3",
+        "heading": "Turn 3 · Lord Davies of Gower",
+        "excerpt_sha256": "228e185d366240f712f782753e0796d0f035d2e2d57b6f072716c5cb90e0f769",
+        "route_id": "contribution/lords-2026-11-25-debate-dd6ff376-c072-42bd-b7cd-fa1f0a1c983b-804df063-2030-4a09-a493-ee322812d969.md",
+        "source_value_sha256": "228e185d366240f712f782753e0796d0f035d2e2d57b6f072716c5cb90e0f769",
+        "official_url": "https://hansard.parliament.uk/Lords/2026-11-25/debates/DD6FF376-C072-42BD-B7CD-FA1F0A1C983B/HomeOfficeEnglishLanguageTest#contribution-804DF063-2030-4A09-A493-EE322812D969",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 18252
+    },
+    {
+      "trial": "753f60f7-6a25-4d20-8962-f3001ba7ae9d",
+      "case": "language-test",
+      "entry": "turn",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:37.282311+00:00",
+      "hops": [
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 11117,
+          "sha256": "3017c3e9ec3aaf4a1bd4d14be9f9f3626c9f96a619b9b56db9aa5b934583615d",
+          "elapsed_ms": 64
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html#turn-3",
+        "heading": "Turn 3 · Lord Davies of Gower",
+        "excerpt_sha256": "228e185d366240f712f782753e0796d0f035d2e2d57b6f072716c5cb90e0f769",
+        "route_id": "contribution/lords-2026-11-25-debate-dd6ff376-c072-42bd-b7cd-fa1f0a1c983b-804df063-2030-4a09-a493-ee322812d969.md",
+        "source_value_sha256": "228e185d366240f712f782753e0796d0f035d2e2d57b6f072716c5cb90e0f769",
+        "official_url": "https://hansard.parliament.uk/Lords/2026-11-25/debates/DD6FF376-C072-42BD-B7CD-FA1F0A1C983B/HomeOfficeEnglishLanguageTest#contribution-804DF063-2030-4A09-A493-EE322812D969",
+        "citation_level": "turn",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 11117
+    },
+    {
+      "trial": "6aaf6ec9-f2fe-46a7-8059-44cd9a0b58f2",
+      "case": "section-only",
+      "entry": "collection",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:37.366472+00:00",
+      "hops": [
+        {
+          "stage": "collection",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/hansard.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 6168,
+          "sha256": "5cf760f79eb16dd26c05e3a12ffdc08a9ecf69bde3a2bb97c23f853597257ef4",
+          "elapsed_ms": 66
+        },
+        {
+          "stage": "context",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/index.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 3309,
+          "sha256": "67ff9fbbf8c2223acc34abd424e93ef6f53d56d5d00007ae73fe4eafdb32a465",
+          "elapsed_ms": 65
+        },
+        {
+          "stage": "day",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 7135,
+          "sha256": "458a01268f16fa201db351cd1d4b961ad620a8df8cbc5673425f123413fc18b9",
+          "elapsed_ms": 62
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 11117,
+          "sha256": "3017c3e9ec3aaf4a1bd4d14be9f9f3626c9f96a619b9b56db9aa5b934583615d",
+          "elapsed_ms": 60
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html#turn-2",
+        "heading": "Turn 2 · Speaker unlabelled",
+        "excerpt_sha256": "2931d4b0626e3e495d9423d3e55afd8b763827cf4b75ec457eb5df0f86db5bd9",
+        "route_id": "contribution/lords-2026-11-25-debate-dd6ff376-c072-42bd-b7cd-fa1f0a1c983b-51161978.md",
+        "source_value_sha256": "2931d4b0626e3e495d9423d3e55afd8b763827cf4b75ec457eb5df0f86db5bd9",
+        "official_url": "https://hansard.parliament.uk/Lords/2026-11-25/debates/DD6FF376-C072-42BD-B7CD-FA1F0A1C983B/HomeOfficeEnglishLanguageTest",
+        "citation_level": "section",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 27729
+    },
+    {
+      "trial": "15701f35-22a3-49df-8246-3db10c271719",
+      "case": "section-only",
+      "entry": "interval",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:37.645852+00:00",
+      "hops": [
+        {
+          "stage": "collection",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/hansard.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 6168,
+          "sha256": "5cf760f79eb16dd26c05e3a12ffdc08a9ecf69bde3a2bb97c23f853597257ef4",
+          "elapsed_ms": 155
+        },
+        {
+          "stage": "range",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/ranges/2026-11-23/2026-11-25.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 630,
+          "sha256": "b3253dae5f487118c5790c6d36f2293b2341c7d7fc04461bc719b5419a50ae55",
+          "elapsed_ms": 65
+        },
+        {
+          "stage": "day",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 7135,
+          "sha256": "458a01268f16fa201db351cd1d4b961ad620a8df8cbc5673425f123413fc18b9",
+          "elapsed_ms": 65
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 11117,
+          "sha256": "3017c3e9ec3aaf4a1bd4d14be9f9f3626c9f96a619b9b56db9aa5b934583615d",
+          "elapsed_ms": 63
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html#turn-2",
+        "heading": "Turn 2 · Speaker unlabelled",
+        "excerpt_sha256": "2931d4b0626e3e495d9423d3e55afd8b763827cf4b75ec457eb5df0f86db5bd9",
+        "route_id": "contribution/lords-2026-11-25-debate-dd6ff376-c072-42bd-b7cd-fa1f0a1c983b-51161978.md",
+        "source_value_sha256": "2931d4b0626e3e495d9423d3e55afd8b763827cf4b75ec457eb5df0f86db5bd9",
+        "official_url": "https://hansard.parliament.uk/Lords/2026-11-25/debates/DD6FF376-C072-42BD-B7CD-FA1F0A1C983B/HomeOfficeEnglishLanguageTest",
+        "citation_level": "section",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 25050
+    },
+    {
+      "trial": "96bf0dbe-f889-435c-8b1c-2112bb5f14cb",
+      "case": "section-only",
+      "entry": "context",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:38.018172+00:00",
+      "hops": [
+        {
+          "stage": "context",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/index.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 3309,
+          "sha256": "67ff9fbbf8c2223acc34abd424e93ef6f53d56d5d00007ae73fe4eafdb32a465",
+          "elapsed_ms": 63
+        },
+        {
+          "stage": "day",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 7135,
+          "sha256": "458a01268f16fa201db351cd1d4b961ad620a8df8cbc5673425f123413fc18b9",
+          "elapsed_ms": 62
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 11117,
+          "sha256": "3017c3e9ec3aaf4a1bd4d14be9f9f3626c9f96a619b9b56db9aa5b934583615d",
+          "elapsed_ms": 146
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html#turn-2",
+        "heading": "Turn 2 · Speaker unlabelled",
+        "excerpt_sha256": "2931d4b0626e3e495d9423d3e55afd8b763827cf4b75ec457eb5df0f86db5bd9",
+        "route_id": "contribution/lords-2026-11-25-debate-dd6ff376-c072-42bd-b7cd-fa1f0a1c983b-51161978.md",
+        "source_value_sha256": "2931d4b0626e3e495d9423d3e55afd8b763827cf4b75ec457eb5df0f86db5bd9",
+        "official_url": "https://hansard.parliament.uk/Lords/2026-11-25/debates/DD6FF376-C072-42BD-B7CD-FA1F0A1C983B/HomeOfficeEnglishLanguageTest",
+        "citation_level": "section",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 21561
+    },
+    {
+      "trial": "8f63eeec-4da1-425b-8a7e-b8a4b276424d",
+      "case": "section-only",
+      "entry": "day",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:38.313225+00:00",
+      "hops": [
+        {
+          "stage": "day",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 7135,
+          "sha256": "458a01268f16fa201db351cd1d4b961ad620a8df8cbc5673425f123413fc18b9",
+          "elapsed_ms": 60
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 11117,
+          "sha256": "3017c3e9ec3aaf4a1bd4d14be9f9f3626c9f96a619b9b56db9aa5b934583615d",
+          "elapsed_ms": 67
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html#turn-2",
+        "heading": "Turn 2 · Speaker unlabelled",
+        "excerpt_sha256": "2931d4b0626e3e495d9423d3e55afd8b763827cf4b75ec457eb5df0f86db5bd9",
+        "route_id": "contribution/lords-2026-11-25-debate-dd6ff376-c072-42bd-b7cd-fa1f0a1c983b-51161978.md",
+        "source_value_sha256": "2931d4b0626e3e495d9423d3e55afd8b763827cf4b75ec457eb5df0f86db5bd9",
+        "official_url": "https://hansard.parliament.uk/Lords/2026-11-25/debates/DD6FF376-C072-42BD-B7CD-FA1F0A1C983B/HomeOfficeEnglishLanguageTest",
+        "citation_level": "section",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 18252
+    },
+    {
+      "trial": "05bb9b52-0b87-441b-a8f9-ee8625ac0118",
+      "case": "section-only",
+      "entry": "turn",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:38.466447+00:00",
+      "hops": [
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 11117,
+          "sha256": "3017c3e9ec3aaf4a1bd4d14be9f9f3626c9f96a619b9b56db9aa5b934583615d",
+          "elapsed_ms": 58
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-25/a1695000790d210b5aac-1.html#turn-2",
+        "heading": "Turn 2 · Speaker unlabelled",
+        "excerpt_sha256": "2931d4b0626e3e495d9423d3e55afd8b763827cf4b75ec457eb5df0f86db5bd9",
+        "route_id": "contribution/lords-2026-11-25-debate-dd6ff376-c072-42bd-b7cd-fa1f0a1c983b-51161978.md",
+        "source_value_sha256": "2931d4b0626e3e495d9423d3e55afd8b763827cf4b75ec457eb5df0f86db5bd9",
+        "official_url": "https://hansard.parliament.uk/Lords/2026-11-25/debates/DD6FF376-C072-42BD-B7CD-FA1F0A1C983B/HomeOfficeEnglishLanguageTest",
+        "citation_level": "section",
+        "reviewed_links": []
+      },
+      "status": "pass",
+      "bytes_read": 11117
+    },
+    {
+      "trial": "950d9891-629e-4839-aa33-23dd5441ae62",
+      "case": "appeal-rights",
+      "entry": "collection",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:38.540105+00:00",
+      "hops": [
+        {
+          "stage": "collection",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/hansard.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 6168,
+          "sha256": "5cf760f79eb16dd26c05e3a12ffdc08a9ecf69bde3a2bb97c23f853597257ef4",
+          "elapsed_ms": 56
+        },
+        {
+          "stage": "context",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/index.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 3309,
+          "sha256": "67ff9fbbf8c2223acc34abd424e93ef6f53d56d5d00007ae73fe4eafdb32a465",
+          "elapsed_ms": 64
+        },
+        {
+          "stage": "day",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-16/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 5635,
+          "sha256": "63dcbbc7caf1afa47b4472a5acad9d8605c304f1d75d870a949c396e53b209ad",
+          "elapsed_ms": 57
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-16/f30c3a3b0f9fc1a75e7e-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 12224,
+          "sha256": "cf21f398479546f9123ef4f2e044ac7380fb5aa23249a981bf877be86efb25ee",
+          "elapsed_ms": 147
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-16/f30c3a3b0f9fc1a75e7e-1.html#turn-3",
+        "heading": "Turn 3 · Nadia Whittome",
+        "excerpt_sha256": "144dea631d85c39d293e68bf0364ef2522fbfd0fb3b2f2536af6b82991705c15",
+        "route_id": "contribution/commons-2026-11-16-debate-13f7917b-36d3-4198-8908-7185e77de84a-5ffdc8e3-7d76-4083-988b-955cec19a2e9.md",
+        "source_value_sha256": "144dea631d85c39d293e68bf0364ef2522fbfd0fb3b2f2536af6b82991705c15",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-16/debates/13F7917B-36D3-4198-8908-7185E77DE84A/SENDSystemReform#contribution-5FFDC8E3-7D76-4083-988B-955CEC19A2E9",
+        "citation_level": "turn",
+        "reviewed_links": [
+          {
+            "assertion": "urn:okf:hansard:assertion:bdde2501a78b670ff5e4f65e178176cccbeb",
+            "target": "f30c3a3b0f9fc1a75e7e-1.html#turn-4",
+            "label": "Reviewed reply · turn 4",
+            "route_id": "contribution/commons-2026-11-16-debate-13f7917b-36d3-4198-8908-7185e77de84a-26f9fc36-cc1f-4442-b478-a22cb0e95ca4.md",
+            "heading": "Turn 4 · Georgia Gould",
+            "official_url": "https://hansard.parliament.uk/Commons/2026-11-16/debates/13F7917B-36D3-4198-8908-7185E77DE84A/SENDSystemReform#contribution-26F9FC36-CC1F-4442-B478-A22CB0E95CA4",
+            "source_value_sha256": "0b11a48311f0e6bbde54d4b763762a6a14c95c6e9b32d07c9c3cc188a7fea778"
+          }
+        ]
+      },
+      "status": "pass",
+      "bytes_read": 27336
+    },
+    {
+      "trial": "6198a055-d0f2-4964-a3da-606b7d7b23e7",
+      "case": "appeal-rights",
+      "entry": "interval",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:38.889521+00:00",
+      "hops": [
+        {
+          "stage": "collection",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/hansard.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 6168,
+          "sha256": "5cf760f79eb16dd26c05e3a12ffdc08a9ecf69bde3a2bb97c23f853597257ef4",
+          "elapsed_ms": 59
+        },
+        {
+          "stage": "range",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/ranges/2026-11-16/2026-11-16.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 338,
+          "sha256": "3e712173d4db6f80f978764922464ff6439f8b56aaadd81385adc308638d84c2",
+          "elapsed_ms": 59
+        },
+        {
+          "stage": "day",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-16/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 5635,
+          "sha256": "63dcbbc7caf1afa47b4472a5acad9d8605c304f1d75d870a949c396e53b209ad",
+          "elapsed_ms": 69
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-16/f30c3a3b0f9fc1a75e7e-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 12224,
+          "sha256": "cf21f398479546f9123ef4f2e044ac7380fb5aa23249a981bf877be86efb25ee",
+          "elapsed_ms": 61
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-16/f30c3a3b0f9fc1a75e7e-1.html#turn-3",
+        "heading": "Turn 3 · Nadia Whittome",
+        "excerpt_sha256": "144dea631d85c39d293e68bf0364ef2522fbfd0fb3b2f2536af6b82991705c15",
+        "route_id": "contribution/commons-2026-11-16-debate-13f7917b-36d3-4198-8908-7185e77de84a-5ffdc8e3-7d76-4083-988b-955cec19a2e9.md",
+        "source_value_sha256": "144dea631d85c39d293e68bf0364ef2522fbfd0fb3b2f2536af6b82991705c15",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-16/debates/13F7917B-36D3-4198-8908-7185E77DE84A/SENDSystemReform#contribution-5FFDC8E3-7D76-4083-988B-955CEC19A2E9",
+        "citation_level": "turn",
+        "reviewed_links": [
+          {
+            "assertion": "urn:okf:hansard:assertion:bdde2501a78b670ff5e4f65e178176cccbeb",
+            "target": "f30c3a3b0f9fc1a75e7e-1.html#turn-4",
+            "label": "Reviewed reply · turn 4",
+            "route_id": "contribution/commons-2026-11-16-debate-13f7917b-36d3-4198-8908-7185e77de84a-26f9fc36-cc1f-4442-b478-a22cb0e95ca4.md",
+            "heading": "Turn 4 · Georgia Gould",
+            "official_url": "https://hansard.parliament.uk/Commons/2026-11-16/debates/13F7917B-36D3-4198-8908-7185E77DE84A/SENDSystemReform#contribution-26F9FC36-CC1F-4442-B478-A22CB0E95CA4",
+            "source_value_sha256": "0b11a48311f0e6bbde54d4b763762a6a14c95c6e9b32d07c9c3cc188a7fea778"
+          }
+        ]
+      },
+      "status": "pass",
+      "bytes_read": 24365
+    },
+    {
+      "trial": "7958081d-037c-48ce-8e93-6682c864dc04",
+      "case": "appeal-rights",
+      "entry": "context",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:39.162597+00:00",
+      "hops": [
+        {
+          "stage": "context",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/index.json",
+          "method": "GET",
+          "status": 200,
+          "content_type": "application/json",
+          "bytes": 3309,
+          "sha256": "67ff9fbbf8c2223acc34abd424e93ef6f53d56d5d00007ae73fe4eafdb32a465",
+          "elapsed_ms": 62
+        },
+        {
+          "stage": "day",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-16/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 5635,
+          "sha256": "63dcbbc7caf1afa47b4472a5acad9d8605c304f1d75d870a949c396e53b209ad",
+          "elapsed_ms": 159
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-16/f30c3a3b0f9fc1a75e7e-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 12224,
+          "sha256": "cf21f398479546f9123ef4f2e044ac7380fb5aa23249a981bf877be86efb25ee",
+          "elapsed_ms": 65
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-16/f30c3a3b0f9fc1a75e7e-1.html#turn-3",
+        "heading": "Turn 3 · Nadia Whittome",
+        "excerpt_sha256": "144dea631d85c39d293e68bf0364ef2522fbfd0fb3b2f2536af6b82991705c15",
+        "route_id": "contribution/commons-2026-11-16-debate-13f7917b-36d3-4198-8908-7185e77de84a-5ffdc8e3-7d76-4083-988b-955cec19a2e9.md",
+        "source_value_sha256": "144dea631d85c39d293e68bf0364ef2522fbfd0fb3b2f2536af6b82991705c15",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-16/debates/13F7917B-36D3-4198-8908-7185E77DE84A/SENDSystemReform#contribution-5FFDC8E3-7D76-4083-988B-955CEC19A2E9",
+        "citation_level": "turn",
+        "reviewed_links": [
+          {
+            "assertion": "urn:okf:hansard:assertion:bdde2501a78b670ff5e4f65e178176cccbeb",
+            "target": "f30c3a3b0f9fc1a75e7e-1.html#turn-4",
+            "label": "Reviewed reply · turn 4",
+            "route_id": "contribution/commons-2026-11-16-debate-13f7917b-36d3-4198-8908-7185e77de84a-26f9fc36-cc1f-4442-b478-a22cb0e95ca4.md",
+            "heading": "Turn 4 · Georgia Gould",
+            "official_url": "https://hansard.parliament.uk/Commons/2026-11-16/debates/13F7917B-36D3-4198-8908-7185E77DE84A/SENDSystemReform#contribution-26F9FC36-CC1F-4442-B478-A22CB0E95CA4",
+            "source_value_sha256": "0b11a48311f0e6bbde54d4b763762a6a14c95c6e9b32d07c9c3cc188a7fea778"
+          }
+        ]
+      },
+      "status": "pass",
+      "bytes_read": 21168
+    },
+    {
+      "trial": "8880a96a-53ff-4913-8fc3-046cded7cff4",
+      "case": "appeal-rights",
+      "entry": "day",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:39.472724+00:00",
+      "hops": [
+        {
+          "stage": "day",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-16/index.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 5635,
+          "sha256": "63dcbbc7caf1afa47b4472a5acad9d8605c304f1d75d870a949c396e53b209ad",
+          "elapsed_ms": 56
+        },
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-16/f30c3a3b0f9fc1a75e7e-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 12224,
+          "sha256": "cf21f398479546f9123ef4f2e044ac7380fb5aa23249a981bf877be86efb25ee",
+          "elapsed_ms": 66
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-16/f30c3a3b0f9fc1a75e7e-1.html#turn-3",
+        "heading": "Turn 3 · Nadia Whittome",
+        "excerpt_sha256": "144dea631d85c39d293e68bf0364ef2522fbfd0fb3b2f2536af6b82991705c15",
+        "route_id": "contribution/commons-2026-11-16-debate-13f7917b-36d3-4198-8908-7185e77de84a-5ffdc8e3-7d76-4083-988b-955cec19a2e9.md",
+        "source_value_sha256": "144dea631d85c39d293e68bf0364ef2522fbfd0fb3b2f2536af6b82991705c15",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-16/debates/13F7917B-36D3-4198-8908-7185E77DE84A/SENDSystemReform#contribution-5FFDC8E3-7D76-4083-988B-955CEC19A2E9",
+        "citation_level": "turn",
+        "reviewed_links": [
+          {
+            "assertion": "urn:okf:hansard:assertion:bdde2501a78b670ff5e4f65e178176cccbeb",
+            "target": "f30c3a3b0f9fc1a75e7e-1.html#turn-4",
+            "label": "Reviewed reply · turn 4",
+            "route_id": "contribution/commons-2026-11-16-debate-13f7917b-36d3-4198-8908-7185e77de84a-26f9fc36-cc1f-4442-b478-a22cb0e95ca4.md",
+            "heading": "Turn 4 · Georgia Gould",
+            "official_url": "https://hansard.parliament.uk/Commons/2026-11-16/debates/13F7917B-36D3-4198-8908-7185E77DE84A/SENDSystemReform#contribution-26F9FC36-CC1F-4442-B478-A22CB0E95CA4",
+            "source_value_sha256": "0b11a48311f0e6bbde54d4b763762a6a14c95c6e9b32d07c9c3cc188a7fea778"
+          }
+        ]
+      },
+      "status": "pass",
+      "bytes_read": 17859
+    },
+    {
+      "trial": "93382414-853d-46ed-ba90-2aa88eaafb39",
+      "case": "appeal-rights",
+      "entry": "turn",
+      "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+      "started_utc": "2026-11-28T16:06:39.618389+00:00",
+      "hops": [
+        {
+          "stage": "turn",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-16/f30c3a3b0f9fc1a75e7e-1.html",
+          "method": "GET",
+          "status": 200,
+          "content_type": "text/html",
+          "bytes": 12224,
+          "sha256": "cf21f398479546f9123ef4f2e044ac7380fb5aa23249a981bf877be86efb25ee",
+          "elapsed_ms": 61
+        }
+      ],
+      "evidence": {
+        "evidence_page": "https://chris-page-gov.github.io/okf-hansard/november/context/2026-11-16/f30c3a3b0f9fc1a75e7e-1.html#turn-3",
+        "heading": "Turn 3 · Nadia Whittome",
+        "excerpt_sha256": "144dea631d85c39d293e68bf0364ef2522fbfd0fb3b2f2536af6b82991705c15",
+        "route_id": "contribution/commons-2026-11-16-debate-13f7917b-36d3-4198-8908-7185e77de84a-5ffdc8e3-7d76-4083-988b-955cec19a2e9.md",
+        "source_value_sha256": "144dea631d85c39d293e68bf0364ef2522fbfd0fb3b2f2536af6b82991705c15",
+        "official_url": "https://hansard.parliament.uk/Commons/2026-11-16/debates/13F7917B-36D3-4198-8908-7185E77DE84A/SENDSystemReform#contribution-5FFDC8E3-7D76-4083-988B-955CEC19A2E9",
+        "citation_level": "turn",
+        "reviewed_links": [
+          {
+            "assertion": "urn:okf:hansard:assertion:bdde2501a78b670ff5e4f65e178176cccbeb",
+            "target": "f30c3a3b0f9fc1a75e7e-1.html#turn-4",
+            "label": "Reviewed reply · turn 4",
+            "route_id": "contribution/commons-2026-11-16-debate-13f7917b-36d3-4198-8908-7185e77de84a-26f9fc36-cc1f-4442-b478-a22cb0e95ca4.md",
+            "heading": "Turn 4 · Georgia Gould",
+            "official_url": "https://hansard.parliament.uk/Commons/2026-11-16/debates/13F7917B-36D3-4198-8908-7185E77DE84A/SENDSystemReform#contribution-26F9FC36-CC1F-4442-B478-A22CB0E95CA4",
+            "source_value_sha256": "0b11a48311f0e6bbde54d4b763762a6a14c95c6e9b32d07c9c3cc188a7fea778"
+          }
+        ]
+      },
+      "status": "pass",
+      "bytes_read": 12224
+    }
+  ]
+}
