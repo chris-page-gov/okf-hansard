@@ -56,7 +56,7 @@ async function openContext(row, button) {
 function render() {
   const offset = page * hitsPerPage;
   const rows = matches.slice(offset, offset + hitsPerPage);
-  const {key, record, snapshot} = selected;
+  const {key, record, snapshot, excerpts} = selected;
   const view = timeline(key, matches.find((row) => row.length === 7));
   $('results').hidden = false;
   $('count').textContent = matches.length
@@ -67,6 +67,15 @@ function render() {
     const [date, house, url, speaker] = row;
     const li = document.createElement('li');
     li.append(link([date, house, speaker].filter(Boolean).join(' · '), url));
+    const match = excerpts.get(url);
+    if (match) {
+      for (const text of match.excerpts) {
+        const passage = document.createElement('blockquote');
+        passage.textContent = text;
+        li.append(passage);
+      }
+      if (match.basis === 'literal name') li.append('Literal name match. ');
+    }
     if (row.length === 7) {
       const button = document.createElement('button');
       button.type = 'button';
@@ -82,10 +91,12 @@ function render() {
     `Hansard evidence for ${record.label} (${key})`,
     `Snapshot ${snapshot}`, `Coverage ${root}coverage.json`,
     $('coverage-summary').textContent,
-    `This bundle has ${matches.length} distinct retained source links for this concept. These are configured alias matches.`,
+    `This bundle has ${matches.length} distinct retained source links for this concept. Captured excerpts identify the match basis where available.`,
     `Historical checks for this concept ${record.complete ? 'completed' : 'have limited coverage'}.`,
     `Timeline ${view}`, '', 'Selected dated source links',
-    ...rows.slice(0, 8).map(([date, house, url, speaker]) => `- ${date} · ${house} · ${speaker || 'Speaker unlabelled'} · ${url}`),
+    ...rows.slice(0, 8).map(([date, house, url, speaker]) =>
+      [`- ${date} · ${house} · ${speaker || 'Speaker unlabelled'} · ${url}`,
+       ...(excerpts.has(url) ? [excerpts.get(url).basis, ...excerpts.get(url).excerpts] : [])].join('\n')),
     '', 'Answer the question using these records and state any additional sources you opened.'
   ].join('\n');
 }
@@ -100,6 +111,14 @@ async function openConcept(key) {
   if (record.archive_count) files.push(`history/${key}.archive.json.gz`);
   if (record.older_count) files.push(`history/${key}.older.json.gz`);
   const lists = await Promise.all(files.map(json));
+  const excerpts = new Map();
+  if (record.match_excerpts) {
+    const {synergyExcerpts, posting} = await import('./match-excerpts.js');
+    const data = await synergyExcerpts();
+    if (data.snapshot !== catalogue.snapshot) throw new Error('The collection changed. Reload the finder.');
+    lists.push(data.matches.map(posting));
+    for (const match of data.matches) excerpts.set(match.hansard, match);
+  }
   if (opening !== request) return;
   const links = new Map();
   for (const row of lists.flat().sort((a, b) => b[0].localeCompare(a[0]))) {
@@ -108,7 +127,7 @@ async function openConcept(key) {
     if (!links.has(row[2])) links.set(row[2], row);
   }
   matches = Array.from(links.values());
-  selected = {key, record, snapshot: catalogue.snapshot};
+  selected = {key, record, snapshot: catalogue.snapshot, excerpts};
   page = 0;
   render();
   $('status').textContent = '';

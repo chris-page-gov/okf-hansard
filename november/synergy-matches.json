@@ -1,0 +1,184 @@
+{
+  "schema": "hansard-concept-matches.v1",
+  "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+  "concept": "synergy-dwp",
+  "literal_search": {
+    "term": "Synergy",
+    "case_sensitive": false,
+    "whole_word": true,
+    "from": "2026-11-02",
+    "through": "2026-11-27"
+  },
+  "matches": [
+    {
+      "id": "contribution/commons-2026-11-17-westhall-cfeb0990-d979-4092-8859-939bfd9ebaf9-1c38a799-dcb2-4c84-b75b-f4cc17102aaf.md",
+      "date": "2026-11-17",
+      "house": "Commons",
+      "speaker": "Andy McDonald (Middlesbrough and Thornaby East) (Lab)",
+      "hansard": "https://hansard.parliament.uk/Commons/2026-11-17/debates/CFEB0990-D979-4092-8859-939BFD9EBAF9/DepartmentforWorkandPensionsSynergyContract#contribution-1C38A799-DCB2-4C84-B75B-F4CC17102AAF",
+      "section": "debate/commons-2026-11-17-westhall-cfeb0990-d979-4092-8859-939bfd9ebaf9.md",
+      "order": 3,
+      "excerpts": [
+        "I beg to move, That this House has considered the role of the Department for Work and Pensions in the procurement of the Synergy contract. It is a pleasure to serve under your chairship, Ms Lewell, and I draw Members’ attention to my entry in the Register of Members’ Financial Interests as a proud trade unionist. This debate comes at a time when the failures of outsourcing have become increasingly apparent and when this Government have made a welcome commitment to insourcing public sector expertise, strengthening accountability and ensuring public money is spent delivering services rather than financing private …",
+        "… and other public bodies and provides services for more than 250,000 civil servants. There is a good case for sharing modern technology and reducing duplication, but modernisation does not require outsourcing. I should make it clear that there are ongoing legal proceedings concerning the procurement of the Synergy contract. I will not address the competing bids, the evaluation of the tender or the merits of those proceedings—those are matters for the courts. My concern is with the wider policy of outsourcing essential services, the risks it creates for workers and the public, and whether the Government should …"
+      ],
+      "basis": "configured alias",
+      "occurrences": 3,
+      "source_value_sha256": "3dcffeab0e89905511b5e9975279b9b85c132e46b2748ef185601c4d5492cadf"
+    },
+    {
+      "id": "contribution/commons-2026-11-17-westhall-cfeb0990-d979-4092-8859-939bfd9ebaf9-95237754-ac41-4492-af26-c7ebdb5d1317.md",
+      "date": "2026-11-17",
+      "house": "Commons",
+      "speaker": "Ian Lavery (Blyth and Ashington) (Lab)",
+      "hansard": "https://hansard.parliament.uk/Commons/2026-11-17/debates/CFEB0990-D979-4092-8859-939BFD9EBAF9/DepartmentforWorkandPensionsSynergyContract#contribution-95237754-AC41-4492-AF26-C7EBDB5D1317",
+      "section": "debate/commons-2026-11-17-westhall-cfeb0990-d979-4092-8859-939bfd9ebaf9.md",
+      "order": 10,
+      "excerpts": [
+        "… every MP has sackloads of correspondence from individuals with complaints about that pension scheme. Capita cannot pay the pensions. It cannot give predictions on what pension individuals will get on retirement. People are dying without getting their pensions, yet the Government agreed to give Capita the Synergy contract, which is worth £900 million. Does my hon. Friend agree that that is bizarre in many ways?"
+      ],
+      "basis": "configured alias",
+      "occurrences": 1,
+      "source_value_sha256": "f2fd82aeec52956f75c3369d26bfa0b40912ee3fe843a44ac11a8c075281e1c0"
+    },
+    {
+      "id": "contribution/commons-2026-11-17-westhall-cfeb0990-d979-4092-8859-939bfd9ebaf9-e6dd9520-0578-40fb-bf50-bb08418b8e15.md",
+      "date": "2026-11-17",
+      "house": "Commons",
+      "speaker": "Andy McDonald",
+      "hansard": "https://hansard.parliament.uk/Commons/2026-11-17/debates/CFEB0990-D979-4092-8859-939BFD9EBAF9/DepartmentforWorkandPensionsSynergyContract#contribution-E6DD9520-0578-40FB-BF50-BB08418B8E15",
+      "section": "debate/commons-2026-11-17-westhall-cfeb0990-d979-4092-8859-939bfd9ebaf9.md",
+      "order": 11,
+      "excerpts": [
+        "… will fail, but those problems demonstrate why effective oversight, safeguards and contingency arrangements are essential. Those concerns prompted my right hon. Friend the Member for Hayes and Harlington (John McDonnell), as chair of the PCS parliamentary group, to write to Ministers in July to call for the Synergy contract to be paused and reassessed because of the potential consequences for civil servants’ pay. Staff at the DWP are already under enormous pressure. A recent PCS survey of almost 5,000 members in the DWP found that 73% reported backlogs caused by staff shortages—and these are the people we will …",
+        "… Minister to commit to one central objective: an urgent review of the decision to continue outsourcing Synergy’s essential administrative services with a proper assessment of how and when they could be brought back into public provision. I have five specific requests. First, will the Government publish the Synergy contract, subject to the necessary redactions, and explain the safeguards for payroll continuity and what happens if the contractor fails to deliver? Secondly, will they urgently review the outsourcing decision and assess the costs and practicalities of bringing the services in-house, including …"
+      ],
+      "basis": "configured alias",
+      "occurrences": 3,
+      "source_value_sha256": "ec931c1315a3855df4113e609f333520ca7bb6c2d5091a549a29b3e67d2836a1"
+    },
+    {
+      "id": "contribution/commons-2026-11-17-westhall-cfeb0990-d979-4092-8859-939bfd9ebaf9-8ab88565-a8a8-4b56-b98c-7758defe846b.md",
+      "date": "2026-11-17",
+      "house": "Commons",
+      "speaker": "Sarah Green (Chesham and Amersham) (LD)",
+      "hansard": "https://hansard.parliament.uk/Commons/2026-11-17/debates/CFEB0990-D979-4092-8859-939BFD9EBAF9/DepartmentforWorkandPensionsSynergyContract#contribution-8AB88565-A8A8-4B56-B98C-7758DEFE846B",
+      "section": "debate/commons-2026-11-17-westhall-cfeb0990-d979-4092-8859-939bfd9ebaf9.md",
+      "order": 13,
+      "excerpts": [
+        "… quote after their retirement date had passed and more than 3,000 payments were outstanding. The Cabinet Office told us that Capita was in breach of contract and expected to fail 16 of its 21 performance targets that month. In parallel, in February this year, the DWP named Capita as the preferred bidder for Synergy, which covers pay, HR and finance for more than 250,000 civil servants. The Government were prepared to hand the same company responsibility for another quarter of a million people’s livelihoods. One of my constituents, who is a member of the PCS union, has warned that handing Capita the job of …"
+      ],
+      "basis": "literal name",
+      "occurrences": 1,
+      "source_value_sha256": "557aa9c15a8374bee1c79af87bb82ed6194c8046c4ebe845bda23259b115f874"
+    },
+    {
+      "id": "contribution/commons-2026-11-17-westhall-cfeb0990-d979-4092-8859-939bfd9ebaf9-c8937883-d8af-48eb-a61e-e325ad0d64de.md",
+      "date": "2026-11-17",
+      "house": "Commons",
+      "speaker": "Ian Byrne",
+      "hansard": "https://hansard.parliament.uk/Commons/2026-11-17/debates/CFEB0990-D979-4092-8859-939BFD9EBAF9/DepartmentforWorkandPensionsSynergyContract#contribution-C8937883-D8AF-48EB-A61E-E325AD0D64DE",
+      "section": "debate/commons-2026-11-17-westhall-cfeb0990-d979-4092-8859-939bfd9ebaf9.md",
+      "order": 18,
+      "excerpts": [
+        "… that this is a failure. The Parliamentary Secretary, Cabinet Office, the hon. Member for Doncaster Central (Sally Jameson), told the House that Capita has “comprehensively failed” and called its progress “abysmal”. We all completely agree, so why are we continuing to give it contracts? We are told that Synergy is different—but Synergy is payroll. It is how people pay their rents and mortgages. If Capita cannot pay a pension on time, why should anybody trust it to pay a salary on time? Those workers must be absolutely terrified about what is coming down the track. Workers whose pay has already been eroded …"
+      ],
+      "basis": "literal name",
+      "occurrences": 2,
+      "source_value_sha256": "40a1296879ec6d0b243608af5207e4d1b60edd59d352a82c94b448b660cced8c"
+    },
+    {
+      "id": "contribution/commons-2026-11-17-westhall-cfeb0990-d979-4092-8859-939bfd9ebaf9-2f93d67d-17d2-4e74-819f-4c21692df3ac.md",
+      "date": "2026-11-17",
+      "house": "Commons",
+      "speaker": "Mr Andrew Snowden (Fylde) (Con)",
+      "hansard": "https://hansard.parliament.uk/Commons/2026-11-17/debates/CFEB0990-D979-4092-8859-939BFD9EBAF9/DepartmentforWorkandPensionsSynergyContract#contribution-2F93D67D-17D2-4E74-819F-4C21692DF3AC",
+      "section": "debate/commons-2026-11-17-westhall-cfeb0990-d979-4092-8859-939bfd9ebaf9.md",
+      "order": 24,
+      "excerpts": [
+        "… it is about how this contract has been handled and about one question that the Government have so far refused to answer: who is responsible? Frankly, this has been a mess. Let us take a look at the timeline. In August 2024, the then Chief Secretary to the Treasury approved the first full business case for Synergy. In December 2025, the Government let Capita take over the civil service pension scheme, despite repeated warnings that it was not ready. By February 2026, the backlog stood at about 120,000 cases. In the same month, with that crisis already in the headlines, the Department for Work and Pensions …",
+        "… to Capita, and what did they know about the pension scheme when they took it? Secondly, what did the Cabinet Office tell DWP about Capita’s performance before the award, and will the Minister publish that? Thirdly, has the Department assessed what the remedial adviser’s findings on pensions mean for Synergy? If Capita’s planning was “wholly insufficient” there, why will it be any different here? Fourthly, what is the revised timetable for each Department? What have the delays cost so far, and will the Minister commit that no one’s pay will move until clear, published milestones have been met? Finally, …"
+      ],
+      "basis": "literal name",
+      "occurrences": 4,
+      "source_value_sha256": "a1a91cc5cd4ff485eb7ca9f4302641eb130c6a6d8220a561fb0d86ecffa04dcb"
+    },
+    {
+      "id": "contribution/commons-2026-11-17-westhall-cfeb0990-d979-4092-8859-939bfd9ebaf9-09b69db2-50ca-46fd-88f2-28ec0b9c166f.md",
+      "date": "2026-11-17",
+      "house": "Commons",
+      "speaker": "The Parliamentary Under-Secretary of State for Work and Pensions (Lilian Greenwood)",
+      "hansard": "https://hansard.parliament.uk/Commons/2026-11-17/debates/CFEB0990-D979-4092-8859-939BFD9EBAF9/DepartmentforWorkandPensionsSynergyContract#contribution-09B69DB2-50CA-46FD-88F2-28EC0B9C166F",
+      "section": "debate/commons-2026-11-17-westhall-cfeb0990-d979-4092-8859-939bfd9ebaf9.md",
+      "order": 26,
+      "excerpts": [
+        "It is always a pleasure to serve with you in the Chair, Ms Lewell. I congratulate my hon. Friend the Member for Middlesbrough and Thornaby East (Andy McDonald) on securing this debate, and I thank him for doing so. I understand hon. Members’ concerns about Synergy’s contract with Capita in the light of the civil service pensions debacle. We know that payroll is a must-not-fail service; I am sure we all have civil servants and retired civil servants in our constituencies who have been impacted by the civil service pensions failure. I have listened carefully to the issues and cases raised by the hon. Member for …",
+        "… four Departments within this cluster already use shared services that are outsourced and delivered by Shared Services Connected Ltd, a wholly owned subsidiary of Sopra Steria. For three of the Departments, the current service relies on pre-2013 technology, which reaches the end of extended support in 2031. Synergy will replace that with modern technology and services. The delivery model gives the civil service greater control; I will explain how. We have a shared services hub, accountable for services, contracts and continuous improvement. There are common HR, finance and commercial processes, reducing …"
+      ],
+      "basis": "literal name",
+      "occurrences": 3,
+      "source_value_sha256": "1b1832758e5995ee25ace6bd8ea4a68e8130918346b31ea31896302afb2b81c9"
+    },
+    {
+      "id": "contribution/commons-2026-11-17-westhall-cfeb0990-d979-4092-8859-939bfd9ebaf9-315a45fd-8d44-4dc1-a49e-ad7d7e53859b.md",
+      "date": "2026-11-17",
+      "house": "Commons",
+      "speaker": "Lilian Greenwood",
+      "hansard": "https://hansard.parliament.uk/Commons/2026-11-17/debates/CFEB0990-D979-4092-8859-939BFD9EBAF9/DepartmentforWorkandPensionsSynergyContract#contribution-315A45FD-8D44-4DC1-A49E-AD7D7E53859B",
+      "section": "debate/commons-2026-11-17-westhall-cfeb0990-d979-4092-8859-939bfd9ebaf9.md",
+      "order": 28,
+      "excerpts": [
+        "… at the issues that people have raised about assurance and contingency, and we will ensure that there are not the problems that we have seen in relation to pensions. Finally, I assure my hon. Friend that there are strong commercial and contract management arrangements in place to hold Capita to account. The Synergy programme will use established strong commercial controls, contract management arrangements and governance structures to continue to hold suppliers to account throughout mobilisation, transition and live service delivery. Its focus remains on delivering a better service for civil servants and the …"
+      ],
+      "basis": "configured alias",
+      "occurrences": 1,
+      "source_value_sha256": "7c645b961e8112af2eadde44c4ae0e74cb7981deac93ed74fd19b3c7a0cef9d7"
+    },
+    {
+      "id": "contribution/commons-2026-11-17-westhall-cfeb0990-d979-4092-8859-939bfd9ebaf9-a5d65019-f01e-4dc9-b15f-6e5fb30c01d3.md",
+      "date": "2026-11-17",
+      "house": "Commons",
+      "speaker": "Andy McDonald",
+      "hansard": "https://hansard.parliament.uk/Commons/2026-11-17/debates/CFEB0990-D979-4092-8859-939BFD9EBAF9/DepartmentforWorkandPensionsSynergyContract#contribution-A5D65019-F01E-4DC9-B15F-6E5FB30C01D3",
+      "section": "debate/commons-2026-11-17-westhall-cfeb0990-d979-4092-8859-939bfd9ebaf9.md",
+      "order": 30,
+      "excerpts": [
+        "… of the Opposition, who appear to understand that outsourcing has not worked in the way they had hoped. It seems that their love affair with Capita is at an end. Question put and agreed to. Resolved, That this House has considered the role of the Department for Work and Pensions in the procurement of the Synergy contract."
+      ],
+      "basis": "configured alias",
+      "occurrences": 1,
+      "source_value_sha256": "ebfe84d0a4e625194995a034c37da7f846a757e3a3f5b60c37a97efefe06196f"
+    },
+    {
+      "id": "contribution/commons-2026-11-24-debate-b1c4dfb6-f4e7-4972-95cb-e93c63e2ed4b-47e6826f-148d-4031-babc-75d26703871e.md",
+      "date": "2026-11-24",
+      "house": "Commons",
+      "speaker": "Mike Wood (Kingswinford and South Staffordshire) (Con)",
+      "hansard": "https://hansard.parliament.uk/Commons/2026-11-24/debates/B1C4DFB6-F4E7-4972-95CB-E93C63E2ED4B/CivilServicePensionScheme#contribution-47E6826F-148D-4031-BABC-75D26703871E",
+      "section": "debate/commons-2026-11-24-debate-b1c4dfb6-f4e7-4972-95cb-e93c63e2ed4b.md",
+      "order": 9,
+      "excerpts": [
+        "… delayed for over a year, including bereavement payments and McCloud remedy cases, finally be cleared? What further contractual penalties or payment withholdings beyond the £10 million already retained will the Government impose? Why have the Government continued to hand Capita further contracts, such as Synergy, when it was already clear that it was failing in its existing commitments to pensioners? Will the Minister now use the powers introduced by the previous Government to consider whether Capita should be debarred from future contracts as a result of its failures? Finally, will the Minister now bring …"
+      ],
+      "basis": "literal name",
+      "occurrences": 1,
+      "source_value_sha256": "808276afa400b7599a56f8cff13f7f7f55f2e585b852deafc95fe5f2b234f411"
+    },
+    {
+      "id": "contribution/commons-2026-11-24-debate-b1c4dfb6-f4e7-4972-95cb-e93c63e2ed4b-c5d39272-f04c-4c72-b5aa-e873b1d845d8.md",
+      "date": "2026-11-24",
+      "house": "Commons",
+      "speaker": "Andy McDonald (Middlesbrough and Thornaby East) (Lab)",
+      "hansard": "https://hansard.parliament.uk/Commons/2026-11-24/debates/B1C4DFB6-F4E7-4972-95CB-E93C63E2ED4B/CivilServicePensionScheme#contribution-C5D39272-F04C-4C72-B5AA-E873B1D845D8",
+      "section": "debate/commons-2026-11-24-debate-b1c4dfb6-f4e7-4972-95cb-e93c63e2ed4b.md",
+      "order": 54,
+      "excerpts": [
+        "I thank the Minister for her assiduous attention—she has been quite superb—and I declare my interest as a member of the PCS parliamentary group. In last week’s Westminster Hall debate on the Department for Work and Pensions’ Synergy contract, the Under-Secretary of State for Work and Pensions, the hon. Member for Nottingham South (Lilian Greenwood), cited the costs and risks of reversing existing outsourcing arrangements, but today’s events show the costs and risks of continuing with these outsourced contracts. I know that the priority is getting people paid, but surely the Minister must now task the insourcing …",
+        "… of reversing existing outsourcing arrangements, but today’s events show the costs and risks of continuing with these outsourced contracts. I know that the priority is getting people paid, but surely the Minister must now task the insourcing unit with examining both the civil service pension scheme and the Synergy contract and developing plans to rebuild the skills, expertise and operational capacity within the civil service necessary to bring these essential functions back in-house."
+      ],
+      "basis": "configured alias",
+      "occurrences": 2,
+      "source_value_sha256": "f2d18f4608eaaf3df059af157ff44eada952e862e8419e4ea9a5010b3dbf6a02"
+    }
+  ]
+}

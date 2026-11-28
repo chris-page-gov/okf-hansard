@@ -4,20 +4,20 @@
     "sha256": "1a1b837c0bbc7637b8ee2ef637c53f829435d109b270d853249abd080a645922"
   },
   "ask.html": {
-    "bytes": 17589,
-    "sha256": "2419ca4c2543c62826d9081af0616a38f041ff0a9101ee205fec5887b40975a5"
+    "bytes": 25855,
+    "sha256": "085a48666efa57d9031a4bece0574eca0626645f6aa14cf8ad6a7d320b20df52"
   },
   "ask.js": {
-    "bytes": 7052,
-    "sha256": "4c36065550a61181a7d2013e1fd8bc6b8dfc75da0d6c869a3c312aa16f8dc1c0"
+    "bytes": 7933,
+    "sha256": "5a6b21b89be72e7186a474cceb2cb12038f62b7da6fb574b64b04a0adadccaca"
   },
   "ask.md": {
-    "bytes": 3474,
-    "sha256": "a9fc35847c66b2cb5d925a2da00a2b1865e597271a667654245a6f39dd193821"
+    "bytes": 3546,
+    "sha256": "339af0b91bce34fa2d9145202a01970cd8dc8bcd32b7594f114d08c28fbc7575"
   },
   "concepts.json": {
-    "bytes": 1164980,
-    "sha256": "cb16fedbab74ee92d1917752698fc8e9b7c4a717e5810c34e09a15e8faec1a9b"
+    "bytes": 1165028,
+    "sha256": "5c731e6ebb8aaaef3f491e08f501e0de009d8265f3f0c0b194b82d17db60823e"
   },
   "context/2026-11-02/067ae3d79270089e7fd8-1.html": {
     "bytes": 9153,
@@ -22376,8 +22376,8 @@
     "sha256": "71fa5d807195b2d835fb8f75af25c719365788848d336c24450e6bf8534696c5"
   },
   "hansard.json": {
-    "bytes": 6168,
-    "sha256": "5cf760f79eb16dd26c05e3a12ffdc08a9ecf69bde3a2bb97c23f853597257ef4"
+    "bytes": 6497,
+    "sha256": "91b6074c003022c4cebcf691644336aafa274181ea536597aea22a696f87ff35"
   },
   "historical-downloads.html": {
     "bytes": 2592,
@@ -47552,8 +47552,8 @@
     "sha256": "0cad63b81cd685ef24a0c638e51cfc3a51ed948d5d3feb37b7b06661591dfa6e"
   },
   "history.js": {
-    "bytes": 9895,
-    "sha256": "310a71bda844b73dc54863a61ad0f788fce3ea67014d79f1cbab6bb0b0c34b8e"
+    "bytes": 10748,
+    "sha256": "e9127df549d8e9b302b57708e1645121ceb9bd2d24da1892f65580f43da731b1"
   },
   "index.html": {
     "bytes": 3265,
@@ -47562,6 +47562,10 @@
   "llms.txt": {
     "bytes": 1741,
     "sha256": "42ac98daa81407716cb94a710e9f1ebc110302c58bcc8ae92c70f4c5f103efec"
+  },
+  "match-excerpts.js": {
+    "bytes": 1613,
+    "sha256": "b5d4834684e11cb72dd1e539f3bf888649adc820416479e946a8d868b6ccf731"
   },
   "okf/LICENSE.md": {
     "bytes": 216,
@@ -47600,8 +47604,12 @@
     "sha256": "a3c0585fee143361c846579740e70bfa6d8baa365fbf1e77f227fcbdd0dac9a0"
   },
   "synergy-evidence.txt": {
-    "bytes": 12559,
-    "sha256": "2a121f49811976debbe9f69e30e3f55bf9faf52614f0adf87f9153adee55bbca"
+    "bytes": 20749,
+    "sha256": "353c203e37bcb586a30f43c35876f2686acebcfad04d547af2c1c12c396ae51e"
+  },
+  "synergy-matches.json": {
+    "bytes": 18218,
+    "sha256": "fdb18058fe043acd8c75c1051034250dbbede99df948e0d1a2b43341021ec35e"
   },
   "voice-retrieval.json": {
     "bytes": 1970,

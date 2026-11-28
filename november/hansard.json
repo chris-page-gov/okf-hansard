@@ -112,11 +112,16 @@
       "voice_retrieval": "https://chris-page-gov.github.io/okf-hansard/november/voice-retrieval.json",
       "voice_evidence": {
         "synergy-dwp": {
-          "url": "https://chris-page-gov.github.io/okf-hansard/november/synergy-evidence.txt?snapshot=hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
-          "bytes": 12559,
-          "sha256": "2a121f49811976debbe9f69e30e3f55bf9faf52614f0adf87f9153adee55bbca",
+          "url": "https://chris-page-gov.github.io/okf-hansard/november/synergy-evidence.txt?snapshot=hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce&sha256=353c203e37bcb586a30f43c35876f2686acebcfad04d547af2c1c12c396ae51e",
+          "bytes": 20749,
+          "sha256": "353c203e37bcb586a30f43c35876f2686acebcfad04d547af2c1c12c396ae51e",
           "format": "text/plain",
-          "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce"
+          "snapshot": "hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce",
+          "match_excerpts": {
+            "url": "https://chris-page-gov.github.io/okf-hansard/november/synergy-matches.json",
+            "bytes": 18218,
+            "sha256": "fdb18058fe043acd8c75c1051034250dbbede99df948e0d1a2b43341021ec35e"
+          }
         }
       },
       "historical_exports": "https://chris-page-gov.github.io/okf-hansard/november/historical-downloads.html",

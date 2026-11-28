@@ -46042,7 +46042,8 @@
       "errors": 0,
       "aliases": [
         "Synergy contract"
-      ]
+      ],
+      "match_excerpts": "synergy-matches.json"
     },
     "tobacco": {
       "label": "Tobacco and vaping",

@@ -23,7 +23,7 @@ For voice, ask â€œWho spoke around this contribution? Cite the turns you used.â€
 
 
 - [Open the GitHub evidence index](https://github.com/chris-page-gov/okf-hansard/blob/main/HANSARD-EVIDENCE.md)
-- [Read the Synergy evidence and passages](https://chris-page-gov.github.io/okf-hansard/november/synergy-evidence.txt?snapshot=hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce)
+- [Read the Synergy evidence and passages](https://chris-page-gov.github.io/okf-hansard/november/synergy-evidence.txt?snapshot=hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce&sha256=353c203e37bcb586a30f43c35876f2686acebcfad04d547af2c1c12c396ae51e)
 - [Find and copy evidence](https://chris-page-gov.github.io/okf-hansard/november/ask.html)
 - [Hansard collection directory](https://chris-page-gov.github.io/okf-hansard/november/hansard.json)
 - [Capture and historical coverage](https://chris-page-gov.github.io/okf-hansard/november/coverage.json)
