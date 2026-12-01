@@ -1,16 +1,16 @@
 # Hansard evidence index
 
-Verified capture through 2026-11-27.
-Latest sitting 2026-11-27.
-Snapshot `hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce`.
+Verified capture through 2026-11-30.
+Latest sitting 2026-11-30.
+Snapshot `hansard-collection-sha256-9767b8e03c7ec5f29ede9104d9b3fa4d097d07302d1e5661894fe69791588080`.
 
 Use the excerpts and exact Hansard links in this file to ground an answer. Give the sitting dates used and cite contributions for statements. This file contains selected evidence and counts from the public OKF+ 0.3 Hansard collection.
 
 ## Coverage
 
-20,900 text contributions from Commons and Lords sittings across 18 dates, from 2026-11-02 to 2026-11-27.
+22,138 text contributions from Commons and Lords sittings across 19 dates, from 2026-11-02 to 2026-11-30.
 
-Historical alias checks ran from 2007-01-01 to 2026-11-01 inclusive. 1,558 of 1,558 configured checks completed. A retained match records a name or alias. Check the linked passage for which subject it describes.
+Historical alias checks ran from 2007-01-01 to 2026-11-01 inclusive. 1,582 of 1,582 configured checks completed. A retained match records a name or alias. Check the linked passage for which subject it describes.
 
 A separate matching profile covers processed sittings from 2003-02-24 to 2006-12-19 with 0 recorded unresolved source gaps in that processed range.
 
@@ -34,17 +34,24 @@ A separate matching profile covers processed sittings from 2003-02-24 to 2006-12
 | 2026-11-25 | 688 | 663 |
 | 2026-11-26 | 782 | 209 |
 | 2026-11-27 | 194 | 0 |
+| 2026-11-30 | 743 | 495 |
 
-## Selected evidence from 2026-11-27
+## Selected evidence from 2026-11-30
 
 Up to three proceedings per House, ordered by the number of captured contributions. Each link opens the quoted contribution.
 
-- Commons. [Strategic Litigation Against Public Participation (No. 2) Bill](https://hansard.parliament.uk/Commons/2026-11-27/debates/9C5D99C1-9DDC-434C-AF88-8D0F4885AF04/StrategicLitigationAgainstPublicParticipation(No2)Bill#contribution-015EC23E-004C-4812-8EE7-BAFDE7B08DC2)
-  Sir John Whittingdale (Maldon) (Con). “I beg to move, That the Bill be now read a Second time. It is a privilege to have the opportunity to introduce a private Member’s Bill. I have entered the ballot every year for 34 years, but this is the first time I have had the opportunity to move a Second Reading. Like, I am sure, all those hon. …”
-- Commons. [Ceramics (Country of Origin Marking) Bill](https://hansard.parliament.uk/Commons/2026-11-27/debates/C855BD15-2C3F-41E5-A45F-7D3E010D1E76/Ceramics(CountryofOriginMarking)Bill#contribution-448F84C4-3374-4A98-B14E-6868186172F5)
-  Gareth Snell (Stoke-on-Trent Central) (Lab/Co-op). “I beg to move, That the Bill be now read a Second time. I put on record my chairmanship of the all-party parliamentary group for ceramics and my membership of the GMB trade union, which is the recognised trade union for pottery workers. I also take this moment to formally thank Martin Allen, Finbar …”
-- Commons. [Business without Debate](https://hansard.parliament.uk/Commons/2026-11-27/debates/69E94492-922F-4D5B-B5C7-F83F78E37D68/BusinesswithoutDebate#contribution-2C5954DC-230F-478F-90D5-247FA85FEDA6)
-  Hon. Members. “Object. Bill to be read a Second time on Friday 23 April 2027. rural public transport BILL Motion made, That the Bill be now read a Second time.”
+- Commons. [Children with SEND: Legal Right to Support](https://hansard.parliament.uk/Commons/2026-11-30/debates/D3DFF75E-E99D-48E4-BF59-1E0638F34F5A/ChildrenwithSENDLegalRighttoSupport#contribution-B9219375-DE7A-41AF-99C3-71A4E8E13AFB)
+  Wera Hobhouse (in the Chair). “While we wait for the nominated Chair to commence the debate, I am stepping in. We might change over but, in the meantime, I think we should start the debate, because there are a lot of people here.”
+- Commons. [Finance Bill](https://hansard.parliament.uk/Commons/2026-11-30/debates/AD9030EB-A740-43E0-8011-F032EE675731/FinanceBill#contribution-7DDB7D51-9F30-47EB-B582-B93CAE216C1B)
+  The Chairman of Ways and Means (Ms Nusrat Ghani). “I remind Members that, in Committee, Members should not address the Chair as Deputy Speaker. Please use our names when addressing the Chair. Madam Chair or Madam Chairman are also appropriate. Clause 1 Income tax charge for tax year 2027-28 Question proposed, That the clause stand part of the Bill.”
+- Commons. [Curriculum and Assessment Reform](https://hansard.parliament.uk/Commons/2026-11-30/debates/E991E9C7-DFCA-4A7A-AF37-8015845E3913/CurriculumandAssessmentReform#contribution-7B9A5239-6BEE-46B9-A508-F00593312177)
+  Mr Speaker. “Before we come to the statement from the Education Secretary, I have to say how disappointing it is that she has seen fit to trail so much of today’s announcement in the media this morning, on Sunday, on Saturday and even on Friday, before coming to the House. We worked together when she was Leader …”
+- Lords. [Representation of the People Bill](https://hansard.parliament.uk/Lords/2026-11-30/debates/D0C8809E-044A-4834-945B-F8FC66693B58/RepresentationofthePeopleBill#contribution-7AD64CBD-5799-49DA-BD2F-9347016D9C05)
+  Lord Rennard (LD). “My Lords, the amendments in my name and that of my noble friend Lord Pack should be greatly welcomed by electoral registration officers. They have been pressing us for some time to extend election timetables. Amendment 76 would do just that—and much more to assist them with the safe and secure …”
+- Lords. [Representation of the People Bill](https://hansard.parliament.uk/Lords/2026-11-30/debates/F9A6FA03-58F7-4A2D-8E77-7DB8B8DF4CB3/RepresentationofthePeopleBill#contribution-3EA59AD6-40E4-4F96-984D-CDD253299DF7)
+  Baroness O’Neill of Bexley (Con). “My Lords, Amendment 103 in my name and that of my noble friend Lord Jamieson would introduce a new clause that would give registered political parties access to data on expired postal votes. The Elections Act 2022, passed by the previous Government, sought to tighten security around postal voting. …”
+- Lords. [COP 31](https://hansard.parliament.uk/Lords/2026-11-30/debates/C9F3F31F-0114-4891-85AF-B1EDA7BAE58A/COP31#contribution-1B8021D5-5970-446F-8F88-AB9E9B1C9D4D)
+  Lord Moynihan (Con). “My Lords, I declare my interests as chair of Amey, Acteon and Buckthorn Partners. I am grateful to the Minister for coming before the House this evening to defend the Government’s position at the COP 31 summit, which ended without a concluding agreement for the first time since 2009. I intend to …”
 
 ## Worked example — Synergy programme
 
@@ -69,7 +76,7 @@ Source https://hansard.parliament.uk/pdf/Lords%E2%80%8F/2023-06-22
 Captured contributions and Hansard excerpts
 
 Each captured turn appears once.
-Supplementary literal candidates use a whole-word, case-insensitive search for “Synergy” across captured turn text from 2 November 2026 to 27 November 2026 inclusive. Literal-only results do not establish that the passage concerns the DWP programme. This route supplements and does not change the configured historical name and alias matching profile.
+Supplementary literal candidates use a whole-word, case-insensitive search for “Synergy” across captured turn text from 2 November 2026 to 30 November 2026 inclusive. Literal-only results do not establish that the passage concerns the DWP programme. This route supplements and does not change the configured historical name and alias matching profile.
 
 17 November 2026 · Commons, Westminster Hall · Andy McDonald (Middlesbrough and Thornaby East) (Lab)
 Department for Work and Pensions: Synergy Contract
