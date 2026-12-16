@@ -1,8 +1,8 @@
 {
   "id": "hansard-november-coverage-v1",
   "question": "On 18 November, which House’s proceedings are linked to Bill 4030, what does the same-date coverage say about Commons and Lords activity, and can those records establish that the Commons debated or the Bill passed? How far does this snapshot cover?",
-  "answer": "The graph links the 18 November Lords proceedings section ‘Railways Bill’ to Bill 4030 with a ‘has business concerning’ assertion. Date coverage records 685 Commons and 446 Lords contributions that day. It does not establish that the Commons discussed this Bill or that the Bill passed. The full snapshot records 20,900 contributions across 27 date entries through 2026-11-27; a no-calendar-sitting entry differs from a source gap, and dates after the cutoff remain outside scope.",
-  "scope": "The generated November coverage record has 27 date entries from 2026-11-01 through 2026-11-27; later November dates are outside this snapshot.",
+  "answer": "The graph links the 18 November Lords proceedings section ‘Railways Bill’ to Bill 4030 with a ‘has business concerning’ assertion. Date coverage records 685 Commons and 446 Lords contributions that day. It does not establish that the Commons discussed this Bill or that the Bill passed. The full snapshot records 22,138 contributions across 30 date entries through 2026-11-30; a no-calendar-sitting entry differs from a source gap, and dates after the cutoff remain outside scope.",
+  "scope": "The generated November coverage record has 30 date entries from 2026-11-01 through 2026-11-30; later November dates are outside this snapshot.",
   "dates": [
     {
       "date": "2026-11-01",
@@ -219,6 +219,30 @@
       "lords": 0,
       "commons_status": "captured",
       "lords_status": "no calendar sitting"
+    },
+    {
+      "date": "2026-11-28",
+      "contributions": 0,
+      "commons": 0,
+      "lords": 0,
+      "commons_status": "no calendar sitting",
+      "lords_status": "no calendar sitting"
+    },
+    {
+      "date": "2026-11-29",
+      "contributions": 0,
+      "commons": 0,
+      "lords": 0,
+      "commons_status": "no calendar sitting",
+      "lords_status": "no calendar sitting"
+    },
+    {
+      "date": "2026-11-30",
+      "contributions": 1238,
+      "commons": 743,
+      "lords": 495,
+      "commons_status": "captured",
+      "lords_status": "captured"
     }
   ],
   "sources": [
@@ -235,7 +259,7 @@
       "url": "history.html"
     }
   ],
-  "negative_control": "The presence of Commons activity on 18 November does not establish Commons debate on Bill 4030. A search returning no result after 2026-11-27 is outside this snapshot’s declared coverage.",
+  "negative_control": "The presence of Commons activity on 18 November does not establish Commons debate on Bill 4030. A search returning no result after 2026-11-30 is outside this snapshot’s declared coverage.",
   "graph": {
     "descriptor": "graph/okf-explorer.json",
     "history": "history.html",
@@ -247,18 +271,18 @@
   },
   "coverage": {
     "from": "2026-11-01",
-    "through": "2026-11-27",
-    "contributions": 20900,
-    "graph_records": 29717,
-    "assertions": 69286
+    "through": "2026-11-30",
+    "contributions": 22138,
+    "graph_records": 31095,
+    "assertions": 72953
   },
   "expected_identity": {
     "schema": "okf-explorer-large-corpus.v1",
     "id": "urn:okf:hansard:bundle:november-in-parliament",
     "version": "0.3.0",
-    "snapshot": "hansard-sha256-9254609410263c287ed23a59bef4911adec8c152c8cf98626b3edb9d710acbe4"
+    "snapshot": "hansard-sha256-7e211a742272a7890854cf9019feee8048a03f7de8e00b40c8b9248bd855f69e"
   },
-  "descriptor_sha256": "88560842e00eec2897b3543528162d716a52cbe5cfbd80098e37833ae72e9753",
+  "descriptor_sha256": "f3cbc390c7f2654d20347eb9122a0b3da974158cc35f55ea159a50b28fe998a3",
   "reader_interaction": {
     "keyboard_navigation": "Focus the target graph node and press Enter to open its record.",
     "target_route": "dataset/entity/bill-4030.md",
@@ -266,7 +290,7 @@
     "pointer_selection": "replayable-with-reader-0.9.0",
     "pointer_requirement": "The Bill card mouse journey was replayed with Reader 0.9.0. Use keyboard activation with an earlier Reader that intercepts the click."
   },
-  "mobile_svg_sha256": "e8010bdb99a8fdee75582a4edb0060b954998ec219dfa211a560bd2cb2ba0a94",
-  "svg_sha256": "de6293b67ae9d3861713977e3c6497ddc7aba95e53f3b87447d40130d9682fd4",
-  "source_projection_sha256": "e9d1885efff5bec288fbacff8606e2e3890be64c2ed8c3f5c13b22f0d393f968"
+  "mobile_svg_sha256": "f36f8c833bd935f5ea44e7ddca923a8087dab4a984a42b3fe68ab47dc5e57a9c",
+  "svg_sha256": "aa3c10ee90a2d18c53516cbf0fddd2c6cec60585150a6cf0cf591693bb4f2358",
+  "source_projection_sha256": "8dbbdcacc3cc74a3551270ef22808470f8616eb0d7b0deed1f7ed572483aaa3e"
 }

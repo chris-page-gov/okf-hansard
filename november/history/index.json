@@ -19,7 +19,8 @@
     "2026-11-24",
     "2026-11-25",
     "2026-11-26",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-30"
   ],
   "archive_through": "2026-10-29",
   "entities": {
@@ -856,6 +857,13 @@
       "route": "entity/member-4804.md",
       "captured_only": true
     },
+    "activity-10b77ceff8c151cab45c1b09": {
+      "label": "RAF Fighter Jet Procurement",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/commons-2026-11-30-debate-15b230fc-ed71-4227-862d-47e192c4c904.md",
+      "captured_only": true
+    },
     "activity-10d3dcc6b99565e14e39a9f0": {
       "label": "Engagements",
       "group": "Proceedings",
@@ -910,6 +918,13 @@
       "group": "Speakers",
       "type": "MP",
       "route": "entity/member-5125.md",
+      "captured_only": true
+    },
+    "activity-121a41d9ff64b21be3ed0afc": {
+      "label": "Point of Order",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/commons-2026-11-30-debate-eecc47fd-bd1a-4d14-9fc1-054fcbc720f8.md",
       "captured_only": true
     },
     "activity-124672f9675dad612d579934": {
@@ -994,6 +1009,13 @@
       "group": "Speakers",
       "type": "Peer",
       "route": "entity/member-14.md",
+      "captured_only": true
+    },
+    "activity-138730b0a7dd6f718e354fd9": {
+      "label": "Lord Johnson of Lainston",
+      "group": "Speakers",
+      "type": "Peer",
+      "route": "entity/member-4949.md",
       "captured_only": true
     },
     "activity-138f7f1f9a06e930549c5f9d": {
@@ -1136,6 +1158,13 @@
       "route": "debate/lords-2026-11-11-debate-93bbae0a-8e57-4add-a20f-b6fbf8d96945.md",
       "captured_only": true
     },
+    "activity-15a248af6c817b2a97faeabb": {
+      "label": "Baroness Berridge",
+      "group": "Speakers",
+      "type": "Peer",
+      "route": "entity/member-4218.md",
+      "captured_only": true
+    },
     "activity-15b971f6d919bfbdb3b4713b": {
       "label": "Westminster Hall",
       "group": "Proceedings",
@@ -1169,6 +1198,13 @@
       "group": "Speakers",
       "type": "MP",
       "route": "entity/member-4813.md",
+      "captured_only": true
+    },
+    "activity-1646343140332eb9460e815c": {
+      "label": "The First Deputy Chairman of Ways and Means",
+      "group": "Recorded capacities",
+      "type": "Recorded capacity",
+      "route": "role/de2b489cb7bea1af1d7471bf.md",
       "captured_only": true
     },
     "activity-165b8b0472483355cd5a6533": {
@@ -1332,6 +1368,13 @@
       "route": "debate/commons-2026-11-26-debate-bd271088-89d0-4b05-bd8b-d0c9ebc04bb5.md",
       "captured_only": true
     },
+    "activity-1a39c45808dc8c6eb30ce3eb": {
+      "label": "Westminster Hall",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/commons-2026-11-30-westhall-63545902-2236-4431-a525-c1623a4eae6f.md",
+      "captured_only": true
+    },
     "activity-1a3fbc827fa454565b49bc66": {
       "label": "Lord Willetts",
       "group": "Speakers",
@@ -1484,6 +1527,13 @@
       "group": "Speakers",
       "type": "MP",
       "route": "entity/member-5322.md",
+      "captured_only": true
+    },
+    "activity-1d0c65866746e9c331cb615b": {
+      "label": "Environmental Permitting (England and Wales) (Amendment) (England) Regulations 2026",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/lords-2026-11-30-debate-a9cc2c6a-afcc-44ae-8b7c-83be38248999.md",
       "captured_only": true
     },
     "activity-1d0ed22265115986a3abe0c1": {
@@ -1780,6 +1830,13 @@
       "route": "debate/lords-2026-11-25-debate-bb897261-7488-4ec7-ae99-8c32a004e527.md",
       "captured_only": true
     },
+    "activity-2244d75eede54d878fef9252": {
+      "label": "Reindustrialisation",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/commons-2026-11-30-debate-1448f357-ebe0-4443-980b-346063caee28.md",
+      "captured_only": true
+    },
     "activity-226b24093d0012b416b0ecbc": {
       "label": "Lord Baker of Dorking",
       "group": "Speakers",
@@ -1799,6 +1856,20 @@
       "group": "Speakers",
       "type": "Peer",
       "route": "entity/member-2510.md",
+      "captured_only": true
+    },
+    "activity-230169ef9f0ef1c4bbe7b6d3": {
+      "label": "Children with SEND: Legal Right to Support",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/commons-2026-11-30-westhall-d3dff75e-e99d-48e4-bf59-1e0638f34f5a.md",
+      "captured_only": true
+    },
+    "activity-2311d012dee2d55493c5a766": {
+      "label": "Baroness Noakes",
+      "group": "Speakers",
+      "type": "Peer",
+      "route": "entity/member-2554.md",
       "captured_only": true
     },
     "activity-232c8bfb8693e5aed6244d77": {
@@ -2109,6 +2180,13 @@
       "route": "entity/member-4403.md",
       "captured_only": true
     },
+    "activity-2927ca0efdb553e86c2bc104": {
+      "label": "COP 31",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/lords-2026-11-30-debate-c9f3f31f-0114-4891-85af-b1eda7bae58a.md",
+      "captured_only": true
+    },
     "activity-2993b89dc7ace46776702123": {
       "label": "Persistent Organic Pollutants (Amendment) Regulations 2026",
       "group": "Proceedings",
@@ -2333,6 +2411,13 @@
       "route": "entity/member-4204.md",
       "captured_only": true
     },
+    "activity-2e29905e0c0d7d2779d63b11": {
+      "label": "Reservists",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/commons-2026-11-30-debate-62ba0b9b-987a-4c56-8291-1370a86b498c.md",
+      "captured_only": true
+    },
     "activity-2e45e227ccaa46d72ba13660": {
       "label": "Baroness Mackenzie of Sherwood",
       "group": "Speakers",
@@ -2387,6 +2472,20 @@
       "group": "Proceedings",
       "type": "Proceedings section",
       "route": "debate/lords-2026-11-24-debate-811d287a-6e6e-4d82-8477-1b0233423bc9.md",
+      "captured_only": true
+    },
+    "activity-2f066ed653d2c25fd2ea8ad7": {
+      "label": "Baroness Morgan of Cotes",
+      "group": "Speakers",
+      "type": "Peer",
+      "route": "entity/member-4027.md",
+      "captured_only": true
+    },
+    "activity-2f5ea40d43c24bd975eb491a": {
+      "label": "Speaker’s Statement",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/commons-2026-11-30-debate-930f9420-54df-4f85-a65c-0046f88452e0.md",
       "captured_only": true
     },
     "activity-2f8c5bed393c2c3dc6474f1e": {
@@ -2842,6 +2941,13 @@
       "group": "Speakers",
       "type": "Peer",
       "route": "entity/member-1551.md",
+      "captured_only": true
+    },
+    "activity-3671351a755477e51385d08b": {
+      "label": "Death of a Member: Lord Bellamy",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/lords-2026-11-30-debate-94cd2023-a765-46f7-a34e-c625d4b80078.md",
       "captured_only": true
     },
     "activity-37091016634d5e0f3a60cb76": {
@@ -3523,6 +3629,13 @@
       "route": "entity/member-5206.md",
       "captured_only": true
     },
+    "activity-43c35ed58f50b93d95263d7c": {
+      "label": "AI Regulation: United States and China",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/lords-2026-11-30-debate-371df9be-aba0-4355-b7d6-0b82f1106485.md",
+      "captured_only": true
+    },
     "activity-43c5290f091c77c9a68eba24": {
       "label": "Andrew George",
       "group": "Speakers",
@@ -3815,6 +3928,13 @@
       "group": "Proceedings",
       "type": "Proceedings section",
       "route": "debate/commons-2026-11-12-debate-920376f3-251f-409d-bd8d-ba5a5b8a3d19.md",
+      "captured_only": true
+    },
+    "activity-4bd3a4b339138fd857b350ba": {
+      "label": "Northern Ireland: Position within the United Kingdom",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/lords-2026-11-30-debate-7fe065ed-e07c-4590-b5b1-cf3220524254.md",
       "captured_only": true
     },
     "activity-4c255a519816b02614c91bb9": {
@@ -4321,6 +4441,13 @@
       "route": "entity/member-1471.md",
       "captured_only": true
     },
+    "activity-546b63aef0294834524999c6": {
+      "label": "Yasmin Qureshi",
+      "group": "Speakers",
+      "type": "MP",
+      "route": "entity/member-3924.md",
+      "captured_only": true
+    },
     "activity-549d70f426994e8cea585b9f": {
       "label": "Financial Services and Markets Bill [Lords] (Fourth sitting)",
       "group": "Proceedings",
@@ -4333,6 +4460,13 @@
       "group": "Proceedings",
       "type": "Proceedings section",
       "route": "debate/commons-2026-11-11-westhall-12a65a6b-7773-473a-a744-0a0623aeb5ec.md",
+      "captured_only": true
+    },
+    "activity-54df05200118e96b23ec3a72": {
+      "label": "Consumer Subscription Contracts (Cancellation and Information) Regulations 2026",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/lords-2026-11-30-debate-40590d9b-0345-47c9-a99a-55bc0f0d5f3e.md",
       "captured_only": true
     },
     "activity-54e420274807872d40b0b828": {
@@ -4447,6 +4581,13 @@
       "route": "debate/commons-2026-11-17-correction-d7eaf79e-6765-4967-be36-f33294d75ddc.md",
       "captured_only": true
     },
+    "activity-570171440c3b6b2fdb76dea7": {
+      "label": "Civil Service Pension Scheme",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/lords-2026-11-30-debate-1a6d0199-7ca3-47d2-9a62-f01664b30fd1.md",
+      "captured_only": true
+    },
     "activity-5749b58b16014011b8ac195d": {
       "label": "Corporate Waste Responsibility Bill [HL]",
       "group": "Proceedings",
@@ -4536,6 +4677,13 @@
       "group": "Speakers",
       "type": "Peer",
       "route": "entity/member-4999.md",
+      "captured_only": true
+    },
+    "activity-58b77c7ea231c28c8409739e": {
+      "label": "Support for Veterans",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/commons-2026-11-30-debate-7ed3f7f9-ddbd-477a-a6d5-2e7de39ee1eb.md",
       "captured_only": true
     },
     "activity-58ea7e96e3695e93d8e0b190": {
@@ -4825,6 +4973,13 @@
       "route": "entity/member-165.md",
       "captured_only": true
     },
+    "activity-5d1dbfaf88f88fbe230aa452": {
+      "label": "Code of Practice for Public Authorities Sharing Information with Digital Verification Services",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/lords-2026-11-30-debate-3e2ca4bd-972e-40d7-8233-76f7280ac2b9.md",
+      "captured_only": true
+    },
     "activity-5d289f6824cc72cfc7652f85": {
       "label": "Sale of Electric Personal Vehicles",
       "group": "Proceedings",
@@ -5063,6 +5218,13 @@
       "route": "entity/member-186.md",
       "captured_only": true
     },
+    "activity-606296d9a4811c1e283b3fdc": {
+      "label": "Lord Caine",
+      "group": "Speakers",
+      "type": "Peer",
+      "route": "entity/member-4581.md",
+      "captured_only": true
+    },
     "activity-60656e7a9d81127e4a8b9ac4": {
       "label": "Immigration: Earned Settlement",
       "group": "Proceedings",
@@ -5264,6 +5426,13 @@
       "group": "Proceedings",
       "type": "Proceedings section",
       "route": "debate/commons-2026-11-19-debate-3a20a9b7-5132-483d-8fb3-e29d71451df3.md",
+      "captured_only": true
+    },
+    "activity-64cd33c68c00a79bf76f5293": {
+      "label": "Lord Whitby",
+      "group": "Speakers",
+      "type": "Peer",
+      "route": "entity/member-4292.md",
       "captured_only": true
     },
     "activity-6556d8b7ef7778e2421b4f75": {
@@ -5658,6 +5827,20 @@
       "route": "entity/member-4444.md",
       "captured_only": true
     },
+    "activity-6e2945cbf92bb67a8f91506a": {
+      "label": "House of Lords",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/lords-2026-11-30-debate-b2f22769-3a07-4dbb-83e0-1b7bc4b21a3f.md",
+      "captured_only": true
+    },
+    "activity-6e8ad9cce6a48354f5c1adb9": {
+      "label": "James Cartlidge",
+      "group": "Speakers",
+      "type": "MP",
+      "route": "entity/member-4519.md",
+      "captured_only": true
+    },
     "activity-6ea632791ce0ed0d09a864df": {
       "label": "Indefinite Leave to Remain: Welfare Spending",
       "group": "Proceedings",
@@ -5917,11 +6100,25 @@
       "route": "entity/member-805.md",
       "captured_only": true
     },
+    "activity-72b8db5f93d7475d9b74ab51": {
+      "label": "Scrutiny of International Agreements: UK Re-accession to the United Nations Industrial Development Organization (International Agreements Committee Report)",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/lords-2026-11-30-grandcommittee-9f77abcf-e675-4818-9f62-5e1bdc1b9fcf.md",
+      "captured_only": true
+    },
     "activity-72c041434a0e125df1da2230": {
       "label": "The Minister for International Development",
       "group": "Recorded capacities",
       "type": "Recorded capacity",
       "route": "role/76941c30ca0b7623380addb8.md",
+      "captured_only": true
+    },
+    "activity-72c2500d6201648aba40bb01": {
+      "label": "Cyber-incident: Department for Work and Pensions",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/commons-2026-11-30-debate-4d6fc562-14f0-41c9-ab72-c30012f1a274.md",
       "captured_only": true
     },
     "activity-72d88a02573a545529e97bf6": {
@@ -6624,6 +6821,13 @@
       "route": "entity/member-3335.md",
       "captured_only": true
     },
+    "activity-80b90c51528667ba85d1dd21": {
+      "label": "Baroness Anelay of St Johns",
+      "group": "Speakers",
+      "type": "Peer",
+      "route": "entity/member-3474.md",
+      "captured_only": true
+    },
     "activity-80bb040d7648d0d21737f922": {
       "label": "Lord Trees",
       "group": "Speakers",
@@ -6671,6 +6875,13 @@
       "group": "Speakers",
       "type": "MP",
       "route": "entity/member-5111.md",
+      "captured_only": true
+    },
+    "activity-8284e2d61a0635cc56dddb15": {
+      "label": "The Second Deputy Chairman of Ways and Means",
+      "group": "Recorded capacities",
+      "type": "Recorded capacity",
+      "route": "role/a1eec1e433014cfebdaf068c.md",
       "captured_only": true
     },
     "activity-82906beb8f020096dcdf978a": {
@@ -6727,6 +6938,13 @@
       "group": "Recorded capacities",
       "type": "Recorded capacity",
       "route": "role/2d29fc8c7e254c7005530757.md",
+      "captured_only": true
+    },
+    "activity-83eabf118061c82382897d8b": {
+      "label": "Lord Hart of Tenby",
+      "group": "Speakers",
+      "type": "Peer",
+      "route": "entity/member-3944.md",
       "captured_only": true
     },
     "activity-843f3a4631144560dac4f3f0": {
@@ -6967,6 +7185,13 @@
       "route": "entity/member-5255.md",
       "captured_only": true
     },
+    "activity-893fae9bfefe80999d40f94d": {
+      "label": "Draft Marine Licensing (Notices Appeals) (Amendment) Regulations 2026",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/commons-2026-11-30-gen-5f6dd94b-28e1-4289-a497-61001018b52f.md",
+      "captured_only": true
+    },
     "activity-894942ce3ad7e7d34b7ad279": {
       "label": "Social Media: Ban for Under-16s",
       "group": "Proceedings",
@@ -7014,6 +7239,13 @@
       "group": "Recorded capacities",
       "type": "Recorded capacity",
       "route": "role/ccc9e8f870486d6e67ca4635.md",
+      "captured_only": true
+    },
+    "activity-8a29a033e443adbc9812d0c5": {
+      "label": "Explosive Ordnance Disposal and Search Units",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/commons-2026-11-30-debate-22728414-4b6e-48a3-ae2c-6c8613975486.md",
       "captured_only": true
     },
     "activity-8a4f77ce67a99eb9d9f241ed": {
@@ -7308,6 +7540,13 @@
       "group": "Speakers",
       "type": "MP",
       "route": "entity/member-5287.md",
+      "captured_only": true
+    },
+    "activity-8f2784cd9a83b01b446b2482": {
+      "label": "Sentencing Act 2020 (Prison Sanctions) Regulations 2026",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/lords-2026-11-30-debate-51cd81c1-67ed-48a2-b415-f499c068e48b.md",
       "captured_only": true
     },
     "activity-8f2bdf0fd8df247946658fb1": {
@@ -7709,11 +7948,25 @@
       "route": "entity/member-5247.md",
       "captured_only": true
     },
+    "activity-98cf2242a20746e21d6d098c": {
+      "label": "Lord Beamish",
+      "group": "Speakers",
+      "type": "Peer",
+      "route": "entity/member-1438.md",
+      "captured_only": true
+    },
     "activity-98e4f444c91fce03516e27b7": {
       "label": "Sarah Owen",
       "group": "Speakers",
       "type": "MP",
       "route": "entity/member-4777.md",
+      "captured_only": true
+    },
+    "activity-98eb0daada29b86344532514": {
+      "label": "Defence and Security: National Conversation",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/commons-2026-11-30-debate-af8976a9-c0d8-4abd-b87d-4dc49606f36a.md",
       "captured_only": true
     },
     "activity-9952eb526e2568d053c634f3": {
@@ -7989,11 +8242,25 @@
       "route": "entity/member-347.md",
       "captured_only": true
     },
+    "activity-9f0b4ae70861841dfdbfa1f0": {
+      "label": "Representation of the People Bill",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/lords-2026-11-30-debate-d0c8809e-044a-4834-945b-f8fc66693b58.md",
+      "captured_only": true
+    },
     "activity-9f4664638f62402818ccff3b": {
       "label": "Alison McGovern",
       "group": "Speakers",
       "type": "MP",
       "route": "entity/member-4083.md",
+      "captured_only": true
+    },
+    "activity-9f47c9cdc012be7d5096b8c7": {
+      "label": "Finance Bill",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/commons-2026-11-30-debate-ad9030eb-a740-43e0-8011-f032ee675731.md",
       "captured_only": true
     },
     "activity-9f703dbc71414944717fd796": {
@@ -8108,11 +8375,25 @@
       "route": "debate/commons-2026-11-12-debate-7b0d337f-1429-4ebc-8ebf-173623fc4051.md",
       "captured_only": true
     },
+    "activity-a1d3e94167b5e01a61459c13": {
+      "label": "The Parliamentary Under-Secretary of State, Northern Ireland Office",
+      "group": "Recorded capacities",
+      "type": "Recorded capacity",
+      "route": "role/1749b5eda3ac9c6262417dc1.md",
+      "captured_only": true
+    },
     "activity-a1ddbff2fe953740a8ab6041": {
       "label": "The Earl of Effingham",
       "group": "Speakers",
       "type": "Peer",
       "route": "entity/member-4958.md",
+      "captured_only": true
+    },
+    "activity-a1e660dfcd92c0a19dafa75b": {
+      "label": "DWP Cyber Attack",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/lords-2026-11-30-debate-bc3b05de-80e0-461d-9dac-121d8e06d0d1.md",
       "captured_only": true
     },
     "activity-a214be911e137b06e5eff338": {
@@ -8127,6 +8408,13 @@
       "group": "Speakers",
       "type": "Peer",
       "route": "entity/member-1531.md",
+      "captured_only": true
+    },
+    "activity-a26a365b2937df12fb55146e": {
+      "label": "Draft North Atlantic Salmon Conservation Organization (Immunities and Privileges) Order 2026 Draft North-East Atlantic Fisheries Commission (Immunities and Privileges) Order 2026",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/commons-2026-11-30-gen-c4231016-2c40-4862-97b3-d49751eb486b.md",
       "captured_only": true
     },
     "activity-a28838881f379a07c1a96bcb": {
@@ -8318,6 +8606,13 @@
       "route": "debate/commons-2026-11-25-gen-fd00c717-5e76-4933-bf47-c72226a490cf.md",
       "captured_only": true
     },
+    "activity-a644ce804d63db6f6005a9f2": {
+      "label": "Sudan",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/lords-2026-11-30-debate-a370216a-bb82-47e4-b8a5-fe47a7bb15b5.md",
+      "captured_only": true
+    },
     "activity-a6b8d80a25649622a1793846": {
       "label": "Lord Londesborough",
       "group": "Speakers",
@@ -8479,6 +8774,13 @@
       "route": "entity/member-497.md",
       "captured_only": true
     },
+    "activity-a8f7dc3a4ca6d2c7c5c8db6a": {
+      "label": "Young Care Leavers",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/lords-2026-11-30-debate-c36ba409-db43-44fa-80b4-eed98d04dab1.md",
+      "captured_only": true
+    },
     "activity-a900bac00690e138d5974fcc": {
       "label": "Mrs Sharon Hodgson",
       "group": "Speakers",
@@ -8542,6 +8844,13 @@
       "route": "debate/lords-2026-11-11-debate-807661e0-c838-4ef8-b5be-ace1eef738bb.md",
       "captured_only": true
     },
+    "activity-a9ebb99f517bf30b234ef385": {
+      "label": "Topical Questions",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/commons-2026-11-30-debate-9910cac4-33ab-49b2-b1e1-268a833e93a1.md",
+      "captured_only": true
+    },
     "activity-a9f099b8d5d42a5d6e840ef3": {
       "label": "Coastal Communities (Health) Bill",
       "group": "Proceedings",
@@ -8582,6 +8891,13 @@
       "group": "Speakers",
       "type": "Peer",
       "route": "entity/member-4302.md",
+      "captured_only": true
+    },
+    "activity-aacf3e5edd0ff95f969a00a4": {
+      "label": "Arrangement of Business",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/lords-2026-11-30-grandcommittee-a48259b9-4c86-45b9-8044-6f2d43158f88.md",
       "captured_only": true
     },
     "activity-aade5b8c35b3439501b9ede9": {
@@ -9221,6 +9537,13 @@
       "route": "debate/lords-2026-11-10-grandcommittee-e300e194-464b-4f74-9ca1-34920919b6a2.md",
       "captured_only": true
     },
+    "activity-b766c2f833b437a34342a12b": {
+      "label": "Royal Navy: Surface Fleet",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/commons-2026-11-30-debate-8833e874-1575-436e-9cb9-784845962ae1.md",
+      "captured_only": true
+    },
     "activity-b77a8d5c246812d015ff3aed": {
       "label": "The Parliamentary Under-Secretary of State for Transport",
       "group": "Recorded capacities",
@@ -9296,6 +9619,13 @@
       "group": "Speakers",
       "type": "MP",
       "route": "entity/member-5193.md",
+      "captured_only": true
+    },
+    "activity-b8a7216c8fb7c2eca0f61789": {
+      "label": "British Jobs and Skills",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/commons-2026-11-30-debate-9fad74e7-e0da-4797-b692-75c8456ec376.md",
       "captured_only": true
     },
     "activity-b8b98a7388085c39497f0086": {
@@ -9949,6 +10279,13 @@
       "route": "entity/member-249.md",
       "captured_only": true
     },
+    "activity-c409f693ec9fe67335fa3316": {
+      "label": "Colombian Peace Agreement:10th Anniversary",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/commons-2026-11-30-debate-d0bcd50c-eb1c-49aa-9225-8f13b7511b9f.md",
+      "captured_only": true
+    },
     "activity-c43210bd380b5e10a256d4af": {
       "label": "Armed Forces Bill",
       "group": "Proceedings",
@@ -9996,6 +10333,13 @@
       "group": "Proceedings",
       "type": "Proceedings section",
       "route": "debate/commons-2026-11-25-debate-5a823d7a-0134-41be-9df2-9677dd91aba5.md",
+      "captured_only": true
+    },
+    "activity-c4d9f9385b29f22a8993da4b": {
+      "label": "Lord Rees of Ludlow",
+      "group": "Speakers",
+      "type": "Peer",
+      "route": "entity/member-3751.md",
       "captured_only": true
     },
     "activity-c522ee0c7077cb593384dc7f": {
@@ -10089,6 +10433,13 @@
       "route": "entity/member-3935.md",
       "captured_only": true
     },
+    "activity-c791dc0632207168155f6ac8": {
+      "label": "NATO Defence Spending Target",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/commons-2026-11-30-debate-c6fb09d4-300e-48a7-a3fb-22df86208117.md",
+      "captured_only": true
+    },
     "activity-c7f42a56c6052766489625f2": {
       "label": "The Parliamentary Under-Secretary of State, Ministry of Housing, Communities and Local Government",
       "group": "Recorded capacities",
@@ -10122,6 +10473,13 @@
       "group": "Proceedings",
       "type": "Proceedings section",
       "route": "debate/lords-2026-11-04-debate-26110452000622.md",
+      "captured_only": true
+    },
+    "activity-c8f57ef770668aec4b2e86f1": {
+      "label": "Social Security (Persons Detained in Hospital) (Amendment) Regulations 2026",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/lords-2026-11-30-debate-c4f0bbaf-5009-4d5b-a77b-ed8e6d01239c.md",
       "captured_only": true
     },
     "activity-c8f99665d9c31d1d235aa478": {
@@ -10451,6 +10809,13 @@
       "group": "Speakers",
       "type": "Peer",
       "route": "entity/member-4962.md",
+      "captured_only": true
+    },
+    "activity-ced235ce14ec77a335b13093": {
+      "label": "Mark Sewards",
+      "group": "Speakers",
+      "type": "MP",
+      "route": "entity/member-5166.md",
       "captured_only": true
     },
     "activity-cf1a60f70fe11001ca0a8c93": {
@@ -11468,6 +11833,13 @@
       "route": "role/472873178f0ce2644d933b5f.md",
       "captured_only": true
     },
+    "activity-e28ee47a87892e05eacbced2": {
+      "label": "Curriculum and Assessment Reform",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/commons-2026-11-30-debate-e991e9c7-dfca-4a7a-af37-8015845e3913.md",
+      "captured_only": true
+    },
     "activity-e2d2bdd4c059aa7ba6489170": {
       "label": "Universal Credit: Foreign National Claimants",
       "group": "Proceedings",
@@ -12070,6 +12442,13 @@
       "route": "entity/member-4693.md",
       "captured_only": true
     },
+    "activity-f0ac4d0feeb3f1ce7a573d79": {
+      "label": "The Chairman of Ways and Means",
+      "group": "Recorded capacities",
+      "type": "Recorded capacity",
+      "route": "role/c2ae09219ff06c253208d5e0.md",
+      "captured_only": true
+    },
     "activity-f0b0d8f555502db0b0483753": {
       "label": "Jim Shannon",
       "group": "Speakers",
@@ -12427,6 +12806,13 @@
       "route": "entity/member-4618.md",
       "captured_only": true
     },
+    "activity-f63ebdfbc2b71d47041bb3d1": {
+      "label": "House of Commons",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/commons-2026-11-30-debate-0f38eae3-6865-407a-bbff-accaf60b8dd1.md",
+      "captured_only": true
+    },
     "activity-f6941c90dd12e12d6d6b9a93": {
       "label": "John Glen",
       "group": "Speakers",
@@ -12516,6 +12902,13 @@
       "group": "Speakers",
       "type": "MP",
       "route": "entity/member-5251.md",
+      "captured_only": true
+    },
+    "activity-f7deaee5a59384e9bbfa338e": {
+      "label": "Representation of the People Bill",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/lords-2026-11-30-debate-f9a6fa03-58f7-4a2d-8e77-7db8b8df4cb3.md",
       "captured_only": true
     },
     "activity-f7ec6f0ce67a43f1a83bd1d1": {
@@ -12630,6 +13023,13 @@
       "route": "entity/member-5269.md",
       "captured_only": true
     },
+    "activity-fab5007c4d65739e384509f1": {
+      "label": "Private Markets: Unknown Unknowns (Financial Services Regulation Committee Report)",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/lords-2026-11-30-grandcommittee-4b904a75-56a1-477f-afc6-1bd295d4813d.md",
+      "captured_only": true
+    },
     "activity-fab5cb3a33a543c213e24fe2": {
       "label": "House of Lords",
       "group": "Proceedings",
@@ -12677,6 +13077,13 @@
       "group": "Recorded capacities",
       "type": "Recorded capacity",
       "route": "role/d264d2536921175343eb8ac9.md",
+      "captured_only": true
+    },
+    "activity-fb76d26acdb99f252fefad3e": {
+      "label": "Business without Debate",
+      "group": "Proceedings",
+      "type": "Proceedings section",
+      "route": "debate/commons-2026-11-30-debate-f5c898bd-d09c-4fef-aca8-e92704e771d3.md",
       "captured_only": true
     },
     "activity-fb7b76ae7f445e3e2bb3d5f2": {
@@ -14870,6 +15277,22 @@
       "complete": true,
       "errors": 0
     },
+    "constituency-3926": {
+      "label": "Bolton South and Walkden",
+      "type": "Constituency",
+      "group": "Places",
+      "route": "entity/constituency-3926.md",
+      "archive_count": 0,
+      "search_count": 134,
+      "search_windows": [
+        [
+          "2007-01-01",
+          "2026-11-01"
+        ]
+      ],
+      "complete": true,
+      "errors": 0
+    },
     "constituency-3927": {
       "label": "Bolton West",
       "type": "Constituency",
@@ -16601,6 +17024,22 @@
       "errors": 0,
       "older_count": 123
     },
+    "constituency-4036": {
+      "label": "Edmonton and Winchmore Hill",
+      "type": "Constituency",
+      "group": "Places",
+      "route": "entity/constituency-4036.md",
+      "archive_count": 0,
+      "search_count": 22,
+      "search_windows": [
+        [
+          "2007-01-01",
+          "2026-11-01"
+        ]
+      ],
+      "complete": true,
+      "errors": 0
+    },
     "constituency-4038": {
       "label": "Eltham and Chislehurst",
       "type": "Constituency",
@@ -18137,6 +18576,22 @@
       "errors": 0,
       "older_count": 13
     },
+    "constituency-4139": {
+      "label": "Leeds South West and Morley",
+      "type": "Constituency",
+      "group": "Places",
+      "route": "entity/constituency-4139.md",
+      "archive_count": 0,
+      "search_count": 145,
+      "search_windows": [
+        [
+          "2007-01-01",
+          "2026-11-01"
+        ]
+      ],
+      "complete": true,
+      "errors": 0
+    },
     "constituency-4140": {
       "label": "Leeds West and Pudsey",
       "type": "Constituency",
@@ -19125,6 +19580,22 @@
       "route": "entity/constituency-4205.md",
       "archive_count": 0,
       "search_count": 456,
+      "search_windows": [
+        [
+          "2007-01-01",
+          "2026-11-01"
+        ]
+      ],
+      "complete": true,
+      "errors": 0
+    },
+    "constituency-4206": {
+      "label": "North East Derbyshire",
+      "type": "Constituency",
+      "group": "Places",
+      "route": "entity/constituency-4206.md",
+      "archive_count": 0,
+      "search_count": 978,
       "search_windows": [
         [
           "2007-01-01",
@@ -22251,6 +22722,22 @@
       "complete": true,
       "errors": 0
     },
+    "constituency-4417": {
+      "label": "Wythenshawe and Sale East",
+      "type": "Constituency",
+      "group": "Places",
+      "route": "entity/constituency-4417.md",
+      "archive_count": 0,
+      "search_count": 737,
+      "search_windows": [
+        [
+          "2007-01-01",
+          "2026-11-01"
+        ]
+      ],
+      "complete": true,
+      "errors": 0
+    },
     "constituency-4418": {
       "label": "Yeovil",
       "type": "Constituency",
@@ -22554,6 +23041,22 @@
       "route": "entity/constituency-4441.md",
       "archive_count": 0,
       "search_count": 1109,
+      "search_windows": [
+        [
+          "2007-01-01",
+          "2026-11-01"
+        ]
+      ],
+      "complete": true,
+      "errors": 0
+    },
+    "constituency-4442": {
+      "label": "East Renfrewshire",
+      "type": "Constituency",
+      "group": "Places",
+      "route": "entity/constituency-4442.md",
+      "archive_count": 0,
+      "search_count": 899,
       "search_windows": [
         [
           "2007-01-01",
@@ -24859,6 +25362,22 @@
       "complete": true,
       "errors": 0
     },
+    "member-1141": {
+      "label": "Lord Forsyth of Drumlean",
+      "type": "Peer",
+      "group": "People",
+      "route": "entity/member-1141.md",
+      "archive_count": 0,
+      "search_count": 384,
+      "search_windows": [
+        [
+          "2007-01-01",
+          "2026-11-01"
+        ]
+      ],
+      "complete": true,
+      "errors": 0
+    },
     "member-1171": {
       "label": "Liam Byrne",
       "type": "MP",
@@ -24866,6 +25385,22 @@
       "route": "entity/member-1171.md",
       "archive_count": 0,
       "search_count": 687,
+      "search_windows": [
+        [
+          "2007-01-01",
+          "2026-11-01"
+        ]
+      ],
+      "complete": true,
+      "errors": 0
+    },
+    "member-1211": {
+      "label": "Sir Andrew Mitchell",
+      "type": "MP",
+      "group": "People",
+      "route": "entity/member-1211.md",
+      "archive_count": 0,
+      "search_count": 354,
       "search_windows": [
         [
           "2007-01-01",
@@ -26027,6 +26562,22 @@
       "complete": true,
       "errors": 0
     },
+    "member-2167": {
+      "label": "Lord Hannay of Chiswick",
+      "type": "Peer",
+      "group": "People",
+      "route": "entity/member-2167.md",
+      "archive_count": 0,
+      "search_count": 127,
+      "search_windows": [
+        [
+          "2007-01-01",
+          "2026-11-01"
+        ]
+      ],
+      "complete": true,
+      "errors": 0
+    },
     "member-221": {
       "label": "Dan Norris",
       "type": "MP",
@@ -26267,6 +26818,22 @@
       "route": "entity/member-2732.md",
       "archive_count": 0,
       "search_count": 257,
+      "search_windows": [
+        [
+          "2007-01-01",
+          "2026-11-01"
+        ]
+      ],
+      "complete": true,
+      "errors": 0
+    },
+    "member-2758": {
+      "label": "Lord Falconer of Thoroton",
+      "type": "Peer",
+      "group": "People",
+      "route": "entity/member-2758.md",
+      "archive_count": 0,
+      "search_count": 642,
       "search_windows": [
         [
           "2007-01-01",
@@ -26870,6 +27437,22 @@
       "complete": true,
       "errors": 0,
       "older_count": 13
+    },
+    "member-379": {
+      "label": "Lord Hague of Richmond",
+      "type": "Peer",
+      "group": "People",
+      "route": "entity/member-379.md",
+      "archive_count": 0,
+      "search_count": 74,
+      "search_windows": [
+        [
+          "2007-01-01",
+          "2026-11-01"
+        ]
+      ],
+      "complete": true,
+      "errors": 0
     },
     "member-3795": {
       "label": "Lord Morrow",
@@ -28133,6 +28716,22 @@
       "complete": true,
       "errors": 0
     },
+    "member-4175": {
+      "label": "Lord Stevenson of Balmacara",
+      "type": "Peer",
+      "group": "People",
+      "route": "entity/member-4175.md",
+      "archive_count": 0,
+      "search_count": 546,
+      "search_windows": [
+        [
+          "2007-01-01",
+          "2026-11-01"
+        ]
+      ],
+      "complete": true,
+      "errors": 0
+    },
     "member-4178": {
       "label": "Baroness Parminter",
       "type": "Peer",
@@ -28276,6 +28875,22 @@
       "route": "entity/member-4233.md",
       "archive_count": 0,
       "search_count": 591,
+      "search_windows": [
+        [
+          "2007-01-01",
+          "2026-11-01"
+        ]
+      ],
+      "complete": true,
+      "errors": 0
+    },
+    "member-4243": {
+      "label": "Dan Jarvis",
+      "type": "MP",
+      "group": "People",
+      "route": "entity/member-4243.md",
+      "archive_count": 0,
+      "search_count": 793,
       "search_windows": [
         [
           "2007-01-01",
@@ -28450,6 +29065,22 @@
       "complete": true,
       "errors": 0
     },
+    "member-4280": {
+      "label": "Lord King of Lothbury",
+      "type": "Peer",
+      "group": "People",
+      "route": "entity/member-4280.md",
+      "archive_count": 0,
+      "search_count": 53,
+      "search_windows": [
+        [
+          "2007-01-01",
+          "2026-11-01"
+        ]
+      ],
+      "complete": true,
+      "errors": 0
+    },
     "member-4283": {
       "label": "Lord Finkelstein",
       "type": "Peer",
@@ -28521,6 +29152,22 @@
       "route": "entity/member-429.md",
       "archive_count": 0,
       "search_count": 639,
+      "search_windows": [
+        [
+          "2007-01-01",
+          "2026-11-01"
+        ]
+      ],
+      "complete": true,
+      "errors": 0
+    },
+    "member-4292": {
+      "label": "Lord Whitby",
+      "type": "Peer",
+      "group": "People",
+      "route": "entity/member-4292.md",
+      "archive_count": 0,
+      "search_count": 21,
       "search_windows": [
         [
           "2007-01-01",
@@ -29108,6 +29755,22 @@
       "complete": true,
       "errors": 0
     },
+    "member-4425": {
+      "label": "Jo Stevens",
+      "type": "MP",
+      "group": "People",
+      "route": "entity/member-4425.md",
+      "archive_count": 0,
+      "search_count": 325,
+      "search_windows": [
+        [
+          "2007-01-01",
+          "2026-11-01"
+        ]
+      ],
+      "complete": true,
+      "errors": 0
+    },
     "member-4436": {
       "label": "Cat Smith",
       "type": "MP",
@@ -29191,6 +29854,22 @@
         ],
         [
           "2026-10-30",
+          "2026-11-01"
+        ]
+      ],
+      "complete": true,
+      "errors": 0
+    },
+    "member-4460": {
+      "label": "Ms Nusrat Ghani",
+      "type": "MP",
+      "group": "People",
+      "route": "entity/member-4460.md",
+      "archive_count": 0,
+      "search_count": 200,
+      "search_windows": [
+        [
+          "2007-01-01",
           "2026-11-01"
         ]
       ],
@@ -30518,6 +31197,22 @@
       "complete": true,
       "errors": 0
     },
+    "member-4676": {
+      "label": "Marsha De Cordova",
+      "type": "MP",
+      "group": "People",
+      "route": "entity/member-4676.md",
+      "archive_count": 0,
+      "search_count": 401,
+      "search_windows": [
+        [
+          "2007-01-01",
+          "2026-11-01"
+        ]
+      ],
+      "complete": true,
+      "errors": 0
+    },
     "member-4679": {
       "label": "Neil O'Brien",
       "type": "MP",
@@ -31113,6 +31808,22 @@
       "route": "entity/member-4813.md",
       "archive_count": 0,
       "search_count": 94,
+      "search_windows": [
+        [
+          "2007-01-01",
+          "2026-11-01"
+        ]
+      ],
+      "complete": true,
+      "errors": 0
+    },
+    "member-4818": {
+      "label": "Saqib Bhatti",
+      "type": "MP",
+      "group": "People",
+      "route": "entity/member-4818.md",
+      "archive_count": 0,
+      "search_count": 277,
       "search_windows": [
         [
           "2007-01-01",
@@ -31902,6 +32613,22 @@
         ],
         [
           "2026-10-30",
+          "2026-11-01"
+        ]
+      ],
+      "complete": true,
+      "errors": 0
+    },
+    "member-4949": {
+      "label": "Lord Johnson of Lainston",
+      "type": "Peer",
+      "group": "People",
+      "route": "entity/member-4949.md",
+      "archive_count": 0,
+      "search_count": 71,
+      "search_windows": [
+        [
+          "2007-01-01",
           "2026-11-01"
         ]
       ],
@@ -33143,6 +33870,22 @@
       "complete": true,
       "errors": 0
     },
+    "member-5072": {
+      "label": "Mr Andrew Snowden",
+      "type": "MP",
+      "group": "People",
+      "route": "entity/member-5072.md",
+      "archive_count": 0,
+      "search_count": 22,
+      "search_windows": [
+        [
+          "2007-01-01",
+          "2026-11-01"
+        ]
+      ],
+      "complete": true,
+      "errors": 0
+    },
     "member-5073": {
       "label": "Marie Goldman",
       "type": "MP",
@@ -33150,6 +33893,22 @@
       "route": "entity/member-5073.md",
       "archive_count": 0,
       "search_count": 116,
+      "search_windows": [
+        [
+          "2007-01-01",
+          "2026-11-01"
+        ]
+      ],
+      "complete": true,
+      "errors": 0
+    },
+    "member-5074": {
+      "label": "Mr Paul Foster",
+      "type": "MP",
+      "group": "People",
+      "route": "entity/member-5074.md",
+      "archive_count": 0,
+      "search_count": 4,
       "search_windows": [
         [
           "2007-01-01",
@@ -36531,6 +37290,22 @@
       "complete": true,
       "errors": 0
     },
+    "member-530": {
+      "label": "Lord Jones",
+      "type": "Peer",
+      "group": "People",
+      "route": "entity/member-530.md",
+      "archive_count": 0,
+      "search_count": 742,
+      "search_windows": [
+        [
+          "2007-01-01",
+          "2026-11-01"
+        ]
+      ],
+      "complete": true,
+      "errors": 0
+    },
     "member-5300": {
       "label": "Kevin McKenna",
       "type": "MP",
@@ -38860,6 +39635,22 @@
       "errors": 0,
       "older_count": 2678
     },
+    "office-governmentposts-1139": {
+      "label": "Minister for Faith",
+      "type": "Government post",
+      "group": "Offices",
+      "route": "entity/office-governmentposts-1139.md",
+      "archive_count": 0,
+      "search_count": 49,
+      "search_windows": [
+        [
+          "2007-01-01",
+          "2026-11-01"
+        ]
+      ],
+      "complete": true,
+      "errors": 0
+    },
     "office-governmentposts-1202": {
       "label": "Secretary of State for Digital, Culture, Media and Sport",
       "type": "Government post",
@@ -38887,22 +39678,6 @@
       "route": "entity/office-governmentposts-1207.md",
       "archive_count": 0,
       "search_count": 236,
-      "search_windows": [
-        [
-          "2007-01-01",
-          "2026-11-01"
-        ]
-      ],
-      "complete": true,
-      "errors": 0
-    },
-    "office-governmentposts-1208": {
-      "label": "Minister for Women",
-      "type": "Government post",
-      "group": "Offices",
-      "route": "entity/office-governmentposts-1208.md",
-      "archive_count": 0,
-      "search_count": 886,
       "search_windows": [
         [
           "2007-01-01",
@@ -39322,6 +40097,22 @@
       "route": "entity/office-governmentposts-709.md",
       "archive_count": 0,
       "search_count": 3256,
+      "search_windows": [
+        [
+          "2007-01-01",
+          "2026-11-01"
+        ]
+      ],
+      "complete": true,
+      "errors": 0
+    },
+    "office-governmentposts-716": {
+      "label": "Secretary of State for International Development",
+      "type": "Government post",
+      "group": "Offices",
+      "route": "entity/office-governmentposts-716.md",
+      "archive_count": 0,
+      "search_count": 1369,
       "search_windows": [
         [
           "2007-01-01",

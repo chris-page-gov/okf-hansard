@@ -72,5 +72,12 @@
     "url": "https://github.com/chris-page-gov/okf-hansard/releases/download/november-2026-history/history-through-2026-11-27-039279c77153.tar",
     "bytes": 337920,
     "sha256": "46b9a33b24c83dcd1e58f9ea296fd4f7059605efb768c255f6a5d49e74e1765d"
+  },
+  {
+    "name": "history-through-2026-11-30-62de05bfb301.tar",
+    "label": "Historical YAML-LD additions through 2026-11-30",
+    "url": "https://github.com/chris-page-gov/okf-hansard/releases/download/november-2026-history/history-through-2026-11-30-62de05bfb301.tar",
+    "bytes": 2590720,
+    "sha256": "e025e716a6915598c788ef3df7ec7dcf03735f543236af6f26d883b079de29ed"
   }
 ]

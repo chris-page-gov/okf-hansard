@@ -1,9 +1,69 @@
 {
   "dates": [
     {
+      "date": "2026-11-30",
+      "verified_at": "2026-12-01T00:13:50+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
+      "publication_status": "observed",
+      "houses": {
+        "Commons": {
+          "status": "captured",
+          "roots": 3,
+          "contributions": 743
+        },
+        "Lords": {
+          "status": "captured",
+          "roots": 2,
+          "contributions": 495
+        }
+      },
+      "sections": 50,
+      "divisions": 6
+    },
+    {
+      "date": "2026-11-29",
+      "verified_at": "2026-12-01T00:13:50+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
+      "publication_status": "observed",
+      "houses": {
+        "Commons": {
+          "status": "no calendar sitting",
+          "roots": 0,
+          "contributions": 0
+        },
+        "Lords": {
+          "status": "no calendar sitting",
+          "roots": 0,
+          "contributions": 0
+        }
+      },
+      "sections": 0,
+      "divisions": 0
+    },
+    {
+      "date": "2026-11-28",
+      "verified_at": "2026-12-01T00:13:50+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
+      "publication_status": "observed",
+      "houses": {
+        "Commons": {
+          "status": "no calendar sitting",
+          "roots": 0,
+          "contributions": 0
+        },
+        "Lords": {
+          "status": "no calendar sitting",
+          "roots": 0,
+          "contributions": 0
+        }
+      },
+      "sections": 0,
+      "divisions": 0
+    },
+    {
       "date": "2026-11-27",
-      "verified_at": "2026-11-28T07:15:07+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:50+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -22,8 +82,8 @@
     },
     {
       "date": "2026-11-26",
-      "verified_at": "2026-11-28T07:15:07+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:50+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -42,8 +102,8 @@
     },
     {
       "date": "2026-11-25",
-      "verified_at": "2026-11-28T07:15:08+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:51+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -62,8 +122,8 @@
     },
     {
       "date": "2026-11-24",
-      "verified_at": "2026-11-28T07:15:08+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:51+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -82,8 +142,8 @@
     },
     {
       "date": "2026-11-23",
-      "verified_at": "2026-11-28T07:15:08+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:51+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -102,8 +162,8 @@
     },
     {
       "date": "2026-11-22",
-      "verified_at": "2026-11-28T07:15:08+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:51+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -122,8 +182,8 @@
     },
     {
       "date": "2026-11-21",
-      "verified_at": "2026-11-28T07:15:08+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:51+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -142,8 +202,8 @@
     },
     {
       "date": "2026-11-20",
-      "verified_at": "2026-11-28T07:15:08+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:51+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -162,8 +222,8 @@
     },
     {
       "date": "2026-11-19",
-      "verified_at": "2026-11-28T07:15:08+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:51+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -182,8 +242,8 @@
     },
     {
       "date": "2026-11-18",
-      "verified_at": "2026-11-28T07:15:08+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:51+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -202,8 +262,8 @@
     },
     {
       "date": "2026-11-17",
-      "verified_at": "2026-11-28T07:15:08+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:51+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -222,8 +282,8 @@
     },
     {
       "date": "2026-11-16",
-      "verified_at": "2026-11-28T07:15:08+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:51+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -242,8 +302,8 @@
     },
     {
       "date": "2026-11-15",
-      "verified_at": "2026-11-28T07:15:08+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:51+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -262,8 +322,8 @@
     },
     {
       "date": "2026-11-14",
-      "verified_at": "2026-11-28T07:15:08+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:51+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -282,8 +342,8 @@
     },
     {
       "date": "2026-11-13",
-      "verified_at": "2026-11-28T07:15:08+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:52+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -302,8 +362,8 @@
     },
     {
       "date": "2026-11-12",
-      "verified_at": "2026-11-28T07:15:09+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:52+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -322,8 +382,8 @@
     },
     {
       "date": "2026-11-11",
-      "verified_at": "2026-11-28T07:15:09+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:52+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -342,8 +402,8 @@
     },
     {
       "date": "2026-11-10",
-      "verified_at": "2026-11-28T07:15:09+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:52+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -362,8 +422,8 @@
     },
     {
       "date": "2026-11-09",
-      "verified_at": "2026-11-28T07:15:09+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:52+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -382,8 +442,8 @@
     },
     {
       "date": "2026-11-08",
-      "verified_at": "2026-11-28T07:15:09+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:52+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -402,8 +462,8 @@
     },
     {
       "date": "2026-11-07",
-      "verified_at": "2026-11-28T07:15:09+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:52+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -422,8 +482,8 @@
     },
     {
       "date": "2026-11-06",
-      "verified_at": "2026-11-28T07:15:09+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:52+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -442,8 +502,8 @@
     },
     {
       "date": "2026-11-05",
-      "verified_at": "2026-11-28T07:15:09+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:52+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -462,8 +522,8 @@
     },
     {
       "date": "2026-11-04",
-      "verified_at": "2026-11-28T07:15:09+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:52+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -482,8 +542,8 @@
     },
     {
       "date": "2026-11-03",
-      "verified_at": "2026-11-28T07:15:09+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:53+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -502,8 +562,8 @@
     },
     {
       "date": "2026-11-02",
-      "verified_at": "2026-11-28T07:15:09+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:53+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -522,8 +582,8 @@
     },
     {
       "date": "2026-11-01",
-      "verified_at": "2026-11-28T07:15:09+00:00",
-      "as_published_at": "2026-11-28T07:15:07+00:00",
+      "verified_at": "2026-12-01T00:13:53+00:00",
+      "as_published_at": "2026-12-01T00:13:50+00:00",
       "publication_status": "observed",
       "houses": {
         "Commons": {
@@ -541,12 +601,12 @@
       "divisions": 0
     }
   ],
-  "contributions": 20900,
-  "graph_records": 29717,
-  "assertions": 69286,
+  "contributions": 22138,
+  "graph_records": 31095,
+  "assertions": 72953,
   "semantic_graph": {
-    "bytes": 208625152,
-    "sha256": "12e61303e53066d30afebd5e4e38bb0070457848ab80de9c3c0d8e302c66ed5a"
+    "bytes": 219941863,
+    "sha256": "cd92e51383e5df7fbe0ebed2155cb9415fb7d12b76232fbd43971b4a146a1ded"
   },
   "backfill": {
     "schema": "hansard-backfill.v1",
@@ -568,7 +628,8 @@
       "2026-11-24",
       "2026-11-25",
       "2026-11-26",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-11-30"
     ],
     "from": "2007-01-01",
     "through": "2026-11-01",
@@ -585,25 +646,25 @@
         2808
       ]
     },
-    "entities": 1558,
+    "entities": 1582,
     "archive_entities": 565,
-    "complete": 1558,
-    "search_matches": 520036,
+    "complete": 1582,
+    "search_matches": 528519,
     "exceptions": {}
   },
   "verification": {
     "schema": "hansard-verification.v1",
     "passed": true,
-    "assertions": 69286,
+    "assertions": 72953,
     "predicates": 12,
     "rdf_sample_triples": 594,
     "visible_facet_declarations": 12,
-    "contributions": 20900,
+    "contributions": 22138,
     "failures": [],
     "failure_examples": [],
     "okf_core": {
       "version": "0.3",
-      "concepts": 29716,
+      "concepts": 31094,
       "indexes": 8
     }
   }

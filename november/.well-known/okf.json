@@ -3,7 +3,7 @@
   "title": "November in Parliament",
   "locale": "en-GB",
   "time_zone": "Europe/London",
-  "observed_on": "2026-11-28",
+  "observed_on": "2026-12-01",
   "scope": "Independent public Hansard evidence. Supplemental discovery metadata.",
   "collection": "https://chris-page-gov.github.io/okf-hansard/november/hansard.json",
   "related_directory": "https://chris-page-gov.github.io/okf-hansard/okf-public-access.json",
@@ -14,7 +14,7 @@
       "home": "https://chris-page-gov.github.io/okf-hansard/november/",
       "visibility": "public",
       "descriptor": "https://chris-page-gov.github.io/okf-hansard/november/graph/okf-explorer.json",
-      "descriptor_sha256": "88560842e00eec2897b3543528162d716a52cbe5cfbd80098e37833ae72e9753",
+      "descriptor_sha256": "f3cbc390c7f2654d20347eb9122a0b3da974158cc35f55ea159a50b28fe998a3",
       "descriptor_schema": "okf-explorer-large-corpus.v1",
       "declared_okf_version": "0.3",
       "core_specification": "https://github.com/open-knowledge-format/open-knowledge-format/blob/527e81aff55992be21507e97004286789126f88c/SPEC.md",
@@ -24,44 +24,44 @@
         "concepts": 1,
         "indexes": 1,
         "documents": 3,
-        "snapshot": "hansard-markdown-sha256-e46344ccf641bbdb07c94afe6ad1059e89934cdf6d12192b917a349d10decb99",
-        "sha256": "e9d1885efff5bec288fbacff8606e2e3890be64c2ed8c3f5c13b22f0d393f968",
+        "snapshot": "hansard-markdown-sha256-ac0954958afc4cbd3df956238308893937dc9b02bc5df8cfd52fe239ddfc007d",
+        "sha256": "8dbbdcacc3cc74a3551270ef22808470f8616eb0d7b0deed1f7ed572483aaa3e",
         "bytes": 10108
       },
       "full_source_access": {
         "schema": "okf-core-source-binding.v2",
         "descriptor": "https://chris-page-gov.github.io/okf-hansard/november/graph/okf-explorer.json",
-        "descriptor_sha256": "88560842e00eec2897b3543528162d716a52cbe5cfbd80098e37833ae72e9753",
-        "snapshot": "hansard-markdown-sha256-4e401c2055c8865dbece0862b6ae5931a2e299ccebd8b8f7ca8b5c711de8c65e",
-        "source_documents": 29725,
-        "concepts": 29716,
+        "descriptor_sha256": "f3cbc390c7f2654d20347eb9122a0b3da974158cc35f55ea159a50b28fe998a3",
+        "snapshot": "hansard-markdown-sha256-32fa76876e11b7419346f0abc6e83fbf8048e704f0ba1a46becaf3f9aeb3340c",
+        "source_documents": 31103,
+        "concepts": 31094,
         "navigation_documents": 8,
         "extension_documents": 1,
-        "relationship_assertions": 69286,
+        "relationship_assertions": 72953,
         "detail_resource": "record_chunks",
         "source_manifest": {
           "url": "https://chris-page-gov.github.io/okf-hansard/november/graph/core-source-binding.json",
-          "sha256": "471b9a9525376435056fbbccb0b73b09552cabf45d352cb25665a45f2c9be2eb",
-          "bytes": 21053582,
+          "sha256": "d6f60deec109b35292cdf5bf4c0516654c9cae38a14d49fcb35206bfe0dba033",
+          "bytes": 22167703,
           "media_type": "application/json",
           "content_encoding": "identity"
         }
       },
       "walkthrough": {
         "id": "hansard-november-coverage-v1",
-        "svg_sha256": "de6293b67ae9d3861713977e3c6497ddc7aba95e53f3b87447d40130d9682fd4",
-        "projection_sha256": "e9d1885efff5bec288fbacff8606e2e3890be64c2ed8c3f5c13b22f0d393f968",
+        "svg_sha256": "aa3c10ee90a2d18c53516cbf0fddd2c6cec60585150a6cf0cf591693bb4f2358",
+        "projection_sha256": "8dbbdcacc3cc74a3551270ef22808470f8616eb0d7b0deed1f7ed572483aaa3e",
         "source_count": 3,
         "coverage": {
           "from": "2026-11-01",
-          "through": "2026-11-27",
-          "contributions": 20900,
-          "graph_records": 29717,
-          "assertions": 69286
+          "through": "2026-11-30",
+          "contributions": 22138,
+          "graph_records": 31095,
+          "assertions": 72953
         },
         "compact_core_walkthrough": {
           "id": "hansard-november-compact-core",
-          "descriptor_sha256": "e9d1885efff5bec288fbacff8606e2e3890be64c2ed8c3f5c13b22f0d393f968",
+          "descriptor_sha256": "8dbbdcacc3cc74a3551270ef22808470f8616eb0d7b0deed1f7ed572483aaa3e",
           "typed_concepts": 1,
           "graph_relationships": 0
         }
@@ -75,61 +75,61 @@
       "licence": "https://www.parliament.uk/site-information/copyright/open-parliament-licence/",
       "coverage": {
         "from": "2026-11-02",
-        "through": "2026-11-27",
-        "observed_at": "2026-11-28T07:15:09+00:00"
+        "through": "2026-11-30",
+        "observed_at": "2026-12-01T00:13:53+00:00"
       },
       "access_note": "Start with the Markdown index. Retrieve focused records or history by need. Follow official links when citing parliamentary evidence.",
       "entrypoints": {
         "markdown_index": {
           "url": "https://chris-page-gov.github.io/okf-hansard/november/okf/index.md",
-          "sha256": "a93b48160ec9853d1cadd242005932d59e1923181a67848d1c7894cb4e6cd45a",
+          "sha256": "7f8d4003be3b0ec3d158c445b30e887ecc31a47523e7d5bd8dcb31c83cf70181",
           "bytes": 1708
         },
         "core_reader_projection": {
           "url": "https://chris-page-gov.github.io/okf-hansard/november/okf-core.json",
-          "sha256": "e9d1885efff5bec288fbacff8606e2e3890be64c2ed8c3f5c13b22f0d393f968",
+          "sha256": "8dbbdcacc3cc74a3551270ef22808470f8616eb0d7b0deed1f7ed572483aaa3e",
           "bytes": 10108
         },
         "full_source_core_and_graph": {
           "url": "https://chris-page-gov.github.io/okf-hansard/november/graph/okf-explorer.json",
-          "sha256": "88560842e00eec2897b3543528162d716a52cbe5cfbd80098e37833ae72e9753",
+          "sha256": "f3cbc390c7f2654d20347eb9122a0b3da974158cc35f55ea159a50b28fe998a3",
           "bytes": 2006
         },
         "full_core_source_manifest": {
           "url": "https://chris-page-gov.github.io/okf-hansard/november/graph/core-source-binding.json",
-          "sha256": "471b9a9525376435056fbbccb0b73b09552cabf45d352cb25665a45f2c9be2eb",
-          "bytes": 21053582,
+          "sha256": "d6f60deec109b35292cdf5bf4c0516654c9cae38a14d49fcb35206bfe0dba033",
+          "bytes": 22167703,
           "media_type": "application/json",
           "content_encoding": "identity"
         },
         "walkthrough": {
           "url": "https://chris-page-gov.github.io/okf-hansard/november/walkthrough.html",
-          "sha256": "20db2269e98bd9a9a7802cfdec954455777a3ca06d417b37b1306eabf37f4b60",
+          "sha256": "052231b51a29fcd843e90e6406f46b475f81811c9019edd79f04bc85a96b7d07",
           "bytes": 3547
         },
         "walkthrough_data": {
           "url": "https://chris-page-gov.github.io/okf-hansard/november/walkthrough.json",
-          "sha256": "77387efddf8581ac0278ce059dff8e0c64621e1737500a7a1bbd9e520a3cb094",
-          "bytes": 8358
+          "sha256": "0f8009649a906ebea42828c2e54c67efae2feeee9f3dd696f4a83b550ff6fd26",
+          "bytes": 8931
         },
         "walkthrough_visual": {
           "url": "https://chris-page-gov.github.io/okf-hansard/november/walkthrough.svg",
-          "sha256": "de6293b67ae9d3861713977e3c6497ddc7aba95e53f3b87447d40130d9682fd4",
-          "bytes": 4318
+          "sha256": "aa3c10ee90a2d18c53516cbf0fddd2c6cec60585150a6cf0cf591693bb4f2358",
+          "bytes": 4750
         },
         "walkthrough_mobile_visual": {
           "url": "https://chris-page-gov.github.io/okf-hansard/november/walkthrough-mobile.svg",
-          "sha256": "e8010bdb99a8fdee75582a4edb0060b954998ec219dfa211a560bd2cb2ba0a94",
-          "bytes": 3928
+          "sha256": "f36f8c833bd935f5ea44e7ddca923a8087dab4a984a42b3fe68ab47dc5e57a9c",
+          "bytes": 4314
         },
         "compact_core_walkthrough": {
           "url": "https://chris-page-gov.github.io/okf-hansard/november/core-walkthrough.html",
-          "sha256": "b2575553a3de01205284a8a32a827592a246f72f3851e861bd63aaa23da3c6d7",
+          "sha256": "b4bb4b92cb89b24eb0ab00a364473c54b65045f749b607e1cbc0092d44abb1ab",
           "bytes": 3329
         },
         "compact_core_walkthrough_data": {
           "url": "https://chris-page-gov.github.io/okf-hansard/november/core-walkthrough.json",
-          "sha256": "cccf697e83255cb615af98f106c642ae6de802345e44723d4be9a701fd395bf1",
+          "sha256": "8ea51c52425bbe7d649c79ea3746c466b11ebbe67cf48a6fd922a14a99906473",
           "bytes": 2314
         },
         "compact_core_walkthrough_visual": {
@@ -144,25 +144,25 @@
         },
         "coverage": {
           "url": "https://chris-page-gov.github.io/okf-hansard/november/coverage.json",
-          "sha256": "c1d1925772bacb4e9c6e33d3b411531881078b86bcaeb301d75979b61ad1a926",
-          "bytes": 14829
+          "sha256": "caa55634eb4eb77b0d2331a0dac25d8e4268b081439052338059f9e3aa581ca8",
+          "bytes": 16341
         },
         "semantic_graph": {
           "url": "https://chris-page-gov.github.io/okf-hansard/november/okf-bundle.yamlld.gz",
-          "sha256": "d8a93a4cc3a84b79fe604875b431460b78a3b0ac984d185d3f256b6006bf75ff",
-          "bytes": 13331218,
+          "sha256": "5a3267b89f8b43c7407b0e5fa0feddb44f778ff7964ce1f471cc38e7bbc00903",
+          "bytes": 14066554,
           "format": "YAML-LD",
           "compression": "gzip"
         },
         "semantic_profile": {
           "url": "https://chris-page-gov.github.io/okf-hansard/profile/hansard-domain-v2.json",
-          "sha256": "46688b7f4c13c2ef4cdd301d40959d5b28df7350358fa556b7b9de1feacf5bbd",
-          "bytes": 3606
+          "sha256": "73c0d0cb59cd5eed13f0144f465169684a3008abb0c58ecbe8aefc86ac4ddbcd",
+          "bytes": 3298
         },
         "domain_source": {
           "url": "https://chris-page-gov.github.io/okf-hansard/profile/domain.yaml",
-          "sha256": "3b70b246483c8677cbe7eedeefb6d8d1fbbf601012cc6d3d9782e182e52b1922",
-          "bytes": 4723
+          "sha256": "1fb6f07ad5d1249c5a33c9e05d88de0cfe2d8b974821830adaafb6db7092e8a8",
+          "bytes": 4535
         },
         "okf/LICENSE.md": {
           "url": "https://chris-page-gov.github.io/okf-hansard/november/okf/LICENSE.md",
@@ -171,18 +171,18 @@
         },
         "okf/index.md": {
           "url": "https://chris-page-gov.github.io/okf-hansard/november/okf/index.md",
-          "sha256": "a93b48160ec9853d1cadd242005932d59e1923181a67848d1c7894cb4e6cd45a",
+          "sha256": "7f8d4003be3b0ec3d158c445b30e887ecc31a47523e7d5bd8dcb31c83cf70181",
           "bytes": 1708
         },
         "okf/sittings.md": {
           "url": "https://chris-page-gov.github.io/okf-hansard/november/okf/sittings.md",
-          "sha256": "80df6228c507c5aa8823e78e40322807f3ad1ed266f2e39bd76d53a3037989df",
+          "sha256": "2168beb5e88526811fe1f1c3103b7c8007a983885fb0d6c752f9973ee86acd2f",
           "bytes": 1124
         },
         "history/index.json": {
           "url": "https://chris-page-gov.github.io/okf-hansard/november/history/index.json",
-          "sha256": "ea3d5766c86f487eb13d72cbd47278dbf0b8058a928f822ba23a126bca0ab100",
-          "bytes": 1042958
+          "sha256": "ce880304f64706a93e98ab6fda271ae034563e3fe43f82aa02c123a3562735d0",
+          "bytes": 1067370
         }
       }
     },
@@ -193,13 +193,13 @@
       "visibility": "public",
       "representation": "compact-markdown-core",
       "descriptor": "https://chris-page-gov.github.io/okf-hansard/november/okf-core.json",
-      "descriptor_sha256": "e9d1885efff5bec288fbacff8606e2e3890be64c2ed8c3f5c13b22f0d393f968",
+      "descriptor_sha256": "8dbbdcacc3cc74a3551270ef22808470f8616eb0d7b0deed1f7ed572483aaa3e",
       "descriptor_schema": "okf-explorer-bundle.v0",
       "expected_identity": {
         "schema": "okf-explorer-bundle.v0",
         "id": "urn:okf:hansard:public-core:november-in-parliament",
         "version": "0.3.0",
-        "snapshot": "hansard-markdown-sha256-e46344ccf641bbdb07c94afe6ad1059e89934cdf6d12192b917a349d10decb99"
+        "snapshot": "hansard-markdown-sha256-ac0954958afc4cbd3df956238308893937dc9b02bc5df8cfd52fe239ddfc007d"
       },
       "declared_okf_version": "0.3",
       "semantic_profile": "https://chris-page-gov.github.io/okf-hansard/profile/hansard-domain-v2.json",
@@ -209,29 +209,29 @@
       "licence": "https://www.parliament.uk/site-information/copyright/open-parliament-licence/",
       "walkthrough": {
         "id": "hansard-november-compact-core",
-        "descriptor_sha256": "e9d1885efff5bec288fbacff8606e2e3890be64c2ed8c3f5c13b22f0d393f968",
+        "descriptor_sha256": "8dbbdcacc3cc74a3551270ef22808470f8616eb0d7b0deed1f7ed572483aaa3e",
         "typed_concepts": 1,
         "graph_relationships": 0
       },
       "entrypoints": {
         "markdown_index": {
           "url": "https://chris-page-gov.github.io/okf-hansard/november/okf/index.md",
-          "sha256": "a93b48160ec9853d1cadd242005932d59e1923181a67848d1c7894cb4e6cd45a",
+          "sha256": "7f8d4003be3b0ec3d158c445b30e887ecc31a47523e7d5bd8dcb31c83cf70181",
           "bytes": 1708
         },
         "core_reader_projection": {
           "url": "https://chris-page-gov.github.io/okf-hansard/november/okf-core.json",
-          "sha256": "e9d1885efff5bec288fbacff8606e2e3890be64c2ed8c3f5c13b22f0d393f968",
+          "sha256": "8dbbdcacc3cc74a3551270ef22808470f8616eb0d7b0deed1f7ed572483aaa3e",
           "bytes": 10108
         },
         "compact_core_walkthrough": {
           "url": "https://chris-page-gov.github.io/okf-hansard/november/core-walkthrough.html",
-          "sha256": "b2575553a3de01205284a8a32a827592a246f72f3851e861bd63aaa23da3c6d7",
+          "sha256": "b4bb4b92cb89b24eb0ab00a364473c54b65045f749b607e1cbc0092d44abb1ab",
           "bytes": 3329
         },
         "compact_core_walkthrough_data": {
           "url": "https://chris-page-gov.github.io/okf-hansard/november/core-walkthrough.json",
-          "sha256": "cccf697e83255cb615af98f106c642ae6de802345e44723d4be9a701fd395bf1",
+          "sha256": "8ea51c52425bbe7d649c79ea3746c466b11ebbe67cf48a6fd922a14a99906473",
           "bytes": 2314
         },
         "compact_core_walkthrough_visual": {

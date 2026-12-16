@@ -1,6 +1,6 @@
 # Ask your AI about Hansard
 
-20,900 contributions from Commons and Lords sittings, 2 November 2026 to 27 November 2026. Historical searches for configured entities cover 1 January 2007 to 1 November 2026 inclusive. The older indexed archive spans 24 February 2003 to 19 December 2006 and lists 0 source gaps. Counts of historical matches depend on the configured names and aliases.
+22,138 contributions from Commons and Lords sittings, 2 November 2026 to 30 November 2026. Historical searches for configured entities cover 1 January 2007 to 1 November 2026 inclusive. The older indexed archive spans 24 February 2003 to 19 December 2006 and lists 0 source gaps. Counts of historical matches depend on the configured names and aliases.
 
 ## Use the full collection
 
@@ -18,12 +18,11 @@ When the assistant cannot open the full collection, paste this prompt. If it can
 > Give the verified capture-through date and snapshot from the file. Use the excerpts and exact Hansard links in the file to answer. If you cannot open it, ask me to paste its text.
 > Explain what Synergy is, how the discussion changed, and which statements were commitments. Distinguish historical alias matches from captured contributions.
 
-In the contribution timeline, select a turn and choose “Show this contribution in context”.
-For voice, ask “Who spoke around this contribution? Cite the turns you used.”
+Check the date range and open one exact Hansard link.
 
 
 - [Open the GitHub evidence index](https://github.com/chris-page-gov/okf-hansard/blob/main/HANSARD-EVIDENCE.md)
-- [Read the Synergy evidence and passages](https://chris-page-gov.github.io/okf-hansard/november/synergy-evidence.txt?snapshot=hansard-collection-sha256-8b9b7448167f9c4ecfb7765a01ceb3126100d9c30e73d48ca5e68db286ec3fce&sha256=353c203e37bcb586a30f43c35876f2686acebcfad04d547af2c1c12c396ae51e)
+- [Read the Synergy evidence and passages](https://chris-page-gov.github.io/okf-hansard/november/synergy-evidence.txt?snapshot=hansard-collection-sha256-9767b8e03c7ec5f29ede9104d9b3fa4d097d07302d1e5661894fe69791588080)
 - [Find and copy evidence](https://chris-page-gov.github.io/okf-hansard/november/ask.html)
 - [Hansard collection directory](https://chris-page-gov.github.io/okf-hansard/november/hansard.json)
 - [Capture and historical coverage](https://chris-page-gov.github.io/okf-hansard/november/coverage.json)
